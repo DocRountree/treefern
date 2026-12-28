@@ -16,11 +16,16 @@
 #path button { background: none; border: 0; padding: 3px 0; color: var(--link); text-align: left; }
 #path span { color: var(--dim); font-size: 13px; }
 #pathBox h3 { margin: 18px 0 0; }
+#sources { margin-top: 18px; color: var(--dim); }
+#sources summary { cursor: pointer; }
+#sources ul { margin: 6px 0 0; padding-left: 18px; }
+#sources a { color: var(--link); }
 @media (max-width: 760px) {
   .beta #details { display: flex; flex-direction: column; }
   .beta #info { margin-top: 0; }
   .beta #relations { order: 1; margin-top: 16px; }
   .beta #pathBox { order: 2; }
+  .beta #sources { order: 4; }
   .beta .centre-btn { order: 3; margin-top: 14px; align-self: flex-start; }
   .beta .channel { display: none; }
   #relations button { padding: 8px 6px; }

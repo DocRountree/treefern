@@ -37,13 +37,14 @@ addEventListener('popstate', () => { const id = location.hash.slice(1); if (fam)
 function render() {
     const p = fam.get(at), kin = fam.kinship(centre, at), hub = fam.get(centre);
     $('title').textContent = p.name;
+    $('dates').textContent = p.dates;
     document.title = `${p.name} - TreeFern beta`;
     $('kin').textContent = kin ? `${hub.name}’s ${kin}` : '';
     $('centreBtn').hidden = at === centre;
     $('relations').replaceChildren(...fam.relatives(at).flatMap(([label, people]) => {
         const dt = document.createElement('dt'), box = document.createElement('div');
         dt.textContent = label;
-        box.append(...people.map(x => button(x.name, () => go(x.id))));
+        box.append(...people.map(({ who, likely }) => button(who.name + (likely ? ' (likely)' : ''), () => go(who.id))));
         return [dt, box];
     }));
     const steps = at === centre ? [] : fam.path(at, centre);
@@ -56,6 +57,13 @@ function render() {
         return li;
     }));
     $('info').replaceChildren(...linkified(p.info));
+    $('sources').hidden = !p.sources.length;
+    $('sourceList').replaceChildren(...p.sources.map(({ title, url }) => {
+        const li = document.createElement('li'), a = document.createElement('a');
+        Object.assign(a, { href: url, textContent: title, target: '_blank', rel: 'noopener' });
+        li.append(a);
+        return li;
+    }));
     $('pics').replaceChildren(...p.images.map(src => { const i = document.createElement('img'); i.src = src; i.alt = 'Picture of ' + p.name; return i; }));
     $('panel').scrollTop = 0;
 }
@@ -68,10 +76,10 @@ function runSearch() {
     hits = q && fam ? fam.search(q).slice(0, 100) : [];
     cur = 0;
     ul.replaceChildren(...hits.map((p, i) => {
-        const li = document.createElement('li'), par = p.birth.flatMap(f => f.parents.map(x => fam.get(x).name));
+        const li = document.createElement('li'), par = p.birth.flatMap(f => f.parents.map(x => fam.get(x)));
         li.textContent = p.name;
         li.classList.toggle('cur', !i);
-        if (par.length) { const s = document.createElement('span'); s.className = 'in'; s.textContent = 'child of ' + par.join(' and '); li.append(s); }
+        if (par.length) { const s = document.createElement('span'); s.className = 'in'; s.textContent = par[0].group ? 'one of ' + par[0].name : 'child of ' + par.map(x => x.name).join(' and '); li.append(s); }
         li.addEventListener('click', () => choose(p));
         return li;
     }));

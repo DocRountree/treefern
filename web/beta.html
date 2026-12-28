@@ -31,7 +31,7 @@
 
 <main id="stage">
   <canvas id="tree" tabindex="0" aria-label="Family tree"></canvas>
-  <p class="hint">Parents above, children below, brothers and sisters to the side. A disc with a second rim has a family inside: tap it to zoom in.</p>
+  <p class="hint">Select a circle to read about that person. Faded circles hold more family: zoom in to open them.</p>
   <div id="message" class="message" hidden></div>
   <div class="zoom-btns">
     <button class="icon-btn" id="zoomIn" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -47,12 +47,14 @@
   </div>
   <section id="details">
     <h2 id="title"></h2>
+    <p id="dates" class="kin"></p>
     <p id="kin" class="kin"></p>
     <button id="centreBtn" class="centre-btn">Redraw from here</button>
-    <div id="relations"></div>
     <div id="info" class="info"></div>
+    <div id="relations"></div>
     <div id="pathBox"><h3 id="pathTitle"></h3><ol id="path"></ol></div>
     <div id="pics" class="pics"></div>
+    <details id="sources"><summary>Sources</summary><ul id="sourceList"></ul></details>
   </section>
 </aside>
 

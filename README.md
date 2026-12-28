@@ -144,19 +144,19 @@ To publish a tree for viewing only, put its JSON file in a `trees` directory at 
 
 [`beta.html`](https://docrountree.github.io/treefern/beta.html) is an experimental, view-only page for family trees, where a person can have two parents. The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the code and drawing are TreeFern's own.
 
-- Parents are above, children below, and brothers and sisters to the side. Other partners are beside a person.
-- Each generation is smaller by about the same ratio, and the largest scale at which no discs touch is used, as in the fractal layout.
-- A disc with a second rim has a family inside. Tap it, or zoom in, to open it.
+- A couple is side by side, with an M where a marriage is recorded. Their children hang from a bar below them, and each person's parents are a smaller couple above.
+- Brothers and sisters are in a grid on the outer side. Other partners are beside a person.
+- A faded circle has more family inside. Select it, or zoom in, to open it.
 - **Redraw from here** puts the selected person at the centre. The panel shows how they are related to the person at the centre.
 - `beta.html?file=name` opens `trees/name.json`. `view.html?file=name` goes there by itself for family files.
 
-A family file has a `focus` id, a list of `people` (`id`, `name`, `info`, optional `color` and `images`) and a list of `families`:
+A family file has a `focus` id, a list of `people` (`id`, `name`, `info`, optional `dates`, `color`, `images` and `sources`) and a list of `families`:
 
 ```json
 { "parents": ["a", "b"], "children": ["c", "d"], "kind": "Married" }
 ```
 
-A family can have `"step": true`, and `"assumed"` lists children whose parents are taken from a recorded sibling. A person with `"group": true` stands for one of several people the records do not tell apart. The desktop app and the main editor do not open these files, and the format may still change.
+A family can have `"step": true`. `"likely": { "b": ["c"] }` marks a parent who is probable but not recorded. A person with `"group": true` is a set of grandchildren whose own parents are not known. The desktop app and the main editor do not open these files, and the format may still change.
 
 ## File format
 

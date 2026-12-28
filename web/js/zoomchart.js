@@ -1,177 +1,158 @@
-// A zoomable family chart: ZoomPast's arrangement (zoompast.com) drawn with TreeFern's
-// geometry. Parents are above, children below, brothers and sisters to the side, and
-// nothing is ever rotated, so the direction always means the same. As in the fractal
-// tree, every person is a disc, each generation is smaller by about the same ratio,
-// brothers and sisters share out a wedge, and a bisection finds the largest scale at
-// which no two discs touch. Anyone with a family of their own is a disc with that
-// family's chart inside, like the Disks layout: zoom in and it opens.
+// A zoomable family chart in the arrangement of ZoomPast (zoompast.com), with discs:
+//  - a couple is side by side, joined by a line, with an M where a marriage is recorded;
+//  - a line drops from the middle of it to a bar, and their children hang from the bar;
+//  - each person's parents are a smaller couple above them, and so on upwards;
+//  - brothers and sisters hang from the same bar, in a grid on the outer side;
+//  - anyone with more family than fits is a disc with their own chart inside, which
+//    opens on zooming in.
+// Lines are straight and never cross. As in TreeFern's fractal layouts every generation
+// is the same fraction of the one before, and couples are as close as their families allow.
 //
-// A block is {items, pieces}: pieces are its circles [x, y, r], for the spacing; items are
-//   {t: 'node', p, x, y, r}                 a person
-//   {t: 'disc', p, x, y, r, title, sub}     a disc holding the block `sub`
-//   {t: 'group', b, x, y, k}
-//   {t: 'branch', a: [x, y, scale], b: [x, y, scale], p}   coloured as the person p
+// A block is {items, rects}: rects are what it covers, for the spacing. Items are
+//   {t: 'node', p, x, y, r}   {t: 'disc', p, x, y, r, title, sub: {b, x, y, k}}
+//   {t: 'line', pts}  {t: 'mark', x, y}  {t: 'group', b, x, y, k}
 import { FONT, THEMES, css, hsv, toHsv } from './view.js';
-import { INSIDE_NODE, STD_WIDTH } from './layout.js';
-import { clamp, DEG } from './geom.js';
+import { clamp } from './geom.js';
 
-const NODE = INSIDE_NODE;         // a person's radius, in their own units
-const RATIO = 0.64;               // size of parents to their child, when there is room
-const RISE = 0.78, LIFT = 0.42;   // from a person up to the joint, and on to their parents
-const CLEAR = 0.05;               // least distance between two discs
-const JOINT = 0.055, CHILD_R = 0.24, SIBLING_R = 0.17, FAMILY = 1.5;  // discs with a family inside are larger
-const NEAR = 0.8, FAR = 1.9;      // nearest and farthest a brood is from its joint
-const FILL = 0.94;                // part of its wedge, or of the disc round it, that something may fill
+const R = 0.5;                    // a person's radius
+const UP = 0.66, LEVELS = 3;      // size of parents to their child, and how many generations before they fold up
+const MARK = 0.12, GAP = 0.16, DROP = 0.14, BAR = 0.26;
 
 class Block {
-    constructor() { this.items = []; this.pieces = []; this.lines = []; }  // lines: circles along its branches
-    node(p, x, y) { this.items.push({ t: 'node', p, x, y, r: NODE }); this.pieces.push([x, y, NODE]); }
-    joint(x, y) { this.pieces.push([x, y, JOINT]); }  // where branches meet: kept clear, but not drawn
-    branch(a, b, p) { this.items.push({ t: 'branch', a, b, p }); }
-    add(b, x, y, k) { this.items.push({ t: 'group', b, x, y, k }); this.pieces.push(...moved(b.pieces, x, y, k)); }
+    constructor() { this.items = []; this.rects = []; }
+    node(p, x, y) { this.items.push({ t: 'node', p, x, y, r: R }); this.rects.push([x - R, y - R, x + R, y + R]); }
+    line(...pts) {
+        this.items.push({ t: 'line', pts });
+        for (let i = 1; i < pts.length; ++i) { const [a, b] = [pts[i - 1], pts[i]]; this.rects.push([Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[0], b[0]), Math.max(a[1], b[1])]); }
+    }
+    mark(x, y) { this.items.push({ t: 'mark', x, y, r: MARK }); }
+    add(b, x, y, k) { this.items.push({ t: 'group', b, x, y, k }); this.rects.push(...placed(b.rects, x, y, k)); }
 }
-const moved = (ps, x, y, k) => ps.map(([a, b, r]) => [x + a * k, y + b * k, r * k]);
-const touch = (A, B) => A.some(([x, y, r]) => B.some(([u, v, s]) => Math.hypot(x - u, y - v) < r + s + CLEAR));
+const placed = (rs, x, y, k) => rs.map(r => [x + r[0] * k, y + r[1] * k, x + r[2] * k, y + r[3] * k]);
+const meet = (A, B, c) => A.some(a => B.some(b => a[0] < b[2] + c && b[0] < a[2] + c && a[1] < b[3] + c && b[1] < a[3] + c));
+const span = (rs, i) => rs.reduce((m, r) => i < 2 ? Math.min(m, r[i]) : Math.max(m, r[i]), i < 2 ? Infinity : -Infinity);
 
-// The largest common scale, up to `want`, at which the parts {b, x, y} touch neither
-// each other nor `fixed`.
-function largest(parts, fixed, want, lines = false) {
-    const ok = k => {
-        const m = parts.map(p => moved(lines ? [...p.b.pieces, ...p.b.lines] : p.b.pieces, p.x, p.y, k));
-        return m.every((a, i) => !touch(a, fixed) && m.slice(i + 1).every(b => !touch(a, b)));
-    };
-    if (ok(want)) return want;
-    let lo = 0, hi = want;
-    for (let i = 0; i < 24; ++i) { const k = (lo + hi) / 2; if (ok(k)) lo = k; else hi = k; }
-    return lo;
-}
-// A circle round all the pieces.
-function enclose(ps) {
+// A circle round everything in a block.
+function enclose(items) {
+    const cs = [], visit = (l, x, y, k) => { for (const i of l) {
+        if (i.t === 'group') visit(i.b.items, x + i.x * k, y + i.y * k, k * i.k);
+        else if (i.pts) for (const p of i.pts) cs.push([x + p[0] * k, y + p[1] * k, 0]);
+        else cs.push([x + i.x * k, y + i.y * k, i.r * k]);
+    } };
+    visit(items, 0, 0, 1);
     let x = 0, y = 0;
-    const far = () => ps.reduce((m, p) => { const d = Math.hypot(p[0] - x, p[1] - y) + p[2]; return d > m[0] ? [d, p] : m; }, [-1, null]);
-    for (let i = 1; i < 400; ++i) { const [, p] = far(); x += (p[0] - x) / (i + 1); y += (p[1] - y) / (i + 1); }
+    const far = () => cs.reduce((m, c) => { const d = Math.hypot(c[0] - x, c[1] - y) + c[2]; return d > m[0] ? [d, c] : m; }, [-1, null]);
+    for (let i = 1; i < 400; ++i) { const [, c] = far(); x += (c[0] - x) / (i + 1); y += (c[1] - y) / (i + 1); }
     return { x, y, r: far()[0] };
 }
 
 export function buildChart(fam, focus) {
     const done = new Set();  // families already drawn, so a loop cannot recur
     const take = f => !done.has(f) && !!done.add(f);
-    const size = new Map();
-    const weigh = (f, from) => {  // people reached through a family; used to pick the main one
-        if (size.has(f)) return size.get(f);
-        size.set(f, 0);
-        let n = 0;
-        for (const id of [...f.parents, ...f.children]) if (id !== from) { ++n; for (const g of [...fam.get(id).own, ...fam.get(id).birth]) if (g !== f) n += weigh(g, id); }
-        size.set(f, n);
-        return n;
-    };
-    const disc = (p, title, sub, of) => {  // radius 1
-        const c = enclose(sub.pieces), k = FILL / c.r, b = new Block();
-        b.items.push({ t: 'disc', p, of, title, x: 0, y: 0, r: 1, sub: { b: sub, k, x: -c.x * k, y: -c.y * k } });
-        b.pieces.push([0, 0, 1]);
+    const more = p => [...p.own, ...p.birth].some(f => !done.has(f));
+
+    const disc = (p, title, sub, of) => {
+        const c = enclose(sub.items), k = R * 0.93 / c.r, b = new Block();
+        b.items.push({ t: 'disc', p, of, title, x: 0, y: 0, r: R, sub: { b: sub, k, x: -c.x * k, y: -c.y * k } });
+        b.rects.push([-R, -R, R, R]);
         return b;
     };
-    // Children on an arc round (0, 0), each in a wedge in proportion to their size.
-    const brood = (list, from, to, radius) => {
-        const b = new Block(), cells = list.map(id => {
-            const p = fam.get(id);
-            if ([...p.own, ...p.birth].some(f => !done.has(f))) return { p, b: disc(p, p.name, household(id)), unit: 1, r: radius * FAMILY };
-            const n = new Block();
-            n.node(p, 0, 0);
-            return { p, b: n, unit: NODE, r: radius };
+    const cell = id => {
+        const p = fam.get(id);
+        if (more(p)) return disc(p, p.name, household(id));
+        const b = new Block();
+        b.node(p, 0, 0);
+        return b;
+    };
+    const packed = ids => {  // people whose exact connection is not known: no lines
+        const b = new Block(), cols = Math.ceil(Math.sqrt(ids.length));
+        ids.map(cell).forEach((c, i) => {
+            const row = Math.floor(i / cols), n = Math.min(cols, ids.length - row * cols);
+            b.add(c, (i % cols - (n - 1) / 2) * 1.12, row * 1.12, 1);
         });
-        const sum = cells.reduce((s, c) => s + c.r, 0), wedge = c => (to - from) * c.r / sum;
-        const need = Math.max(NEAR, ...cells.map(c => (c.r + CLEAR / 2) / (FILL * Math.sin(Math.min(wedge(c), 180 * DEG) / 2)))), d = Math.min(need, FAR);
-        let a = from;
-        for (const c of cells) {
-            const mid = a + wedge(c) / 2, r = c.r * d / need, x = d * Math.cos(mid), y = d * Math.sin(mid);
-            b.branch([0, 0, 1], [x, y, r / NODE], c.p);
-            for (let t = 0.3; t < 0.95; t += 0.05) b.lines.push([x * t, y * t, STD_WIDTH / 2]);
-            b.add(c.b, x, y, r / c.unit);
-            a += wedge(c);
-        }
         return b;
     };
-    // The children of the person or joint at (0, 0), below it; on a stem when they would
-    // otherwise come too close to what is there already.
-    const below = (b, list, rest, p) => {
-        const kids = brood(list, 22 * DEG, 158 * DEG, CHILD_R);
-        let best = null;
-        for (const y of [0, 0.5, 0.7, 0.9]) {
-            const k = largest([{ b: kids, x: 0, y }], rest, 1);
-            if (!best || k > best.k + 0.05) best = { k, y };
-            if (k > 0.6) break;
-        }
-        b.items.unshift({ t: 'group', b: kids, x: 0, y: best.y, k: best.k });
-        b.pieces.push(...moved(kids.pieces, 0, best.y, best.k));
-        if (best.y) { b.items.unshift({ t: 'branch', a: [0, 0, 1], b: [0, best.y, 0.8], p }); b.joint(0, best.y); }
+    // People hanging from a bar at y, in rows of `cols` from x outwards. Further rows
+    // are fed by a line down the far side. The bar begins at `from`.
+    const grid = (b, ids, size, cols, x, y, dir, from) => {
+        const cells = ids.map(cell), at = j => x + dir * (size / 2 + j * (size + GAP)), rows = Math.ceil(cells.length / cols), step = size + DROP + GAP;
+        const side = at(cols - 1) + dir * (size / 2 + GAP / 2), end = rows > 1 ? side : at(cells.length - 1);
+        b.line([Math.min(from, end, at(0)), y], [Math.max(from, end, at(0)), y]);
+        if (rows > 1) b.line([side, y], [side, y + (rows - 1) * step]);
+        cells.forEach((c, i) => {
+            const row = Math.floor(i / cols), n = Math.min(cols, cells.length - row * cols), cx = at(dir > 0 ? i % cols : n - 1 - i % cols), top = y + row * step;
+            if (row && i % cols === 0) b.line([side, top], [at(0), top]);
+            b.line([cx, top], [cx, top + DROP]);
+            b.add(c, cx, top + DROP + size / 2, size);
+        });
+    };
+    // Children centred below (0, 0), clear of what is there already.
+    const below = (b, ids, start) => {
+        const n = ids.length, cols = n < 6 ? n : n < 11 ? Math.ceil(n / 2) : Math.ceil(n / 3), size = n < 4 ? 0.92 : n < 6 ? 0.8 : 0.7;
+        const wide = cols * size + (cols - 1) * GAP, kids = new Block(), rest = [...b.rects];
+        grid(kids, ids, size, cols, -wide / 2, 0, 1, 0);
+        let y = R + BAR;
+        while (meet(placed(kids.rects, 0, y, 1), rest, GAP / 2) && y < 30) y += 0.05;
+        b.line([0, start], [0, y]);
+        b.add(kids, 0, y, 1);
+    };
+    // Two people joined by a line with its middle at (0, 0).
+    const couple = (l, r, married) => {
+        const b = new Block();
+        let a = R + MARK + GAP;
+        while (meet(placed(l.rects, -a, 0, 1), placed(r.rects, a, 0, 1), GAP) && a < 60) a += 0.05;
+        b.line([-a + R, 0], [a - R, 0]);
+        b.add(l, -a, 0, 1);
+        b.add(r, a, 0, 1);
+        if (married) b.mark(0, 0);
+        return b;
     };
 
-    // A person at (0, 0) with their parents above and their brothers and sisters on one
-    // side (-1 left, 1 right). Their other families are beside them: on the other side
-    // when brothers and sisters need this one and there is room (`free`).
-    const person = (id, side, free = false) => {
+    // A person at (0, 0). Other partners are beside them on the outer side (-1 left, 1
+    // right), brothers and sisters beyond those, and their parents above.
+    const person = (id, side, level) => {
         const b = new Block(), p = fam.get(id);
         b.node(p, 0, 0);
-        const hand = free && p.birth.some(f => !done.has(f) && f.children.length > 1) ? -side : side;
-        p.own.filter(take).forEach((f, i) => {
-            const mate = f.parents.find(x => x !== id), inner = new Block();
-            if (mate) inner.add(person(mate, 1), 0, 0, 1);
-            if (f.children.length) below(inner, f.children, [...inner.pieces], mate ? fam.get(mate) : p);
-            const what = f.step ? 'Stepchildren' : mate ? (f.children.length ? 'Family with ' : '') + fam.get(mate).name : 'Other children';
-            const a = [0, -48, 180, 228][i % 4] * DEG, x = hand * 0.8 * Math.cos(a), y = 0.8 * Math.sin(a), q = mate ? fam.get(mate) : p;
-            b.items.unshift({ t: 'branch', a: [0, 0, 0.7], b: [x, y, 0.7], p: q });
-            b.add(disc(mate ? q : null, what, inner, id), x, y, 0.27);
-        });
+        let edge = R;
+        for (const f of p.own) {
+            if (!take(f)) continue;
+            const mate = f.parents.find(x => x !== id), inner = mate ? person(mate, 1, 0) : f.children.length ? packed(f.children) : null, q = 0.74;
+            if (!inner) continue;
+            if (mate && f.children.length) below(inner, f.children, R);
+            const single = mate && inner.items.length === 1 && inner.items[0].t === 'node';
+            b.line([side * edge, 0], [side * (edge + 0.2), 0]);
+            b.add(single ? inner : disc(mate ? fam.get(mate) : null, mate ? fam.get(mate).name : f.step ? 'Stepchildren' : 'Other children', inner, id), side * (edge + 0.2 + q / 2), 0, q);
+            edge += 0.2 + q;
+        }
         const f = p.birth.find(take);
         if (!f) return b;
-        const top = -RISE, sibs = f.children.filter(c => c !== id), under = [];
-        under.push({ t: 'branch', a: [0, 0, 1], b: [0, top, 0.8], p });
-        if (f.parents.length < 2) {
-            const q = person(f.parents[0], side, true), y = top - LIFT - 0.1, k = largest([{ b: q, x: 0, y }], [...b.pieces, [0, top, JOINT]], RATIO);
-            under.push({ t: 'branch', a: [0, top, 0.8], b: [0, y, k], p: fam.get(f.parents[0]) });
-            b.add(q, 0, y, k);
-        } else {
-            const [l, r] = f.parents.map((x, i) => person(x, i ? 1 : -1, true)), y = top - LIFT;
-            let best = null;  // move the parents apart until there is room for the usual ratio
-            for (let a = 0.6; a < 1.7; a += 0.1) {
-                const k = largest([{ b: l, x: -a, y }, { b: r, x: a, y }], [...b.pieces, [0, top, JOINT]], RATIO), score = k / (1 + 0.35 * a);
-                if (!best || score > best.score) best = { a, k, score };
-            }
-            for (const [q, x, i] of [[l, -best.a, 0], [r, best.a, 1]]) {
-                under.push({ t: 'branch', a: [0, top, 0.8], b: [x, y, best.k], p: fam.get(f.parents[i]) });
-                b.add(q, x, y, best.k);
-            }
-        }
-        b.joint(0, top);
+        const sibs = f.children.filter(c => c !== id), bar = -(R + BAR);
+        const part = (x, s) => level + 1 < LEVELS ? person(x, s, level + 1) : cell(x);
+        const [l, r] = f.parents.length > 1 ? [part(f.parents[0], -1), part(f.parents[1], 1)] : [part(f.parents[0], side), null];
+        const over = r ? couple(l, r, f.kind === 'Married') : l;
+        let x = 0;
         if (sibs.length) {
-            const others = b.pieces.filter(q => !(q[0] === 0 && q[1] === top));
-            const s = side < 0 ? brood(sibs, 112 * DEG, 186 * DEG, SIBLING_R) : brood(sibs.reverse(), -6 * DEG, 68 * DEG, SIBLING_R);
-            const k = largest([{ b: s, x: 0, y: top }], others, 1, true);
-            under.push({ t: 'group', b: s, x: 0, y: top, k });
-            b.pieces.push(...moved(s.pieces, 0, top, k));
+            const n = sibs.length, size = n < 2 ? 0.8 : n < 5 ? 0.66 : 0.54, start = side * (edge + GAP * 1.5);
+            x = (start + side * size / 2) / 2;
+            grid(b, sibs, size, n < 3 ? 1 : n < 7 ? 2 : 3, start, bar, side, 0);
         }
-        b.items.unshift(...under);
+        const rest = [...b.rects];
+        let y = bar - BAR - R * UP;
+        while (meet(placed(over.rects, x, y, UP), rest, GAP) && y > -30) y -= 0.05;
+        b.line([0, -R], [0, bar]);
+        b.line([x, bar], [x, y + (r ? (f.kind === 'Married' ? MARK : 0) : R) * UP]);
+        b.add(over, x, y, UP);
         return b;
     };
     // A person with their partner beside them and their children below.
     const household = id => {
-        const b = new Block(), p = fam.get(id);
-        const f = p.own.filter(g => !done.has(g)).sort((x, y) => (y.children.length > 0) - (x.children.length > 0) || (y.parents.length - x.parents.length) || weigh(y, id) - weigh(x, id))[0];
-        if (!f) return person(id, -1);
+        const p = fam.get(id), open = p.own.filter(g => !done.has(g));
+        if (p.group && open.length && p.birth.every(f => done.has(f))) { open.forEach(take); return packed(open.flatMap(f => f.children)); }
+        const f = open.sort((x, y) => (y.children.length > 0) - (x.children.length > 0) || y.parents.length - x.parents.length || y.children.length - x.children.length)[0];
+        if (!f) return person(id, -1, 0);
         take(f);
-        const mate = f.parents.find(x => x !== id), l = person(id, -1);
-        if (mate) {
-            const r = person(mate, 1);
-            let a = 0.62;
-            while (touch(moved(l.pieces, -a, 0, 1), moved(r.pieces, a, 0, 1)) && a < 6) a += 0.05;
-            b.branch([-a, 0, 1], [0, 0, 0.8], p);
-            b.branch([a, 0, 1], [0, 0, 0.8], fam.get(mate));
-            b.add(l, -a, 0, 1);
-            b.add(r, a, 0, 1);
-            b.joint(0, 0);
-        } else b.add(l, 0, 0, 1);
-        if (f.children.length) below(b, f.children, mate ? b.pieces.slice(0, -1) : [...b.pieces], p);
+        const mate = f.parents.find(x => x !== id), l = person(id, -1, 0), b = mate ? couple(l, person(mate, 1, 0), f.kind === 'Married') : l;
+        if (f.children.length) below(b, f.children, mate ? (f.kind === 'Married' ? MARK : 0) : R);
         return b;
     };
     const out = household(focus);
@@ -181,8 +162,7 @@ export function buildChart(fam, focus) {
 // Every block's bounds, for culling and fitting.
 function finish(b) {
     for (const i of b.items) { if (i.b?.items) finish(i.b); if (i.sub) finish(i.sub.b); }
-    b.x0 = Math.min(...b.pieces.map(p => p[0] - p[2])); b.x1 = Math.max(...b.pieces.map(p => p[0] + p[2]));
-    b.y0 = Math.min(...b.pieces.map(p => p[1] - p[2])); b.y1 = Math.max(...b.pieces.map(p => p[1] + p[2]));
+    [b.x0, b.y0, b.x1, b.y1] = [0, 1, 2, 3].map(n => span(b.rects, n));
 }
 
 export class ZoomChart {
@@ -279,84 +259,67 @@ export class ZoomChart {
     paint(b, x, y, k, alpha) {
         if (x + b.x1 * k < 0 || x + b.x0 * k > this.w || y + b.y1 * k < 0 || y + b.y0 * k > this.hgt || (b.x1 - b.x0) * k < 3) return;
         const ctx = this.ctx;
-        for (const i of b.items) if (i.t === 'branch') this.branch(i, x, y, k, alpha);
+        ctx.globalAlpha = alpha;
+        ctx.strokeStyle = css(this.theme.fg);
+        ctx.lineWidth = clamp(k * 0.022, 0.6, 5);
+        ctx.beginPath();
+        for (const i of b.items) if (i.t === 'line') i.pts.forEach(([px, py], n) => n ? ctx.lineTo(x + px * k, y + py * k) : ctx.moveTo(x + px * k, y + py * k));
+        ctx.stroke();
         for (const i of b.items) {
             const cx = x + i.x * k, cy = y + i.y * k;
             if (i.t === 'group') this.paint(i.b, cx, cy, k * i.k, alpha);
-            else if (i.t !== 'branch') this.disc(i, cx, cy, x, y, k, alpha);
+            else if (i.t === 'mark') this.mark(cx, cy, i.r * k, alpha);
+            else if (i.t !== 'line') this.disc(i, cx, cy, x, y, k, alpha);
         }
+    }
+    mark(cx, cy, r, alpha) {  // M, for married
+        const ctx = this.ctx;
+        ctx.globalAlpha = alpha;
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, 2 * Math.PI);
+        ctx.fillStyle = css(this.theme.bg);
+        ctx.fill();
+        ctx.lineWidth = clamp(r * 0.12, 0.6, 3);
+        ctx.strokeStyle = ctx.fillStyle = css(this.theme.fg);
+        ctx.stroke();
+        if (r < 4) return;
+        ctx.font = `${r * 1.15}px ${FONT}`;
+        ctx.fillText('M', cx, cy + r * 0.06);
     }
     // As the fractal tree colours a clade: the chosen hue with the theme's brightness.
     color(p, bright = 1) {
         const [h, s] = toHsv(p?.color || '#8f96a3');
         return hsv(h, s, Math.min(1, this.theme.val * bright));
     }
-    // A tapering, slightly bowed branch.
-    branch({ a, b, p }, x, y, k, alpha) {
-        const ctx = this.ctx, ax = x + a[0] * k, ay = y + a[1] * k, bx = x + b[0] * k, by = y + b[1] * k, dx = bx - ax, dy = by - ay, len = Math.hypot(dx, dy);
-        if (len < 1) return;
-        const wa = Math.max(0.6, a[2] * k * STD_WIDTH) / 2, wb = Math.max(0.6, b[2] * k * STD_WIDTH) / 2, nx = -dy / len, ny = dx / len;
-        const bow = Math.abs(dx) < 1e-6 * k || Math.abs(dy) < 1e-6 * k ? 0 : 0.06 * len * Math.sign(dx * dy), mx = (ax + bx) / 2 + nx * bow, my = (ay + by) / 2 + ny * bow, wm = (wa + wb) / 2;
-        ctx.globalAlpha = alpha;
-        ctx.beginPath();
-        ctx.moveTo(ax + nx * wa, ay + ny * wa);
-        ctx.quadraticCurveTo(mx + nx * wm, my + ny * wm, bx + nx * wb, by + ny * wb);
-        ctx.lineTo(bx - nx * wb, by - ny * wb);
-        ctx.quadraticCurveTo(mx - nx * wm, my - ny * wm, ax - nx * wa, ay - ny * wa);
-        ctx.closePath();
-        ctx.fillStyle = css(this.color(p, 0.7));
-        ctx.fill();
-        for (const [cx, cy, cr] of [[ax, ay, wa], [bx, by, wb]]) {  // round ends, so branches run into each other
-            ctx.beginPath();
-            ctx.arc(cx, cy, cr, 0, 2 * Math.PI);
-            ctx.fill();
-        }
-    }
     disc(i, cx, cy, x, y, k, alpha) {
         const r = i.r * k, ctx = this.ctx, t = this.theme;
         if (cx + r < 0 || cx - r > this.w || cy + r < 0 || cy - r > this.hgt || r < 0.4) return;
-        const open = i.sub ? clamp((r - 95) / 70, 0, 1) : 0, on = i.p && i.p.id === this.sel, full = this.color(i.p), back = full.map((v, n) => Math.round(t.bg[n] + (v - t.bg[n]) * 0.13));
-        // A disc with a family inside fades from a solid person to a window on it.
-        const fill = i.sub ? full.map((v, n) => Math.round(v + (back[n] - v) * open)) : full;
+        const open = i.sub ? clamp((r - 120) / 50, 0, 1) : 0, on = i.p && i.p.id === this.sel, full = this.color(i.p);
+        const fill = i.sub ? full.map((v, n) => Math.round(t.bg[n] + (v - t.bg[n]) * (0.3 - 0.2 * open))) : full;
         ctx.globalAlpha = alpha;
         ctx.beginPath();
         ctx.arc(cx, cy, r, 0, 2 * Math.PI);
         ctx.fillStyle = css(fill);
         ctx.fill();
-        ctx.lineWidth = clamp(r * (i.sub ? 0.06 : 0.12), 0.6, 3);
-        ctx.strokeStyle = css(this.color(i.p, 0.65));
+        ctx.lineWidth = on ? clamp(r * 0.07, 2, 5) : clamp(r * (i.sub ? 0.035 : 0.06), 0.6, 3);
+        ctx.strokeStyle = css(on ? t.accent : i.sub ? full : this.color(i.p, 0.65));
         ctx.stroke();
-        if (i.sub && r > 14 && open < 1) {  // a second rim: there is more inside
-            ctx.beginPath();
-            ctx.arc(cx, cy, r + Math.max(2.5, r * 0.07), 0, 2 * Math.PI);
-            ctx.lineWidth = clamp(r * 0.03, 1, 2);
-            ctx.globalAlpha = alpha * (1 - open);
-            ctx.stroke();
-        }
-        if (on) {
-            ctx.globalAlpha = alpha;
-            ctx.beginPath();
-            ctx.arc(cx, cy, r + (i.sub && open < 1 ? Math.max(6, r * 0.11) : 4), 0, 2 * Math.PI);
-            ctx.lineWidth = 2;
-            ctx.strokeStyle = css(t.accent);
-            ctx.stroke();
-        }
         if (alpha > 0.5) this.hits.push([cx, cy, r, i.p?.id || i.of, !!i.sub]);
-        if (open > 0) this.paint(i.sub.b, x + i.x * k + i.sub.x * r, y + i.y * k + i.sub.y * r, r * i.sub.k, alpha * open);
-        if (open < 1) {
-            ctx.globalAlpha = alpha * (1 - open);
+        // The family inside: a faint miniature behind the name, then in full.
+        if (i.sub && r > 30) this.paint(i.sub.b, x + i.x * k + i.sub.x * k, y + i.y * k + i.sub.y * k, k * i.sub.k, alpha * (open ? Math.max(0.1, open) : 0.1));
+        if (open < 0.5) {
             const lum = 0.299 * fill[0] + 0.587 * fill[1] + 0.114 * fill[2];
-            this.label(i.title || i.p.name, cx, cy, r, lum > 140 ? '#10131e' : '#f4f6fb');
+            ctx.globalAlpha = alpha * (1 - 2 * open);
+            this.label(i.title || i.p.name, i.p?.dates || '', cx, cy, r, lum > 140 ? '#10131e' : '#f4f6fb');
         }
     }
-    // The name at the largest size whose lines stay inside the disc.
-    label(s, cx, cy, r, color) {
-        const ctx = this.ctx;
-        let fit = this.memo.get(s);
+    // The name, with the dates below it, at the largest size that stays inside the disc.
+    label(s, dates, cx, cy, r, color) {
+        const ctx = this.ctx, key = s + '|' + dates;
+        let fit = this.memo.get(key);
         if (!fit) {
-            ctx.font = `100px ${FONT}`;
-            const words = s.split(' ');
-            for (let n = 1; n <= Math.min(6, words.length); ++n) {
+            const words = s.split(' '), width = (l, w) => { ctx.font = `${w} 100px ${FONT}`; return ctx.measureText(l).width / 100; };
+            for (let n = 1; n <= Math.min(5, words.length); ++n) {
                 const lines = [], goal = s.length / n;
                 let line = '';
                 for (const q of words) {
@@ -364,23 +327,26 @@ export class ZoomChart {
                     else line = line ? line + ' ' + q : q;
                 }
                 lines.push(line);
-                const wide = Math.max(...lines.map(l => ctx.measureText(l).width)) / 100, size = 0.88 / Math.hypot(wide / 2, lines.length * 0.6);
-                if (!fit || size > fit.size) fit = { lines, size };
+                const rows = lines.map(l => ({ l, w: 600, z: 1 }));
+                if (dates) rows.push({ l: dates, w: 400, z: 0.78 });
+                const tall = rows.reduce((m, q) => m + q.z * 1.2, 0);
+                let y = -tall / 2, far = 0;
+                for (const q of rows) { q.y = y + q.z * 0.6; y += q.z * 1.2; far = Math.max(far, Math.hypot(width(q.l, q.w) * q.z / 2, Math.abs(q.y) + q.z * 0.4)); }
+                if (!fit || 0.9 / far > fit.size) fit = { rows, size: 0.9 / far };
             }
-            this.memo.set(s, fit);
+            this.memo.set(key, fit);
         }
         const px = Math.min(fit.size * r, 90);
-        if (px < 6) return;
-        ctx.font = `${px}px ${FONT}`;
+        if (px < 5) return;
         ctx.fillStyle = color;
-        fit.lines.forEach((l, i) => ctx.fillText(l, cx, cy + (i - (fit.lines.length - 1) / 2) * px * 1.2));
+        for (const q of fit.rows) { ctx.font = `${q.w} ${px * q.z}px ${FONT}`; ctx.fillText(q.l, cx, cy + q.y * px); }
     }
 
     // ---- input
     tap(x, y) {
         for (let i = this.hits.length - 1; i >= 0; --i) {
             const [cx, cy, r, id, holds] = this.hits[i];
-            if (Math.hypot(x - cx, y - cy) > Math.max(r, 9)) continue;
+            if (Math.hypot(x - cx, y - cy) > r + 6) continue;
             if (holds && r > 165) return;  // the background of a disc that is open
             this.h.select(id);
             if (holds) {
