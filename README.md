@@ -140,6 +140,25 @@ Sample cladograms are in the [`samples`](samples) directory.
 
 To publish a tree for viewing only, put its JSON file in a `trees` directory at the top of the repository. It opens by name in the same way and is not listed in the editor's Samples menu. It is still public, like everything else in the repository.
 
+### Beta: people with more than one parent
+
+[`beta.html`](https://docrountree.github.io/treefern/beta.html) is an experimental web version for family trees. In the ordinary format each clade has one mother clade. In the beta, people are joined by edges that are followed from both ends, so a person can have several parents.
+
+- The selected person is in the centre, with ancestors above, descendants below, siblings to the left, and partners and other relatives to the right. Select anyone to put them in the centre.
+- Siblings are worked out from shared parents. Relationships whose parents are not known are stored as labelled links and drawn with dashed lines.
+- `beta.html?file=name` views a file from `trees` without editing commands. `view.html?file=name` goes there by itself for beta files.
+- It opens ordinary TreeFern files, but its own files do not open in the desktop app or the main editor.
+
+A beta file has `"format": "treefern-graph-beta"`, a `focus` id, a list of `people` (`id`, `name`, `info`, optional `color` and `images`) and a list of `edges`, each stored once:
+
+```json
+{ "type": "parent",  "from": "parent id", "to": "child id" }
+{ "type": "partner", "from": "a", "to": "b", "label": "Married" }
+{ "type": "link",    "from": "a", "to": "b", "label": "Grandchildren", "back": "Grandmother" }
+```
+
+The format may still change.
+
 ## File format
 
 A cladogram is a JSON object with the id of the root clade and a flat list of clades. Every clade except the root names its mother clade in `parent`.

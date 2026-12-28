@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TreeFern beta</title>
+<meta name="description" content="An experimental TreeFern for family trees, where a person can have more than one parent.">
+<meta name="theme-color" content="#0e111a">
+<link rel="icon" href="treefern.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="view.css">
+<link rel="stylesheet" href="beta.css">
+</head>
+<body class="viewer beta">
+<header class="bar">
+  <a class="brand" href="./" title="TreeFern"><img src="treefern.svg" alt="TreeFern" width="28" height="28"></a>
+  <h1 id="treeName" class="tree-name"></h1>
+  <span class="channel">beta</span>
+  <div class="bar-actions">
+    <span id="fileBtns" class="file-btns" hidden>
+      <button id="newBtn">New</button><button id="openBtn">Open</button><button id="saveBtn">Download</button><button id="undoBtn">Undo</button>
+    </span>
+    <button class="icon-btn" id="backBtn" title="Back to the starting person" aria-label="Back to the starting person">
+      <svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></svg>
+    </button>
+    <button class="icon-btn" id="themeBtn" title="Light or dark" aria-label="Light or dark">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+    </button>
+    <button class="icon-btn" id="fitBtn" title="Fit the chart (Home)" aria-label="Fit the chart">
+      <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="stage">
+  <svg id="chart" aria-label="Relationship chart"></svg>
+  <p class="hint">Parents are above, children below. Select anyone to put them in the centre.</p>
+  <div id="message" class="message" hidden></div>
+  <div class="zoom-btns">
+    <button class="icon-btn" id="zoomIn" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button class="icon-btn" id="zoomOut" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  </div>
+</main>
+
+<aside id="panel" class="panel">
+  <button id="sheetHandle" class="sheet-handle" aria-label="Expand or collapse the panel"><span></span></button>
+  <div class="search">
+    <input id="search" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off" spellcheck="false">
+    <ul id="results" class="results" hidden></ul>
+  </div>
+  <section id="details">
+    <h2 id="title"></h2>
+    <div id="editBtns" class="actions" hidden>
+      <button id="relBtn">Add relative…</button><button id="editBtn">Edit…</button><button id="removeBtn" class="danger">Remove</button>
+    </div>
+    <div id="relations"></div>
+    <div id="info" class="info"></div>
+    <div id="pics" class="pics"></div>
+  </section>
+</aside>
+
+<dialog id="relDlg"><form method="dialog" id="relForm">
+  <h2 id="relTitle"></h2>
+  <label>They are this person's <select id="relKind">
+    <option value="parent">parent</option><option value="child">child</option><option value="partner">partner</option><option value="link">other relative…</option></select></label>
+  <label id="relLabelRow" hidden>Relationship (for example, Cousin) <input id="relLabel" autocomplete="off"></label>
+  <label>Name <input id="relName" autocomplete="off" required></label>
+  <fieldset class="choice who" id="relWho"></fieldset>
+  <fieldset class="choice who" id="relAlso"></fieldset>
+  <p id="relError" class="dlg-hint error" role="alert"></p>
+  <div class="dlg-buttons"><button type="button" id="relCancel">Cancel</button><button class="primary" id="relOk">Add</button></div>
+</form></dialog>
+
+<dialog id="editDlg"><form method="dialog" id="editForm">
+  <h2>Edit person</h2>
+  <label>Name <input id="editName" required autocomplete="off"></label>
+  <label>Notes <textarea id="editInfo" rows="8"></textarea></label>
+  <div class="dlg-buttons"><button type="button" id="editCancel">Cancel</button><button class="primary">OK</button></div>
+</form></dialog>
+<input type="file" id="fileInput" accept=".json,application/json" hidden>
+<script type="module" src="js/beta.js"></script>
+</body>
+</html>

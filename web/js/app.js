@@ -4,6 +4,7 @@ import { TreeView, THEMES } from './view.js';
 import { STANDARD, STYLES, STYLE_NAMES, DEFAULT_SPREAD, DEFAULT_SHRINK, DEFAULT_CURL } from './layout.js';
 import { DEG, C, clamp } from './geom.js';
 import { linkified, searchTree } from './text.js';
+import { setupSheet } from './sheet.js';
 
 let SAMPLES = [];  // [{file, title}], listed from samples/ when the site is built (see build-site.sh)
 const MAX_SEARCH = 200, MAX_RECENT = 8;
@@ -62,7 +63,7 @@ function showToast(s) {
 function hover(id, x, y) {
     hideTip();
     const n = doc.find(id);
-    if (n && n.info.trim()) hover.timer = setTimeout(() => showTip(n, x, y), 450);
+    if (n && n.info.trim() && !view.insetBottom) hover.timer = setTimeout(() => showTip(n, x, y), 450);
 }
 function showTip(n, x, y) {
     const t = $('tip'), b = document.createElement('b');
@@ -223,18 +224,20 @@ function renderCrumbs(n) {
 }
 
 $('upBtn').addEventListener('click', () => { const n = sel(); if (n && n.parent) goTo(n.parent); });
-$('sheetHandle').addEventListener('click', () => $('panel').classList.toggle('expanded'));
-$('title').addEventListener('click', () => { if (narrow.matches) $('panel').classList.toggle('expanded'); });
 
-// Keep the tree centred in the part of the canvas the bottom sheet leaves free.
-new ResizeObserver(() => {
-    view.insetBottom = narrow.matches ? $('panel').getBoundingClientRect().height : 0;
-}).observe($('panel'));
+// Keep the tree centred in the part of the canvas the bottom sheet leaves free,
+// and the selected clade out from under it.
+setupSheet($('panel'), $('sheetHandle'), $('title'), h => {
+    view.insetBottom = h;
+    view.revealSelected();
+});
 
 // ---------------------------------------------------------------- selection & navigation
 function select(id) {
+    if (id !== view.selId) $('panel').scrollTop = 0;
     view.selId = id || '';
     refresh();
+    view.revealSelected();
 }
 function goTo(n) {
     view.selId = n.id;

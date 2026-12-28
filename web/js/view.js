@@ -229,6 +229,13 @@ export class TreeView {
         if (!ok || (this.disks() ? s < 30 || s > lo * 0.6 : s < 15)) this.focusOn(n);
     }
 
+    // Slide the view up when the phone's bottom sheet covers the selected clade.
+    revealSelected() {
+        const n = this.doc.find(this.selId), f = this.insetBottom && !this.camAnim && n ? this.screenFrame(n) : null;
+        const floor = this.height - this.insetBottom - 40;
+        if (f && f.o.y > floor && f.o.y < this.height) { this.panBy(C(0, floor - f.o.y)); this.viewUpdated(); }
+    }
+
     zoomAt(factor, p = this.centre()) {
         this.following = false;
         this.zoomBy(factor, p);

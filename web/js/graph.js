@@ -1,0 +1,122 @@
+// The beta's data: people joined by edges that are read from both ends.
+//   {"format": "treefern-graph-beta", "title"?, "focus": id,
+//    "people": [{id, name, info, color?, images?}, ...],
+//    "edges": [{"type": "parent",  "from": parent, "to": child},
+//              {"type": "partner", "from": a, "to": b, "label"?: "Married"},
+//              {"type": "link",    "from": a, "to": b, "label": what b is to a, "back": what a is to b}]}
+// Each relationship is stored once. A person may have any number of parents;
+// siblings are never stored, but worked out from shared parents. A "link" is for
+// relationships whose parents are not known. The file has no "nodes" or "root",
+// so the desktop app and the editor refuse it instead of damaging it.
+import { newId, IMAGE_URL, fromJson as treeFromJson, walk } from './model.js';
+
+const str = v => typeof v === 'string' ? v : '';
+export class Graph {
+    constructor() { this.people = new Map(); this.edges = []; this.focus = ''; this.title = ''; }
+
+    static from(top) {
+        const g = new Graph();
+        if (!top || typeof top !== 'object') throw new Error('top level must be an object');
+        g.title = str(top.title);
+        if (!Array.isArray(top.edges)) {  // an ordinary TreeFern file: mother clades become parents
+            const root = treeFromJson(top);
+            walk(root, n => {
+                g.people.set(n.id, { id: n.id, name: n.name, info: n.info, color: n.color || (n.parent ? g.people.get(n.parent.id).color : ''), images: n.images });
+                if (n.parent) g.edges.push({ type: 'parent', from: n.parent.id, to: n.id });
+            });
+            g.focus = root.id;
+            return g;
+        }
+        for (const o of Array.isArray(top.people) ? top.people : []) {
+            if (!o || !str(o.id) || g.people.has(o.id)) continue;
+            g.people.set(o.id, { id: o.id, name: str(o.name) || 'Unnamed', info: str(o.info), color: /^#[0-9a-f]{6}$/i.test(o.color) ? o.color : '',
+                                 images: Array.isArray(o.images) ? o.images.filter(s => typeof s === 'string' && IMAGE_URL.test(s)) : [] });
+        }
+        if (!g.people.size) throw new Error('it has no people');
+        for (const e of top.edges)
+            if (e && g.people.has(e.from) && g.people.has(e.to)) g.connect(e.type, e.from, e.to, str(e.label), str(e.back));
+        g.focus = g.people.has(top.focus) ? top.focus : g.people.keys().next().value;
+        return g;
+    }
+
+    toJson() {
+        return { format: 'treefern-graph-beta', ...(this.title ? { title: this.title } : {}), focus: this.focus,
+                 people: [...this.people.values()].map(({ id, name, info, color, images }) =>
+                     ({ id, name, info, ...(color ? { color } : {}), ...(images.length ? { images } : {}) })),
+                 edges: this.edges };
+    }
+
+    get(id) { return this.people.get(id); }
+    parents(id) { return this.edges.filter(e => e.type === 'parent' && e.to === id).map(e => this.get(e.from)); }
+    children(id) { return this.edges.filter(e => e.type === 'parent' && e.from === id).map(e => this.get(e.to)); }
+    partners(id) {
+        return this.edges.filter(e => e.type === 'partner' && (e.from === id || e.to === id))
+            .map(e => ({ who: this.get(e.from === id ? e.to : e.from), label: e.label || 'Partner' }));
+    }
+    // Other relationships, seen from this end: [[label, [people]], ...]
+    links(id) {
+        const by = new Map();
+        for (const e of this.edges) {
+            if (e.type !== 'link' || (e.from !== id && e.to !== id)) continue;
+            const label = e.from === id ? e.label : e.back;
+            if (!by.has(label)) by.set(label, []);
+            by.get(label).push(this.get(e.from === id ? e.to : e.from));
+        }
+        return [...by];
+    }
+    // People with a parent in common, grouped by which parents: [[label, [people]], ...]
+    siblings(id) {
+        const mine = this.parents(id), by = new Map(), seen = new Set([id]);
+        for (const p of mine)
+            for (const s of this.children(p.id)) {
+                if (seen.has(s.id)) continue;
+                seen.add(s.id);
+                const theirs = new Set(this.parents(s.id).map(x => x.id)), shared = mine.filter(x => theirs.has(x.id));
+                const label = shared.length < Math.max(mine.length, theirs.size) ? `Siblings through ${shared[0].name}` : 'Siblings';
+                if (!by.has(label)) by.set(label, []);
+                by.get(label).push(s);
+            }
+        return [...by];
+    }
+    isAncestor(a, id) {  // a is id, or one of id's ancestors
+        const seen = new Set(), todo = [id];
+        while (todo.length) {
+            const x = todo.pop();
+            if (x === a) return true;
+            if (seen.has(x)) continue;
+            seen.add(x);
+            todo.push(...this.parents(x).map(p => p.id));
+        }
+        return false;
+    }
+
+    // Returns an error message, or ''.
+    connect(type, from, to, label = '', back = '') {
+        if (from === to) return 'A person cannot be linked to themselves';
+        if (type === 'parent') {
+            if (this.edges.some(e => e.type === type && e.from === from && e.to === to)) return 'They are already parent and child';
+            if (this.isAncestor(to, from)) return `${this.get(to).name} is already an ancestor of ${this.get(from).name}`;
+            this.edges.push({ type, from, to });
+        } else if (type === 'partner') {
+            if (this.partners(from).some(p => p.who.id === to)) return 'They are already partners';
+            this.edges.push({ type, from, to, ...(label ? { label } : {}) });
+        } else if (type === 'link') this.edges.push({ type, from, to, label: label || 'Related', back: back || label || 'Related' });
+        else return 'Unknown kind of relationship';
+        return '';
+    }
+    add(name) {
+        const p = { id: newId(), name, info: '', color: '', images: [] };
+        this.people.set(p.id, p);
+        return p;
+    }
+    remove(id) {
+        this.people.delete(id);
+        this.edges = this.edges.filter(e => e.from !== id && e.to !== id);
+        if (this.focus === id) this.focus = this.people.keys().next().value;
+    }
+    search(q) {
+        const rank = n => { const i = n.toLowerCase().indexOf(q); return i < 0 ? 9 : i === 0 ? 0 : /[^\p{L}\p{N}]/u.test(n[i - 1]) ? 1 : 2; };
+        return [...this.people.values()].map(p => [rank(p.name), p]).filter(x => x[0] < 9)
+            .sort((a, b) => a[0] - b[0] || a[1].name.localeCompare(b[1].name)).map(x => x[1]);
+    }
+}

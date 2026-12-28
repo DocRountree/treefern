@@ -6,10 +6,10 @@ import { Doc, fromJson, countDesc } from './model.js';
 import { TreeView, THEMES } from './view.js';
 import { STANDARD, STYLES, STYLE_NAMES } from './layout.js';
 import { linkified, searchTree } from './text.js';
+import { setupSheet } from './sheet.js';
 
 const MAX_SEARCH = 200;
 const $ = id => document.getElementById(id);
-const narrow = matchMedia('(max-width: 760px)');
 const params = new URLSearchParams(location.search);
 
 const doc = new Doc();
@@ -27,7 +27,7 @@ const sel = () => doc.find(view.selId);
 function hover(id, x, y) {
     hideTip();
     const n = doc.find(id);
-    if (n && n.info.trim()) hover.timer = setTimeout(() => showTip(n, x, y), 450);
+    if (n && n.info.trim() && !view.insetBottom) hover.timer = setTimeout(() => showTip(n, x, y), 450);
 }
 function showTip(n, x, y) {
     const t = $('tip'), b = document.createElement('b'), info = n.info.trim();
@@ -43,8 +43,10 @@ for (const ev of ['pointerdown', 'wheel']) $('tree').addEventListener(ev, hideTi
 
 // ---------------------------------------------------------------- selection and panel
 function select(id) {
+    if (id !== view.selId) $('panel').scrollTop = 0;
     view.selId = id || '';
     renderPanel();
+    view.revealSelected();
     view.draw();
 }
 function goTo(n) {
@@ -112,13 +114,13 @@ function renderPanel() {
 $('foldBtn').addEventListener('click', () => fold(sel()));
 $('picClose').addEventListener('click', () => $('picDlg').close());
 $('picDlg').addEventListener('click', e => { if (e.target === $('picDlg')) $('picDlg').close(); });
-$('sheetHandle').addEventListener('click', () => $('panel').classList.toggle('expanded'));
-$('title').addEventListener('click', () => { if (narrow.matches) $('panel').classList.toggle('expanded'); });
 
-// Keep the tree centred in the part of the canvas the phone's bottom sheet leaves free.
-new ResizeObserver(() => {
-    view.insetBottom = narrow.matches ? $('panel').getBoundingClientRect().height : 0;
-}).observe($('panel'));
+// Keep the tree centred in the part of the canvas the bottom sheet leaves free,
+// and the selected clade out from under it.
+setupSheet($('panel'), $('sheetHandle'), $('title'), h => {
+    view.insetBottom = h;
+    view.revealSelected();
+});
 
 function navigate(d) {
     const n = sel();
@@ -255,7 +257,9 @@ async function start() {
         const r = await fetch(`${folder}/${encodeURIComponent(name)}.json`, { cache: 'no-cache' });
         if (r.status === 404) return showMessage(`There is no tree called “${name}” here.`, samples);
         if (!r.ok) throw new Error(`${r.status} ${r.statusText}`);
-        const top = await r.json(), root = fromJson(top);
+        const top = await r.json();
+        if (Array.isArray(top.edges)) return location.replace('beta.html' + location.search);  // a family file: the beta shows those
+        const root = fromJson(top);
         const title = typeof top.title === 'string' && top.title ? top.title : root.name;
         doc.load(root, name);
         $('treeName').textContent = title;
