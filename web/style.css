@@ -276,25 +276,35 @@ dialog input[type="radio"], dialog input[type="checkbox"] { padding: 0; margin: 
   .hint { display: none; }
   .panel {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
-    max-height: 30vh; padding: 0 12px calc(12px + env(safe-area-inset-bottom));
+    max-height: 46vh; padding: 0 12px calc(12px + env(safe-area-inset-bottom));
     border-left: 0; border-top: 1px solid var(--line);
     border-radius: 16px 16px 0 0; box-shadow: var(--shadow);
     transition: max-height .2s ease;
   }
-  .panel.expanded { max-height: 78vh; }
-  .panel:not(.expanded) .more { display: none; }
+  .panel.expanded { max-height: 85vh; }
+  /* reading first: the notes and pictures come straight after the name */
+  .more { display: flex; flex-direction: column; }
+  .more > * { order: 1; }
+  .more .info, .more .pics { order: 0; }
+  .more h3.for-info { display: none; }
+  .info { font-size: 16px; line-height: 1.5; }
+  .kids { max-height: none; }
+  .kids li { padding: 8px 6px; }
+  .crumbs { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
+  .crumbs button { flex: none; }
   .sheet-handle {
     display: grid; place-items: center; flex: none;
-    height: 22px; margin: 0 -12px; border: 0; background: none;
+    position: sticky; top: 0; z-index: 2; touch-action: none;
+    height: 26px; margin: 0 -12px; border: 0; background: var(--chrome);
   }
   .sheet-handle span { width: 40px; height: 4px; border-radius: 2px; background: var(--dim); opacity: .6; }
-  .actions { grid-template-columns: repeat(4, 1fr); }
-  .actions button { padding: 8px 2px; font-size: 13px; min-height: 40px; }
+  .actions { display: flex; overflow-x: auto; margin-bottom: 10px; }
+  .actions button { flex: none; padding: 8px 12px; font-size: 13px; min-height: 40px; }
   .actions kbd { display: none; }
   #details h2 { font-size: 17px; margin-bottom: 6px; }
   .search input { font-size: 16px; }  /* no zoom-on-focus on iOS */
   .hud { bottom: auto; top: 8px; right: 10px; }
-  .zoom-btns { bottom: calc(30vh + 10px); }
-  .toast { bottom: calc(30vh + 16px); }
+  .zoom-btns { bottom: calc(var(--sheet, 30vh) + 10px); }
+  .toast { bottom: calc(var(--sheet, 30vh) + 16px); }
   dialog input, dialog textarea { font-size: 16px; }
 }

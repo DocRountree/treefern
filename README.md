@@ -140,6 +140,24 @@ Sample cladograms are in the [`samples`](samples) directory.
 
 To publish a tree for viewing only, put its JSON file in a `trees` directory at the top of the repository. It opens by name in the same way and is not listed in the editor's Samples menu. It is still public, like everything else in the repository.
 
+### Beta: zoomable family trees
+
+[`beta.html`](https://docrountree.github.io/treefern/beta.html) is an experimental, view-only page for family trees, where a person can have two parents. The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the code and drawing are TreeFern's own.
+
+- A couple is side by side, with an M where a marriage is recorded. Their children hang from a bar below them, and each person's parents are a smaller couple above.
+- Brothers and sisters are in a grid on the outer side. Other partners are beside a person.
+- A faded circle has more family inside. Select it, or zoom in, to open it.
+- **Redraw from here** puts the selected person at the centre. The panel shows how they are related to the person at the centre.
+- `beta.html?file=name` opens `trees/name.json`. `view.html?file=name` goes there by itself for family files.
+
+A family file has a `focus` id, a list of `people` (`id`, `name`, `info`, optional `dates`, `color`, `images` and `sources`) and a list of `families`:
+
+```json
+{ "parents": ["a", "b"], "children": ["c", "d"], "kind": "Married" }
+```
+
+A family can have `"step": true`. `"likely": { "b": ["c"] }` marks a parent who is probable but not recorded. A person with `"group": true` is a set of grandchildren whose own parents are not known. The desktop app and the main editor do not open these files, and the format may still change.
+
 ## File format
 
 A cladogram is a JSON object with the id of the root clade and a flat list of clades. Every clade except the root names its mother clade in `parent`.

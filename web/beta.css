@@ -1,0 +1,33 @@
+/* The beta's panel and forms, on top of style.css and view.css. */
+.beta .hint { margin: 0; }
+.beta .hint[hidden] { display: none; }
+.beta #info { margin-top: 12px; }
+#relations { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 8px 0; }
+#relations .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+.kin { margin: 0 0 6px; color: var(--dim); }
+.kin:empty { display: none; }
+.centre-btn { margin: 4px 0; border: 0; border-radius: 8px; padding: 8px 12px; background: var(--btn); }
+.centre-btn:hover { background: var(--btn-hover, var(--line)); }
+#relations dt { color: var(--dim); font-size: 13px; padding-top: 3px; max-width: 130px; }
+#relations div { display: flex; flex-wrap: wrap; gap: 2px 4px; }
+#relations button { background: none; border: 0; padding: 3px 6px; color: var(--link); text-align: left; border-radius: 6px; }
+#relations button:hover { background: var(--btn); }
+#path { list-style: none; margin: 6px 0 0; padding: 0; }
+#path button { background: none; border: 0; padding: 3px 0; color: var(--link); text-align: left; }
+#path span { color: var(--dim); font-size: 13px; }
+#pathBox h3 { margin: 18px 0 0; }
+#sources { margin-top: 18px; color: var(--dim); }
+#sources summary { cursor: pointer; }
+#sources ul { margin: 6px 0 0; padding-left: 18px; }
+#sources a { color: var(--link); }
+@media (max-width: 760px) {
+  .beta #details { display: flex; flex-direction: column; }
+  .beta #info { margin-top: 0; }
+  .beta #relations { order: 1; margin-top: 16px; }
+  .beta #pathBox { order: 2; }
+  .beta #sources { order: 4; }
+  .beta .centre-btn { order: 3; margin-top: 14px; align-self: flex-start; }
+  .beta .channel { display: none; }
+  #relations button { padding: 8px 6px; }
+  #relations dt { padding-top: 9px; }
+}

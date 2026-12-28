@@ -40,12 +40,12 @@ export const THEMES = {
              cut: [215, 45, 45], labelBg: 'rgba(255,255,255,0.8)', labelBgHover: 'rgba(255,255,255,0.96)', sat: 0.70, val: 0.72 },
 };
 
-const css = ([r, g, b]) => `rgb(${r},${g},${b})`;
-function hsv(h, s, v) {
+export const css = ([r, g, b]) => `rgb(${r},${g},${b})`;
+export function hsv(h, s, v) {
     const f = (n, k = (n + h / 60) % 6) => v - v * s * Math.max(Math.min(k, 4 - k, 1), 0);
     return [f(5) * 255, f(3) * 255, f(1) * 255].map(Math.round);
 }
-function toHsv(hex) {  // "#rrggbb" -> [h (deg), s, v]
+export function toHsv(hex) {  // "#rrggbb" -> [h (deg), s, v]
     const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255);
     const v = Math.max(r, g, b), d = v - Math.min(r, g, b);
     const h = !d ? 0 : v === r ? ((g - b) / d + 6) % 6 : v === g ? (b - r) / d + 2 : (r - g) / d + 4;
@@ -227,6 +227,13 @@ export class TreeView {
         const s = abs(f.z), lo = Math.min(this.width, this.height);
         const ok = has(R(60, 60, this.width - 60, this.height - 60), f.o);
         if (!ok || (this.disks() ? s < 30 || s > lo * 0.6 : s < 15)) this.focusOn(n);
+    }
+
+    // Slide the view up when the phone's bottom sheet covers the selected clade.
+    revealSelected() {
+        const n = this.doc.find(this.selId), f = this.insetBottom && !this.camAnim && n ? this.screenFrame(n) : null;
+        const floor = this.height - this.insetBottom - 40;
+        if (f && f.o.y > floor && f.o.y < this.height) { this.panBy(C(0, floor - f.o.y)); this.viewUpdated(); }
     }
 
     zoomAt(factor, p = this.centre()) {
