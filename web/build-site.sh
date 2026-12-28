@@ -39,7 +39,12 @@ cp "$src/packaging/treefern.svg" "$out/"
 [ -f "$src/docs/social-preview.png" ] && cp "$src/docs/social-preview.png" "$out/"
 if [ "$channel" = dev ]; then
   sed -i 's|<head>|<head>\n<meta name="robots" content="noindex">\n<meta name="treefern-channel" content="dev">|' "$out/index.html"
-  sed -i 's|<head>|<head>\n<meta name="robots" content="noindex">\n<meta name="treefern-channel" content="dev">|' "$out/view.html" "$out/beta.html"
+  sed -i 's|<head>|<head>\n<meta name="robots" content="noindex">\n<meta name="treefern-channel" content="dev">|' "$out/view.html" "$out/family.html" "$out/beta.html"
   sed -i 's|<title>TreeFern|<title>TreeFern (development)|' "$out/index.html"
   sed -i 's|"name": "TreeFern"|"name": "TreeFern (development)"|; s|"short_name": "TreeFern"|"short_name": "TreeFern dev"|' "$out/manifest.webmanifest"
 fi
+# Stamp the build's version on the pages and on the address of every script and style,
+# so that a reload never mixes new pages with older files kept by the browser.
+version=$(git -C "$src" describe --always --dirty --abbrev=7 --exclude='*' 2>/dev/null || echo local)
+sed -i "s|<head>|<head>\\n<meta name=\"treefern-version\" content=\"$version\">|; s#\\(href\\|src\\)=\"\\([a-z/]*\\.\\(css\\|js\\)\\)\"#\\1=\"\\2?v=$version\"#g" "$out"/*.html
+sed -i "s#from '\\(\\./[a-z]*\\.js\\)'#from '\\1?v=$version'#" "$out"/js/*.js

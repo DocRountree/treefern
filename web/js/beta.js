@@ -1,5 +1,5 @@
 // TreeFern beta: a family tree on one page that opens up as you zoom in.
-//   beta.html?file=name    shows trees/name.json; #id opens a person
+//   family.html?file=name    shows trees/name.json; #id opens a person
 import { Family } from './family.js';
 import { ZoomChart, buildChart } from './zoomchart.js';
 import { THEMES } from './view.js';
@@ -38,7 +38,7 @@ function render() {
     const p = fam.get(at), kin = fam.kinship(centre, at), hub = fam.get(centre);
     $('title').textContent = p.name;
     $('dates').textContent = p.dates;
-    document.title = `${p.name} - TreeFern beta`;
+    document.title = `${p.name} - TreeFern family tree`;
     $('kin').textContent = kin ? `${hub.name}’s ${kin}` : '';
     $('centreBtn').hidden = at === centre;
     $('relations').replaceChildren(...fam.relatives(at).flatMap(([label, people]) => {

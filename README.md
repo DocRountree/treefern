@@ -142,13 +142,13 @@ To publish a tree for viewing only, put its JSON file in a `trees` directory at 
 
 ### Beta: zoomable family trees
 
-[`beta.html`](https://docrountree.github.io/treefern/beta.html) is an experimental, view-only page for family trees, where a person can have two parents. The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the code and drawing are TreeFern's own.
+[`family.html`](https://docrountree.github.io/treefern/family.html) is an experimental, view-only page for family trees, where a person can have two parents. The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the code and drawing are TreeFern's own.
 
 - A couple is side by side, with an M where a marriage is recorded. Their children hang from a bar below them, and each person's parents are a smaller couple above.
 - Brothers and sisters are in a grid on the outer side. Other partners are beside a person.
 - A faded circle has more family inside. Select it, or zoom in, to open it.
 - **Redraw from here** puts the selected person at the centre. The panel shows how they are related to the person at the centre.
-- `beta.html?file=name` opens `trees/name.json`. `view.html?file=name` goes there by itself for family files.
+- `family.html?file=name` opens `trees/name.json` (the older address, `beta.html`, leads there too). `view.html?file=name` goes there by itself for family files.
 
 A family file has a `focus` id, a list of `people` (`id`, `name`, `info`, optional `dates`, `color`, `images` and `sources`) and a list of `families`:
 
