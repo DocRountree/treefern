@@ -1,57 +1,77 @@
-// The fractal tree of the graph beta. Everyone is a node of one TreeFern tree
-// that grows from the person at the centre, so each has a single place; the
-// relationships that tree cannot hold (a second parent, a couple) are drawn as
-// thin curves across it. Dashed lines are links whose exact path is not known.
+// The fractal tree of the graph beta. The tree is made of the relationships
+// themselves: every family is a small joint, and its parents and its children are
+// the branches that meet there. So each relationship is one branch, siblings sit
+// side by side, and nothing has to cross the tree to reach a second parent.
 import { TreeView, FONT } from './view.js';
 import { add, sub, scale, abs, clamp, Frame } from './geom.js';
-import { STD_WIDTH, STD_CURVE, INSIDE_NODE } from './layout.js';
+import { INSIDE_NODE } from './layout.js';
 import { makeNode } from './model.js';
 
-// Colours for the relatives of the selected person; dark text is readable on all.
-export const ROLE_COLORS = { Parent: '#ffa06b', Sibling: '#63dcb8', Child: '#c9a6ff', Partner: '#ff94c4', Related: '#b4bccb' };
-const CAPTION = 11;
+// Branch and ring colours; dark text is readable on all.
+export const ROLE_COLORS = { Parent: '#ffa06b', Sibling: '#63dcb8', Child: '#63dcb8', Partner: '#ff94c4' };
+const LINK_COLORS = { parent: [235, 135, 75], child: [70, 185, 150], partner: [235, 115, 170] };
+const CAPTION = 11, JOINT = 0.09;
 
-// The tree of everyone who can be reached from `centre`: {root, via, extra}.
-// via: person id -> the edge that joins them to the tree; extra: all other edges.
-export function growTree(graph, centre) {
-    const nodes = new Map(), via = new Map(), used = new Set();
-    const touching = new Map([...graph.people.keys()].map(id => [id, []]));
-    for (const e of graph.edges) { touching.get(e.from).push(e); touching.get(e.to).push(e); }
-    const make = id => { const p = graph.get(id), n = makeNode(p.name, p.info, id, false, p.color, p.images); nodes.set(id, n); return n; };
-    const queue = [make(centre).id];
-    const join = (from, e) => {
-        const to = e.from === from ? e.to : e.from;
-        if (nodes.has(to)) return;
-        const n = make(to), p = nodes.get(from);
-        n.parent = p;
-        p.kids.push(n);
-        via.set(to, e);
-        used.add(e);
-        queue.push(to);
-    };
-    const RANK = { parent: 1, partner: 2 };
-    for (let i = 0; ;) {
-        for (; i < queue.length; ++i) {  // parents first, then children, then partners
-            const id = queue[i], rank = e => e.type === 'parent' && e.to === id ? 0 : RANK[e.type];
-            touching.get(id).filter(e => e.type !== 'link').sort((a, b) => rank(a) - rank(b)).forEach(e => join(id, e));
-        }
-        // Then a link, from anyone but the centre if possible: the branches of the
-        // person in the centre should be their own family.
-        let next = null;
-        for (const id of [...queue.slice(1), centre]) {
-            const e = touching.get(id).find(x => x.type === 'link' && !nodes.has(x.from === id ? x.to : x.from));
-            if (e) { next = [id, e]; break; }
-        }
-        if (!next) break;
-        join(...next);
+// The families: [{id, parents, children, kind}], each child with their full set of
+// parents; and couples without children. Step-parents make a family of their own.
+export function families(graph) {
+    const by = new Map(), sets = new Map(), couples = new Set();
+    for (const e of graph.edges) {
+        if (e.type !== 'parent') continue;
+        const k = e.to + (e.label || '');
+        if (!sets.has(k)) sets.set(k, { child: e.to, label: e.label || '', parents: [] });
+        sets.get(k).parents.push(e.from);
     }
-    return { root: nodes.get(centre), via, extra: graph.edges.filter(e => !used.has(e) && nodes.has(e.from) && nodes.has(e.to)) };
+    for (const { child, label, parents } of sets.values()) {
+        const id = 'family:' + [...parents].sort().join('+') + label;
+        if (!by.has(id)) by.set(id, { id, parents, children: [], label });
+        by.get(id).children.push(child);
+        for (const a of parents) for (const b of parents) couples.add(a + '+' + b);
+    }
+    for (const e of graph.edges)
+        if (e.type === 'partner' && !couples.has(e.from + '+' + e.to)) by.set(`couple:${e.from}+${e.to}`, { id: `couple:${e.from}+${e.to}`, parents: [e.from, e.to], children: [], label: '' });
+    return [...by.values()];
 }
 
-const firstName = s => s.split(' ')[0];
+// The tree of everyone who can be reached from `centre`: {root, kind, extra}.
+// kind: node id -> what the branch into it is ('parent', 'child' or 'partner');
+// extra: [person, family, kind] for branches that would close a loop, which only
+// happens when relatives marry.
+export function growTree(graph, centre) {
+    const nodes = new Map(), kind = new Map(), extra = [], at = new Map([...graph.people.keys()].map(id => [id, []]));
+    for (const f of families(graph)) {
+        const role = f.children.length ? 'parent' : 'partner';
+        for (const p of f.parents) at.get(p).push([f, role]);
+        for (const c of f.children) at.get(c).push([f, 'child']);
+    }
+    const put = (id, p, parent, k) => {
+        const n = p ? makeNode(p.name, p.info, id, false, p.color, p.images) : makeNode('', '', id);
+        nodes.set(id, n);
+        if (parent) { n.parent = parent; parent.kids.push(n); kind.set(id, k); }
+        return n;
+    };
+    const root = put(centre, graph.get(centre)), queue = [centre];
+    for (const id of queue)
+        for (const [f, k] of at.get(id)) {
+            if (kind.get(id) && nodes.get(id).parent.id === f.id) continue;
+            if (nodes.has(f.id)) { if (!extra.some(x => x[0] === id && x[1] === f.id)) extra.push([id, f.id, k]); continue; }
+            const joint = put(f.id, null, nodes.get(id), k);
+            const join = (x, r) => { if (nodes.has(x)) { if (x !== id) extra.push([x, f.id, r]); } else { put(x, graph.get(x), joint, r); queue.push(x); } };
+            for (const x of f.parents) join(x, f.children.length ? 'parent' : 'partner');
+            for (const x of f.children) join(x, 'child');
+        }
+    return { root, kind, extra };
+}
+const isJoint = n => /^(family|couple):/.test(n.id);
 
 export class FamilyView extends TreeView {
-    setTree({ via, extra }) { this.via = via; this.extra = extra; }
+    constructor(...args) {
+        super(...args);
+        // Joints double the number of forks, so shrink less at each; and keep parents
+        // and siblings of similar size, however many relatives each one leads to.
+        Object.assign(this.lay, { shrink: 0.9, weightExp: 0.05, wedgeExp: 0.45, spread: 170 * Math.PI / 180, curl: 0 });
+    }
+    setTree({ kind, extra }) { this.kind = kind; this.extra = extra; }
     // roles: person id -> 'Parent' | 'Sibling' | ... as seen from the selected person
     setRoles(roles) { this.roles = roles; }
 
@@ -61,8 +81,8 @@ export class FamilyView extends TreeView {
         const n = this.doc.find(this.selId), f = n && this.screenFrame(n);
         if (!f) return;
         const r0 = abs(f.z) * this.lay.own(n), b = { x0: f.o.x - r0, y0: f.o.y - r0, x1: f.o.x + r0, y1: f.o.y + r0 };
-        for (const [id, role] of this.roles) {
-            const g = role !== 'Related' && this.screenFrame(this.doc.find(id));
+        for (const id of this.roles.keys()) {
+            const g = this.screenFrame(this.doc.find(id));
             if (!g) continue;
             const r = abs(g.z) * INSIDE_NODE;
             b.x0 = Math.min(b.x0, g.o.x - r); b.x1 = Math.max(b.x1, g.o.x + r);
@@ -84,61 +104,57 @@ export class FamilyView extends TreeView {
         if (this.doc.root) this.drawRoles();
     }
 
+    makeItem(n, f, d) {
+        const v = super.makeItem(n, f, d);
+        if (isJoint(n)) v.r = Math.max(1.5, abs(f.z) * JOINT);
+        return v;
+    }
+    // Branches are coloured by what they mean, people by their side of the family.
+    linkColor(n) { return LINK_COLORS[this.kind?.get(n.id)] || this.theme.dim; }
+    nodeColor(n, d, bright) { return this.painting === 'branches' || isJoint(n) ? this.linkOrJoint(n, d, bright) : super.nodeColor(n, d, bright); }
+    linkOrJoint(n, d, bright) { return isJoint(n) && this.painting !== 'branches' ? this.theme.fg : n.parent ? this.linkColor(n) : super.nodeColor(n, d, bright); }
     drawBranches() {
-        this.drawExtra();
-        const all = this.branches, isLink = b => this.via?.get(b.child.id)?.type === 'link';
-        this.branches = all.filter(b => !isLink(b));
-        const segs = super.drawBranches();
-        this.branches = all;
-        for (const b of all.filter(isLink)) {
-            const p = b.pf.o, q = b.cf.o, ctrl = add(p, scale(b.pf.z, abs(sub(q, p)) * STD_CURVE / abs(b.pf.z)));
-            this.curve(p, ctrl, q, this.nodeColor(b.child, b.depth, 0.8), clamp(abs(b.pf.z) * STD_WIDTH * 0.3, 0.8, 4), true);
-            this.hitSegs.push({ a: p, b: q, hw: 2, n: b.child });
+        const ctx = this.ctx;
+        for (const [p, f, k] of this.extra || []) {
+            const a = this.screenFrame(this.doc.find(p)), b = this.screenFrame(this.doc.find(f));
+            if (!a || !b) continue;
+            ctx.beginPath();
+            ctx.moveTo(a.o.x, a.o.y);
+            ctx.lineTo(b.o.x, b.o.y);
+            ctx.strokeStyle = `rgb(${LINK_COLORS[k]})`;
+            ctx.lineWidth = clamp(Math.min(abs(a.z), abs(b.z)) * 0.05, 1, 6);
+            ctx.stroke();
         }
+        this.painting = 'branches';
+        const segs = super.drawBranches();
+        this.painting = '';
         this.drawCaptions();
         return segs;
     }
-
-    curve(p, ctrl, q, [r, g, b], width, dashed, alpha = 1) {
-        const ctx = this.ctx;
-        ctx.beginPath();
-        ctx.moveTo(p.x, p.y);
-        ctx.quadraticCurveTo(ctrl.x, ctrl.y, q.x, q.y);
-        ctx.strokeStyle = `rgba(${r},${g},${b},${alpha})`;
-        ctx.lineWidth = width;
-        ctx.setLineDash(dashed ? [width * 3 + 2, width * 2 + 3] : []);
-        ctx.stroke();
-        ctx.setLineDash([]);
+    drawInsideLabels() {  // joints have no name
+        const all = this.items;
+        this.items = all.filter(v => !isJoint(v.n));
+        super.drawInsideLabels();
+        this.items = all;
+    }
+    hitTest(p, slop) {  // a joint, or the branch into it, stands for the person it grows from
+        const n = super.hitTest(p, slop);
+        return n && isJoint(n) ? n.parent : n;
     }
 
-    // Edges outside the tree. Those of the selected person stand out.
-    drawExtra() {
-        for (const e of this.extra || []) {
-            const a = this.doc.find(e.from), b = this.doc.find(e.to), fa = this.screenFrame(a), fb = this.screenFrame(b);
-            if (!fa || !fb) continue;
-            const p = fa.o, q = fb.o, d = sub(q, p), len = abs(d), on = e.from === this.selId || e.to === this.selId;
-            if (Math.max(p.x, q.x) < -len || Math.min(p.x, q.x) > this.width + len || Math.max(p.y, q.y) < -len || Math.min(p.y, q.y) > this.height + len) continue;
-            const ctrl = add(scale(add(p, q), 0.5), { x: d.y * 0.18, y: -d.x * 0.18 });
-            const width = clamp(Math.min(abs(fa.z), abs(fb.z)) * 0.035, 0.7, 5);
-            this.curve(p, ctrl, q, on ? this.theme.accent : this.theme.dim, on ? width + 1 : width, e.type === 'link', on ? 0.95 : 0.4);
-        }
-    }
-
-    // Along each branch that has room, how the person at its end is related.
+    // On each branch with room: whether that person is a parent or a child in the family.
     drawCaptions() {
         const ctx = this.ctx, font = `${CAPTION}px ${FONT}`;
+        const radius = (n, f) => abs(f.z) * (isJoint(n) ? JOINT : INSIDE_NODE);
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         for (const b of this.branches) {
-            const e = this.via?.get(b.child.id), near = b.child.parent;
-            if (!e || !near) continue;
-            const p = b.pf.o, q = b.cf.o, d = sub(q, p), len = abs(d), ra = abs(b.pf.z) * this.lay.own(near), rb = abs(b.cf.z) * this.lay.own(b.child);
-            const room = len - ra - rb - 14;
-            if (room < 24) continue;
-            const kind = e.type === 'parent' ? (e.to === near.id ? 'parent' : 'child') : e.type === 'partner' ? 'partner' : 'indirect link';
-            const text = [`${firstName(near.name)}’s ${kind}`, kind].find(s => (e.type !== 'link' || s === kind) && this.measure(font, s) <= room);
+            const text = this.kind?.get(b.child.id);
             if (!text) continue;
-            const m = add(p, scale(d, (ra + (len - rb)) / 2 / len)), w = this.measure(font, text) + 8;
+            const p = b.pf.o, q = b.cf.o, d = sub(q, p), len = abs(d), ra = radius(b.child.parent, b.pf), rb = radius(b.child, b.cf);
+            const w = this.measure(font, text) + 8;
+            if (len - ra - rb < w + 6) continue;
+            const m = add(p, scale(d, (ra + (len - rb)) / 2 / len));
             let a = Math.atan2(d.y, d.x);
             if (Math.cos(a) < 0) a += Math.PI;
             ctx.save();

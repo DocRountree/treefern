@@ -6,7 +6,7 @@
   {
    "id": "31393fd022",
    "name": "Merrick Jakelski",
-   "info": "Child of Brian P. Jakelski and Valerie J. Becker, as supplied by the family. These are the only two parents recorded.\n\nElmer B. Mauger's obituary names Merrick and Alora Jakelski as his grandchildren, and Christopher Mauger's notice calls them his nephew and niece. Neither says how they are related. A 2007 marriage entry for Brian Patrick Jakelski and Margaret Adlyn Mauger suggests the connection is through marriage.\n\nIn this chart, solid lines are recorded parents, children, siblings and partners. Dashed lines are relationships whose exact path the records do not give.",
+   "info": "Child of Brian P. Jakelski and Valerie J. Becker, as supplied by the family. These are the only two parents recorded.\n\nElmer B. Mauger's obituary names Merrick and Alora Jakelski as his grandchildren, and Christopher Mauger's notice calls them his nephew and niece. Neither says how they are related. A 2007 marriage entry for Brian Patrick Jakelski and Margaret Adlyn Mauger suggests the connection is through marriage.",
    "color": "#e0a83a"
   },
   {
@@ -156,7 +156,7 @@
   {
    "id": "0728749b38",
    "name": "Margaret Pearl Peo",
-   "info": "See the notes for Edward Frank Jakelski.",
+   "info": "Recorded as a sibling of Carl W. Peo. The parents shown are Carl’s; the records do not say whether they share both.\n\nSee the notes for Edward Frank Jakelski.",
    "color": "#7fa3c7"
   },
   {
@@ -246,7 +246,7 @@
   {
    "id": "187548ea63",
    "name": "Clarence Peo",
-   "info": "",
+   "info": "Recorded as a sibling of Carl W. Peo. The parents shown are Carl’s; the records do not say whether they share both.",
    "color": "#7fa3c7"
   },
   {
@@ -424,6 +424,13 @@
    "color": "#7fa3c7"
   },
   {
+   "id": "f47c228e36",
+   "name": "One of Randal’s children (name not recorded)",
+   "info": "The records list Randal Joseph Wildhart’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
+  },
+  {
    "id": "781ea0b9dd",
    "name": "Sandra J. Wildhart",
    "info": "Daughter of Harry and Luella. Aged 3 in the 1950 census.\n\nSources\n[203] Harry and Luella • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186031%2F43290879-Indiana-186031-0011.jpg/full/full/0/default.jpg",
@@ -514,6 +521,13 @@
    "color": "#7fa3c7"
   },
   {
+   "id": "754991f39a",
+   "name": "One of Janice’s children (name not recorded)",
+   "info": "The records list Janice G. Nelson’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
+  },
+  {
    "id": "ceb47834e1",
    "name": "Andrew",
    "info": "",
@@ -542,6 +556,13 @@
    "name": "Julia",
    "info": "",
    "color": "#7fa3c7"
+  },
+  {
+   "id": "054cca336f",
+   "name": "One of Janice’s grandchildren (name not recorded)",
+   "info": "The records list Janice G. Nelson’s great-grandchildren without saying which of the grandchildren is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
   },
   {
    "id": "40152ace6f",
@@ -664,10 +685,24 @@
    "color": "#7fa3c7"
   },
   {
+   "id": "4dbf405ec8",
+   "name": "One of Nancy’s children (name not recorded)",
+   "info": "The records list Nancy Marie Jakelski’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
+  },
+  {
    "id": "6b6f3a8a90",
    "name": "Sadie",
    "info": "",
    "color": "#7fa3c7"
+  },
+  {
+   "id": "a8149cea70",
+   "name": "One of Nancy’s grandchildren (name not recorded)",
+   "info": "The records list Nancy Marie Jakelski’s great-grandchildren without saying which of the grandchildren is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
   },
   {
    "id": "7749f7fc72",
@@ -746,6 +781,13 @@
    "name": "Katie Bankowski",
    "info": "",
    "color": "#7fa3c7"
+  },
+  {
+   "id": "ac4a1d2dd2",
+   "name": "One of Matthew’s children (name not recorded)",
+   "info": "The records list Matthew F. Bankowski’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
   },
   {
    "id": "a9acf38e5f",
@@ -858,19 +900,19 @@
   {
    "id": "1175978f9a",
    "name": "Charmian Kalk",
-   "info": "",
+   "info": "Recorded as a sibling of Lori Mitchell. The parents shown are Lori’s; the records do not say whether they share both.",
    "color": "#7fa3c7"
   },
   {
    "id": "6b745e2458",
    "name": "Melony Jarka",
-   "info": "",
+   "info": "Recorded as a sibling of Lori Mitchell. The parents shown are Lori’s; the records do not say whether they share both.",
    "color": "#7fa3c7"
   },
   {
    "id": "eb735ed6e5",
    "name": "Kerry Jarka",
-   "info": "",
+   "info": "Recorded as a sibling of Lori Mitchell. The parents shown are Lori’s; the records do not say whether they share both.",
    "color": "#7fa3c7"
   },
   {
@@ -902,6 +944,13 @@
    "name": "Bella",
    "info": "",
    "color": "#7fa3c7"
+  },
+  {
+   "id": "5d2ebfb68b",
+   "name": "One of Lori’s children (name not recorded)",
+   "info": "The records list Lori Mitchell’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
   },
   {
    "id": "b9d33b1d4b",
@@ -952,6 +1001,13 @@
    "color": "#7fa3c7"
   },
   {
+   "id": "a9821d13b3",
+   "name": "One of Gloria’s children (name not recorded)",
+   "info": "The records list Gloria Kuskowski’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
+  },
+  {
    "id": "928f68c8af",
    "name": "Milly Manion",
    "info": "",
@@ -962,6 +1018,13 @@
    "name": "Piper Rebac",
    "info": "",
    "color": "#7fa3c7"
+  },
+  {
+   "id": "611bd69aaf",
+   "name": "One of Gloria’s grandchildren (name not recorded)",
+   "info": "The records list Gloria Kuskowski’s great-grandchildren without saying which of the grandchildren is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
   },
   {
    "id": "27ff0d146a",
@@ -1120,6 +1183,13 @@
    "color": "#7dbba5"
   },
   {
+   "id": "647dd56700",
+   "name": "One of Ruth’s children (name not recorded)",
+   "info": "The records list Ruth Becker’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
+  },
+  {
    "id": "a73a206c81",
    "name": "Joshua McCarty",
    "info": "",
@@ -1166,6 +1236,13 @@
    "name": "Chevelle Stephen",
    "info": "",
    "color": "#7dbba5"
+  },
+  {
+   "id": "92e506d93b",
+   "name": "One of Ruth’s grandchildren (name not recorded)",
+   "info": "The records list Ruth Becker’s great-grandchildren without saying which of the grandchildren is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
   },
   {
    "id": "57861dd00d",
@@ -1330,33 +1407,40 @@
    "color": "#7dbba5"
   },
   {
+   "id": "b9d5064b5a",
+   "name": "One of Mary’s children (name not recorded)",
+   "info": "The records list Mary Lucille Beckman’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
+  },
+  {
    "id": "10c544b974",
    "name": "James P. Beckman",
-   "info": "",
+   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
    "color": "#7dbba5"
   },
   {
    "id": "ce3fa6b278",
    "name": "Dorothy Pictor",
-   "info": "",
+   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
    "color": "#7dbba5"
   },
   {
    "id": "2de1ed0c16",
    "name": "Catherine Ochs",
-   "info": "",
+   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
    "color": "#7dbba5"
   },
   {
    "id": "2083c81e72",
    "name": "Carolyn Anello",
-   "info": "",
+   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
    "color": "#7dbba5"
   },
   {
    "id": "940f30ef9b",
    "name": "John Beckman",
-   "info": "",
+   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
    "color": "#7dbba5"
   },
   {
@@ -1374,7 +1458,7 @@
   {
    "id": "0539a8bb66",
    "name": "Elmer B. Mauger",
-   "info": "1943–2021.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger",
+   "info": "His obituary names Merrick and Alora Jakelski as grandchildren. It does not say how. See the notes for Merrick Jakelski.\n\n1943–2021.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger",
    "color": "#c0855a"
   },
   {
@@ -1392,7 +1476,7 @@
   {
    "id": "75d40734f3",
    "name": "Christopher J. Mauger",
-   "info": "1967–2023. Son of Elmer B. Mauger and Barbara Stedman.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
+   "info": "His notice calls Merrick and Alora Jakelski his nephew and niece.\n\n1967–2023. Son of Elmer B. Mauger and Barbara Stedman.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
    "color": "#c0855a"
   },
   {
@@ -1428,7 +1512,7 @@
   {
    "id": "6d53af2758",
    "name": "Jeri Brown",
-   "info": "",
+   "info": "Recorded as a sibling of Elmer B. Mauger. The parents shown are Elmer’s; the records do not say whether they share both.",
    "color": "#c0855a"
   },
   {
@@ -1440,13 +1524,13 @@
   {
    "id": "fc34146463",
    "name": "Peggy Yonker",
-   "info": "",
+   "info": "Recorded as a sibling of Elmer B. Mauger. The parents shown are Elmer’s; the records do not say whether they share both.",
    "color": "#c0855a"
   },
   {
    "id": "faace54c11",
    "name": "Mary Jo Mauger",
-   "info": "",
+   "info": "Recorded as a sibling of Elmer B. Mauger. The parents shown are Elmer’s; the records do not say whether they share both.",
    "color": "#c0855a"
   },
   {
@@ -1454,6 +1538,19 @@
    "name": "Alora Jakelski",
    "info": "Named with Merrick as Elmer B.'s grandchild. Alora's parents, and the exact relationship to Merrick, are not specified.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
    "color": "#c0855a"
+  },
+  {
+   "id": "10d71c4a6d",
+   "name": "One of Elmer’s children (name not recorded)",
+   "info": "The records list Elmer B. Mauger’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
+   "color": "#8f96a3",
+   "group": true
+  },
+  {
+   "id": "231dc141b4",
+   "name": "Carrie’s parents (not recorded)",
+   "info": "The records name Carrie Hanson’s siblings but not their parents.",
+   "color": "#8f96a3"
   }
  ],
  "edges": [
@@ -1686,20 +1783,6 @@
    "label": "Married"
   },
   {
-   "type": "link",
-   "from": "0728749b38",
-   "to": "b7c5903755",
-   "label": "Brother (parents not named)",
-   "back": "Sister (parents not named)"
-  },
-  {
-   "type": "link",
-   "from": "b7c5903755",
-   "to": "187548ea63",
-   "label": "Brother (parents not named)",
-   "back": "Brother (parents not named)"
-  },
-  {
    "type": "parent",
    "from": "3c91d6283d",
    "to": "b7c5903755"
@@ -1862,46 +1945,41 @@
    "to": "a4d732916f"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "1d24b01a85",
    "to": "edf0a60109",
-   "label": "Stepsons",
-   "back": "Stepfather"
+   "label": "Step"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "1d24b01a85",
    "to": "6accfee593",
-   "label": "Stepsons",
-   "back": "Stepfather"
+   "label": "Step"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "1d24b01a85",
-   "to": "56d21fc16c",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandfather"
+   "to": "f47c228e36"
   },
   {
-   "type": "link",
-   "from": "1d24b01a85",
-   "to": "67ce5e909f",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandfather"
+   "type": "parent",
+   "from": "f47c228e36",
+   "to": "56d21fc16c"
   },
   {
-   "type": "link",
-   "from": "1d24b01a85",
-   "to": "8e68cf04ca",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandfather"
+   "type": "parent",
+   "from": "f47c228e36",
+   "to": "67ce5e909f"
   },
   {
-   "type": "link",
-   "from": "1d24b01a85",
-   "to": "1388e51186",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandfather"
+   "type": "parent",
+   "from": "f47c228e36",
+   "to": "8e68cf04ca"
+  },
+  {
+   "type": "parent",
+   "from": "f47c228e36",
+   "to": "1388e51186"
   },
   {
    "type": "parent",
@@ -1976,81 +2054,69 @@
    "to": "8199c764e7"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "8199c764e7",
-   "to": "83ec143cca",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "to": "754991f39a"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "adb81a87d1",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "754991f39a",
+   "to": "83ec143cca"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "d8c450c0af",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "754991f39a",
+   "to": "adb81a87d1"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "ef20c9412d",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "754991f39a",
+   "to": "d8c450c0af"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "840239e336",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "754991f39a",
+   "to": "ef20c9412d"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "ed7f59f0a9",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "754991f39a",
+   "to": "840239e336"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "ceb47834e1",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "754991f39a",
+   "to": "ed7f59f0a9"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "dcc5fd0cd1",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "754991f39a",
+   "to": "054cca336f"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "36252c54d9",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "054cca336f",
+   "to": "ceb47834e1"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "b1258c797a",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "054cca336f",
+   "to": "dcc5fd0cd1"
   },
   {
-   "type": "link",
-   "from": "8199c764e7",
-   "to": "3fbc9ea7e6",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "054cca336f",
+   "to": "36252c54d9"
+  },
+  {
+   "type": "parent",
+   "from": "054cca336f",
+   "to": "b1258c797a"
+  },
+  {
+   "type": "parent",
+   "from": "054cca336f",
+   "to": "3fbc9ea7e6"
   },
   {
    "type": "partner",
@@ -2165,60 +2231,54 @@
    "label": "Named together"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "40152ace6f",
-   "to": "5cfbfc4ba3",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "to": "4dbf405ec8"
   },
   {
-   "type": "link",
-   "from": "40152ace6f",
-   "to": "f9e5a90d3f",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "4dbf405ec8",
+   "to": "5cfbfc4ba3"
   },
   {
-   "type": "link",
-   "from": "40152ace6f",
-   "to": "1e2c907dec",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "4dbf405ec8",
+   "to": "f9e5a90d3f"
   },
   {
-   "type": "link",
-   "from": "40152ace6f",
-   "to": "7513e48ad3",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "4dbf405ec8",
+   "to": "1e2c907dec"
   },
   {
-   "type": "link",
-   "from": "40152ace6f",
-   "to": "016cdb7e85",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "4dbf405ec8",
+   "to": "7513e48ad3"
   },
   {
-   "type": "link",
-   "from": "40152ace6f",
-   "to": "636711c10e",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "4dbf405ec8",
+   "to": "016cdb7e85"
   },
   {
-   "type": "link",
-   "from": "40152ace6f",
-   "to": "8cd06d3cf0",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "4dbf405ec8",
+   "to": "636711c10e"
   },
   {
-   "type": "link",
-   "from": "40152ace6f",
-   "to": "6b6f3a8a90",
-   "label": "Great-granddaughter (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "4dbf405ec8",
+   "to": "8cd06d3cf0"
+  },
+  {
+   "type": "parent",
+   "from": "4dbf405ec8",
+   "to": "a8149cea70"
+  },
+  {
+   "type": "parent",
+   "from": "a8149cea70",
+   "to": "6b6f3a8a90"
   },
   {
    "type": "partner",
@@ -2290,25 +2350,24 @@
    "to": "dde4d7b9a9"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "3a900db115",
-   "to": "32699ad9d8",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandfather"
+   "to": "ac4a1d2dd2"
   },
   {
-   "type": "link",
-   "from": "3a900db115",
-   "to": "4d88e92e60",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandfather"
+   "type": "parent",
+   "from": "ac4a1d2dd2",
+   "to": "32699ad9d8"
   },
   {
-   "type": "link",
-   "from": "3a900db115",
-   "to": "8cae2a1399",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandfather"
+   "type": "parent",
+   "from": "ac4a1d2dd2",
+   "to": "4d88e92e60"
+  },
+  {
+   "type": "parent",
+   "from": "ac4a1d2dd2",
+   "to": "8cae2a1399"
   },
   {
    "type": "partner",
@@ -2452,27 +2511,6 @@
    "to": "115c9bf20d"
   },
   {
-   "type": "link",
-   "from": "115c9bf20d",
-   "to": "1175978f9a",
-   "label": "Siblings (parents not named)",
-   "back": "Sister (parents not named)"
-  },
-  {
-   "type": "link",
-   "from": "115c9bf20d",
-   "to": "6b745e2458",
-   "label": "Siblings (parents not named)",
-   "back": "Sister (parents not named)"
-  },
-  {
-   "type": "link",
-   "from": "115c9bf20d",
-   "to": "eb735ed6e5",
-   "label": "Siblings (parents not named)",
-   "back": "Sister (parents not named)"
-  },
-  {
    "type": "partner",
    "from": "e75453ac05",
    "to": "eaa24e2944",
@@ -2489,18 +2527,19 @@
    "to": "f57bb36e5c"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "115c9bf20d",
-   "to": "250059aa43",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "to": "5d2ebfb68b"
   },
   {
-   "type": "link",
-   "from": "115c9bf20d",
-   "to": "5857d82bd5",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "5d2ebfb68b",
+   "to": "250059aa43"
+  },
+  {
+   "type": "parent",
+   "from": "5d2ebfb68b",
+   "to": "5857d82bd5"
   },
   {
    "type": "partner",
@@ -2531,39 +2570,39 @@
    "label": "Named together"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "a28aaf3db9",
-   "to": "982d42b49e",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "to": "a9821d13b3"
   },
   {
-   "type": "link",
-   "from": "a28aaf3db9",
-   "to": "b902cdc33b",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "a9821d13b3",
+   "to": "982d42b49e"
   },
   {
-   "type": "link",
-   "from": "a28aaf3db9",
-   "to": "02ff9bf2ea",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "a9821d13b3",
+   "to": "b902cdc33b"
   },
   {
-   "type": "link",
-   "from": "a28aaf3db9",
-   "to": "928f68c8af",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "a9821d13b3",
+   "to": "02ff9bf2ea"
   },
   {
-   "type": "link",
-   "from": "a28aaf3db9",
-   "to": "5a54e4b553",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "a9821d13b3",
+   "to": "611bd69aaf"
+  },
+  {
+   "type": "parent",
+   "from": "611bd69aaf",
+   "to": "928f68c8af"
+  },
+  {
+   "type": "parent",
+   "from": "611bd69aaf",
+   "to": "5a54e4b553"
   },
   {
    "type": "parent",
@@ -2654,34 +2693,6 @@
    "type": "parent",
    "from": "1ef7a8a1eb",
    "to": "f998bcf226"
-  },
-  {
-   "type": "link",
-   "from": "1ef7a8a1eb",
-   "to": "3cae4c25a5",
-   "label": "Siblings (parents not named)",
-   "back": "Sister (parents not named)"
-  },
-  {
-   "type": "link",
-   "from": "1ef7a8a1eb",
-   "to": "312a856a8f",
-   "label": "Siblings (parents not named)",
-   "back": "Sister (parents not named)"
-  },
-  {
-   "type": "link",
-   "from": "1ef7a8a1eb",
-   "to": "007bcb4b19",
-   "label": "Siblings (parents not named)",
-   "back": "Sister (parents not named)"
-  },
-  {
-   "type": "link",
-   "from": "1ef7a8a1eb",
-   "to": "3c4808cd57",
-   "label": "Siblings (parents not named)",
-   "back": "Sister (parents not named)"
   },
   {
    "type": "parent",
@@ -2789,81 +2800,69 @@
    "label": "Named together"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "5744fec2f0",
-   "to": "389fd9282a",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "to": "647dd56700"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "5b523e340b",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "647dd56700",
+   "to": "389fd9282a"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "d1d37ee7bc",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "647dd56700",
+   "to": "5b523e340b"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "a73a206c81",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "647dd56700",
+   "to": "d1d37ee7bc"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "f068b36859",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "647dd56700",
+   "to": "92e506d93b"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "031d61bccc",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "92e506d93b",
+   "to": "a73a206c81"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "1d01b057bd",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "92e506d93b",
+   "to": "f068b36859"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "ff2a89d667",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "92e506d93b",
+   "to": "031d61bccc"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "d3885d4719",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "92e506d93b",
+   "to": "1d01b057bd"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "c37cd9a66c",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "92e506d93b",
+   "to": "ff2a89d667"
   },
   {
-   "type": "link",
-   "from": "5744fec2f0",
-   "to": "fc2ce3fecd",
-   "label": "Great-grandchildren (parents not named)",
-   "back": "Great-grandmother"
+   "type": "parent",
+   "from": "92e506d93b",
+   "to": "d3885d4719"
+  },
+  {
+   "type": "parent",
+   "from": "92e506d93b",
+   "to": "c37cd9a66c"
+  },
+  {
+   "type": "parent",
+   "from": "92e506d93b",
+   "to": "fc2ce3fecd"
   },
   {
    "type": "partner",
@@ -2967,123 +2966,54 @@
    "label": "Named together"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "57861dd00d",
-   "to": "543044abae",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "to": "b9d5064b5a"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "a35a458308",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "543044abae"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "74712ae046",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "a35a458308"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "a302c56c02",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "74712ae046"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "7c8454da81",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "a302c56c02"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "2de3751809",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "7c8454da81"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "633d1667c4",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "2de3751809"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "9bcc6667bb",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "633d1667c4"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "113a123802",
-   "label": "Grandchildren (parents not named)",
-   "back": "Grandmother"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "9bcc6667bb"
   },
   {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "389fd9282a",
-   "label": "Step-grandchildren",
-   "back": "Step-grandmother"
-  },
-  {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "5b523e340b",
-   "label": "Step-grandchildren",
-   "back": "Step-grandmother"
-  },
-  {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "d1d37ee7bc",
-   "label": "Step-grandchildren",
-   "back": "Step-grandmother"
-  },
-  {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "10c544b974",
-   "label": "Siblings",
-   "back": "Sister"
-  },
-  {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "ce3fa6b278",
-   "label": "Siblings",
-   "back": "Sister"
-  },
-  {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "2de1ed0c16",
-   "label": "Siblings",
-   "back": "Sister"
-  },
-  {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "2083c81e72",
-   "label": "Siblings",
-   "back": "Sister"
-  },
-  {
-   "type": "link",
-   "from": "57861dd00d",
-   "to": "940f30ef9b",
-   "label": "Siblings",
-   "back": "Sister"
+   "type": "parent",
+   "from": "b9d5064b5a",
+   "to": "113a123802"
   },
   {
    "type": "partner",
@@ -3156,60 +3086,201 @@
    "label": "Named together"
   },
   {
-   "type": "link",
+   "type": "parent",
    "from": "0539a8bb66",
-   "to": "6d53af2758",
-   "label": "Sisters",
-   "back": "Brother"
+   "to": "10d71c4a6d"
   },
   {
-   "type": "link",
-   "from": "0539a8bb66",
-   "to": "fc34146463",
-   "label": "Sisters",
-   "back": "Brother"
+   "type": "parent",
+   "from": "10d71c4a6d",
+   "to": "b658fe43d8"
   },
   {
-   "type": "link",
-   "from": "0539a8bb66",
-   "to": "faace54c11",
-   "label": "Sisters",
-   "back": "Brother"
-  },
-  {
-   "type": "link",
-   "from": "0539a8bb66",
-   "to": "31393fd022",
-   "label": "Grandchildren in his obituary (parents not named)",
-   "back": "Called grandchild in his obituary"
-  },
-  {
-   "type": "link",
-   "from": "0539a8bb66",
-   "to": "b658fe43d8",
-   "label": "Grandchildren in his obituary (parents not named)",
-   "back": "Called grandchild in his obituary"
-  },
-  {
-   "type": "link",
-   "from": "75d40734f3",
-   "to": "31393fd022",
-   "label": "Called nephew and niece in his notice",
-   "back": "Called nephew or niece in his notice"
-  },
-  {
-   "type": "link",
-   "from": "75d40734f3",
-   "to": "b658fe43d8",
-   "label": "Called nephew and niece in his notice",
-   "back": "Called nephew or niece in his notice"
-  },
-  {
-   "type": "link",
+   "type": "partner",
    "from": "366e4113a4",
    "to": "0c44478122",
-   "label": "Possible marriage, 2007 entry",
-   "back": "Possible marriage, 2007 entry"
+   "label": "Possibly married, 2007"
+  },
+  {
+   "type": "parent",
+   "from": "3c91d6283d",
+   "to": "0728749b38",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "2fc1525544",
+   "to": "0728749b38",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "3c91d6283d",
+   "to": "187548ea63",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "2fc1525544",
+   "to": "187548ea63",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "417ada656d",
+   "to": "1175978f9a",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "8c6848031d",
+   "to": "1175978f9a",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "417ada656d",
+   "to": "6b745e2458",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "8c6848031d",
+   "to": "6b745e2458",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "417ada656d",
+   "to": "eb735ed6e5",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "8c6848031d",
+   "to": "eb735ed6e5",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "231dc141b4",
+   "to": "1ef7a8a1eb"
+  },
+  {
+   "type": "parent",
+   "from": "231dc141b4",
+   "to": "3cae4c25a5"
+  },
+  {
+   "type": "parent",
+   "from": "231dc141b4",
+   "to": "312a856a8f"
+  },
+  {
+   "type": "parent",
+   "from": "231dc141b4",
+   "to": "007bcb4b19"
+  },
+  {
+   "type": "parent",
+   "from": "231dc141b4",
+   "to": "3c4808cd57"
+  },
+  {
+   "type": "parent",
+   "from": "7026de2485",
+   "to": "10c544b974",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "378ecfa46d",
+   "to": "10c544b974",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "7026de2485",
+   "to": "ce3fa6b278",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "378ecfa46d",
+   "to": "ce3fa6b278",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "7026de2485",
+   "to": "2de1ed0c16",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "378ecfa46d",
+   "to": "2de1ed0c16",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "7026de2485",
+   "to": "2083c81e72",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "378ecfa46d",
+   "to": "2083c81e72",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "7026de2485",
+   "to": "940f30ef9b",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "378ecfa46d",
+   "to": "940f30ef9b",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "53cdb6c949",
+   "to": "6d53af2758",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "5e905b57f0",
+   "to": "6d53af2758",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "53cdb6c949",
+   "to": "fc34146463",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "5e905b57f0",
+   "to": "fc34146463",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "53cdb6c949",
+   "to": "faace54c11",
+   "assumed": true
+  },
+  {
+   "type": "parent",
+   "from": "5e905b57f0",
+   "to": "faace54c11",
+   "assumed": true
   }
  ]
 }

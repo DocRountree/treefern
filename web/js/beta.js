@@ -59,7 +59,6 @@ function render() {
     mark('Child', graph.children(at));
     mark('Sibling', graph.siblings(at).flatMap(s => s[1]));
     mark('Partner', graph.partners(at).map(x => x.who));
-    mark('Related', graph.links(at).flatMap(l => l[1]));
     view.selId = at;
     view.setRoles(roles);
     view.draw();
@@ -71,7 +70,16 @@ function render() {
     document.title = `${p.name} - TreeFern beta`;
     const partners = new Map();
     for (const { who, label } of graph.partners(at)) partners.set(label, [...(partners.get(label) || []), who]);
-    const groups = [['Parents', graph.parents(at)], ...partners, ['Children', graph.children(at)], ...graph.siblings(at), ...graph.links(at)];
+    const split = (people, edge, name) => {  // step and assumed relationships say so
+        const by = new Map();
+        for (const x of people) {
+            const e = edge(x), label = e.label === 'Step' ? 'Step' + name.toLowerCase() : e.assumed ? `${name} (assumed)` : name;
+            by.set(label, [...(by.get(label) || []), x]);
+        }
+        return by;
+    };
+    const groups = [...split(graph.parents(at), x => graph.parentEdge(x.id, at), 'Parents'), ...partners,
+                    ...split(graph.children(at), x => graph.parentEdge(at, x.id), 'Children'), ...graph.siblings(at)];
     $('relations').replaceChildren(...groups.filter(g => g[1].length).flatMap(([label, people]) => {
         const dt = document.createElement('dt'), box = document.createElement('div');
         const dot = document.createElement('span');
@@ -157,8 +165,6 @@ function relChoices() {  // someone new, or a person already in the tree
 }
 function relKind() {
     const kind = $('relKind').value;
-    $('relLabelRow').hidden = kind !== 'link';
-    $('relLabel').required = kind === 'link';
     $('relAlso').replaceChildren(...(kind === 'child' ? graph.partners(at).map(({ who }) => radio('also', who.id, `Also a child of ${who.name}`, false, 'checkbox')) : []));
 }
 $('relBtn').addEventListener('click', () => {
@@ -174,14 +180,13 @@ $('relKind').addEventListener('change', relKind);
 $('relCancel').addEventListener('click', () => $('relDlg').close());
 $('relForm').addEventListener('submit', e => {
     e.preventDefault();
-    const name = $('relName').value.trim(), kind = $('relKind').value, label = $('relLabel').value.trim();
+    const name = $('relName').value.trim(), kind = $('relKind').value;
     if (!name) return;
     const old = document.querySelector('input[name="who"]:checked')?.value, also = [...document.querySelectorAll('input[name="also"]:checked')].map(i => i.value);
     $('relError').textContent = change(() => {
         const id = old || graph.add(name).id;
         if (kind === 'parent') return graph.connect('parent', id, at);
         if (kind === 'partner') return graph.connect('partner', at, id);
-        if (kind === 'link') return graph.connect('link', at, id, label, `${label} of`);
         return graph.connect('parent', at, id) || also.map(a => graph.connect('parent', a, id)).find(Boolean);
     });
     if (!$('relError').textContent) $('relDlg').close();

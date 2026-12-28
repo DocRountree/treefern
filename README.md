@@ -144,9 +144,9 @@ To publish a tree for viewing only, put its JSON file in a `trees` directory at 
 
 [`beta.html`](https://docrountree.github.io/treefern/beta.html) is an experimental web version for family trees. In the ordinary format each clade has one mother clade. In the beta, people are joined by edges that are followed from both ends, so a person can have several parents.
 
-- Everyone is on one fractal tree, which grows from the person in the `focus`. Each branch says how the person at its end is related. A second parent or a couple is joined by a thin curve.
+- The tree is made of the relationships. Each family is a joint where its parents (orange branches) and children (green branches) meet, so siblings sit side by side and no line crosses the tree.
 - Selecting a person marks their parents, siblings, children and partners. **Grow the tree from here** lays the tree out again from that person.
-- Siblings are worked out from shared parents. Relationships whose parents are not known are stored as labelled links and drawn with dashed lines.
+- Siblings are worked out from shared parents, not stored.
 - `beta.html?file=name` views a file from `trees` without editing commands. `view.html?file=name` goes there by itself for beta files.
 - It opens ordinary TreeFern files, but its own files do not open in the desktop app or the main editor.
 
@@ -155,10 +155,9 @@ A beta file has `"format": "treefern-graph-beta"`, a `focus` id, a list of `peop
 ```json
 { "type": "parent",  "from": "parent id", "to": "child id" }
 { "type": "partner", "from": "a", "to": "b", "label": "Married" }
-{ "type": "link",    "from": "a", "to": "b", "label": "Grandchildren", "back": "Grandmother" }
 ```
 
-The format may still change.
+A parent edge can have `"label": "Step"`, or `"assumed": true` when the parents are taken from a recorded sibling. A person with `"group": true` stands for one of several people the records do not tell apart. The format may still change.
 
 ## File format
 

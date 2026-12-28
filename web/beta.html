@@ -34,7 +34,7 @@
 
 <main id="stage">
   <canvas id="tree" tabindex="0" aria-label="Family tree"></canvas>
-  <p class="hint">Tap anyone to see their parents, siblings, children and partners. Zoom in for more names. Dashed lines are indirect or uncertain links.</p>
+  <p class="hint">Each white joint is a family: orange branches lead to its parents, green to its children. Tap anyone to zoom in on theirs.</p>
   <div id="message" class="message" hidden></div>
   <div class="zoom-btns">
     <button class="icon-btn" id="zoomIn" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -64,8 +64,7 @@
 <dialog id="relDlg"><form method="dialog" id="relForm">
   <h2 id="relTitle"></h2>
   <label>They are this person's <select id="relKind">
-    <option value="parent">parent</option><option value="child">child</option><option value="partner">partner</option><option value="link">other relative…</option></select></label>
-  <label id="relLabelRow" hidden>Relationship (for example, Cousin) <input id="relLabel" autocomplete="off"></label>
+    <option value="parent">parent</option><option value="child">child</option><option value="partner">partner</option></select></label>
   <label>Name <input id="relName" autocomplete="off" required></label>
   <fieldset class="choice who" id="relWho"></fieldset>
   <fieldset class="choice who" id="relAlso"></fieldset>
