@@ -1144,7 +1144,7 @@ function buildMenuBar() {
 
 // ---------------------------------------------------------------- search
 function focusSearch() {
-    if (narrow.matches) $('panel').classList.add('expanded');
+    if (narrow.matches) { $('panel').classList.remove('collapsed'); $('panel').classList.add('expanded'); }
     $('search').focus();
     $('search').select();
 }
