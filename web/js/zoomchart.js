@@ -136,7 +136,8 @@ export function buildChart(fam, focus) {
             x = (start + side * size / 2) / 2;
             grid(b, sibs, size, n < 3 ? 1 : n < 7 ? 2 : 3, start, bar, side, 0);
         }
-        const rest = [...b.rects];
+        // Nothing above may hang down to the line that joins this person to their partner.
+        const rest = [...b.rects, side > 0 ? [-60, -MARK, 0, 60] : [0, -MARK, 60, 60]];
         let y = bar - BAR - R * UP;
         while (meet(placed(over.rects, x, y, UP), rest, GAP) && y > -30) y -= 0.05;
         b.line([0, -R], [0, bar]);

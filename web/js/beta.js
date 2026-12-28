@@ -8,7 +8,7 @@ import { setupSheet } from './sheet.js';
 
 const $ = id => document.getElementById(id);
 const DEFAULT = 'jakelski-family';
-let fam = null, at = '', centre = '';
+let fam = null, at = '', centre = '', hub = null;  // hub: whose tree it is, or null for a family's own overview
 const chart = new ZoomChart($('tree'), { select: id => select(id), moved: () => { document.querySelector('.hint').hidden = true; } });
 
 function button(text, run) {
@@ -20,36 +20,42 @@ function button(text, run) {
 }
 
 function select(id, push = true) {
-    if (!fam?.get(id)) return;
+    if (!fam || !(id ? fam.get(id) : fam.about)) return;
     at = chart.sel = id;
-    if (push && location.hash.slice(1) !== id) history.pushState(null, '', '#' + id);
+    if (push && location.hash.slice(1) !== id) history.pushState(null, '', id ? '#' + id : location.pathname + location.search);
     render();
     chart.draw();
 }
 function go(id, push = true) { select(id, push); chart.goTo(id); }
-function redraw(id) {
+function redraw(id, chosen = true) {
     centre = id;
+    hub = chosen ? fam.get(id) : null;
     chart.setChart(buildChart(fam, id));
     chart.fit();
 }
-addEventListener('popstate', () => { const id = location.hash.slice(1); if (fam) go(fam.get(id) ? id : fam.focus, false); });
+function home(push = true) { redraw(fam.focus, !fam.about); select(fam.about ? '' : fam.focus, push); }
+addEventListener('popstate', () => {
+    const id = location.hash.slice(1);
+    if (!fam) return;
+    if (fam.get(id)) go(id, false); else if (fam.about) home(false); else go(fam.focus, false);
+});
 
 function render() {
-    const p = fam.get(at), kin = fam.kinship(centre, at), hub = fam.get(centre);
+    const p = fam.get(at) || { name: fam.title, dates: '', info: fam.about, sources: [], images: [] }, kin = at && hub ? fam.kinship(centre, at) : '';
     $('title').textContent = p.name;
     $('dates').textContent = p.dates;
     document.title = `${p.name} - TreeFern family tree`;
     $('kin').textContent = kin ? `${hub.name}’s ${kin}` : '';
-    $('centreBtn').hidden = at === centre;
-    $('relations').replaceChildren(...fam.relatives(at).flatMap(([label, people]) => {
+    $('centreBtn').hidden = !at || at === hub?.id;
+    $('relations').replaceChildren(...(at ? fam.relatives(at) : []).flatMap(([label, people]) => {
         const dt = document.createElement('dt'), box = document.createElement('div');
         dt.textContent = label;
         box.append(...people.map(({ who, likely }) => button(who.name + (likely ? ' (likely)' : ''), () => go(who.id))));
         return [dt, box];
     }));
-    const steps = at === centre ? [] : fam.path(at, centre);
+    const steps = !at || !hub || at === centre ? [] : fam.path(at, centre);
     $('pathBox').hidden = steps.length < 3;
-    $('pathTitle').textContent = `Path to ${hub.name}`;
+    $('pathTitle').textContent = hub ? `Path to ${hub.name}` : '';
     $('path').replaceChildren(...steps.map(({ who, is }) => {
         const li = document.createElement('li'), s = document.createElement('span');
         s.textContent = is ? `, ${is} of` : '';
@@ -111,7 +117,7 @@ function setTheme(name) {
     chart.draw();
 }
 $('themeBtn').addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
-$('backBtn').addEventListener('click', () => { if (fam) { redraw(fam.focus); select(fam.focus); } });
+$('backBtn').addEventListener('click', () => { if (fam) home(); });
 $('centreBtn').addEventListener('click', () => { redraw(at); render(); });
 $('fitBtn').addEventListener('click', () => { if (fam) chart.fit(); });
 $('zoomIn').addEventListener('click', () => { if (fam) chart.zoom(1.6); });
@@ -136,9 +142,9 @@ async function start() {
         if (!Array.isArray(top?.families)) top = await load(name + '-family').catch(() => top);  // an ordinary tree may have a family version
         fam = new Family(top);
         $('treeName').textContent = fam.title || fam.get(fam.focus).name;
-        redraw(fam.focus);
+        home(false);
         const h = location.hash.slice(1);
-        if (fam.get(h)) go(h, false); else select(fam.focus, false);
+        if (fam.get(h)) go(h, false);
     } catch (e) {
         document.body.classList.add('empty-page');
         $('message').textContent = `Cannot open “${name}”: ${e.message}.`;
