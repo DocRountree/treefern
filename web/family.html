@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TreeFern family tree</title>
+<meta name="description" content="An experimental TreeFern for family trees: one page that opens up as you zoom in.">
+<meta name="theme-color" content="#0e111a">
+<link rel="icon" href="treefern.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="view.css">
+<link rel="stylesheet" href="beta.css">
+</head>
+<body class="viewer beta">
+<header class="bar">
+  <a class="brand" href="./" title="TreeFern"><img src="treefern.svg" alt="TreeFern" width="28" height="28"></a>
+  <h1 id="treeName" class="tree-name"></h1>
+  <span class="channel">beta</span>
+  <div class="bar-actions">
+    <button class="icon-btn" id="backBtn" title="Back to the starting person" aria-label="Back to the starting person">
+      <svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></svg>
+    </button>
+    <button class="icon-btn" id="themeBtn" title="Light or dark" aria-label="Light or dark">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+    </button>
+    <button class="icon-btn" id="fitBtn" title="Fit the tree (Home)" aria-label="Fit the tree">
+      <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="stage">
+  <canvas id="tree" tabindex="0" aria-label="Family tree"></canvas>
+  <p class="hint">Select a circle to read about that person. Faded circles hold more family: zoom in to open them.</p>
+  <div id="message" class="message" hidden></div>
+  <div class="zoom-btns">
+    <button class="icon-btn" id="zoomIn" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button class="icon-btn" id="zoomOut" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  </div>
+</main>
+
+<aside id="panel" class="panel">
+  <button id="sheetHandle" class="sheet-handle" aria-label="Expand or collapse the panel"><span></span></button>
+  <div class="search">
+    <input id="search" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off" spellcheck="false">
+    <ul id="results" class="results" hidden></ul>
+  </div>
+  <section id="details">
+    <h2 id="title"></h2>
+    <p id="dates" class="kin"></p>
+    <p id="kin" class="kin"></p>
+    <button id="centreBtn" class="centre-btn">Redraw from here</button>
+    <div id="info" class="info"></div>
+    <div id="relations"></div>
+    <div id="pathBox"><h3 id="pathTitle"></h3><ol id="path"></ol></div>
+    <div id="pics" class="pics"></div>
+    <details id="sources"><summary>Sources</summary><ul id="sourceList"></ul></details>
+  </section>
+</aside>
+
+<script type="module" src="js/beta.js"></script>
+</body>
+</html>
