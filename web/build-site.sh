@@ -23,6 +23,8 @@ for f in sorted(os.listdir(folder)):
     try:
         with open(os.path.join(folder, f), encoding='utf-8') as fh:
             top = json.load(fh)
+        if 'people' in top:  # a family file, for family.html: the editor cannot open it
+            continue
         title = top.get('title') if isinstance(top.get('title'), str) else ''
         if not title:
             root = next((n for n in top.get('nodes', []) if isinstance(n, dict) and n.get('id') == top.get('root')), top)
