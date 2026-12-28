@@ -282,6 +282,8 @@ dialog input[type="radio"], dialog input[type="checkbox"] { padding: 0; margin: 
     transition: max-height .2s ease;
   }
   .panel.expanded { max-height: 85vh; }
+  .panel.collapsed { padding-bottom: env(safe-area-inset-bottom); overflow: hidden; }
+  .panel.collapsed > :not(.sheet-handle) { display: none !important; }
   /* reading first: the notes and pictures come straight after the name */
   .more { display: flex; flex-direction: column; }
   .more > * { order: 1; }
@@ -295,9 +297,14 @@ dialog input[type="radio"], dialog input[type="checkbox"] { padding: 0; margin: 
   .sheet-handle {
     display: grid; place-items: center; flex: none;
     position: sticky; top: 0; z-index: 2; touch-action: none;
-    height: 26px; margin: 0 -12px; border: 0; background: var(--chrome);
+    height: 32px; margin: 0 -12px; cursor: pointer; border: 0; background: var(--chrome);
   }
   .sheet-handle span { width: 40px; height: 4px; border-radius: 2px; background: var(--dim); opacity: .6; }
+  .panel.collapsed .sheet-handle { height: 54px; align-content: center; gap: 8px; }
+  .panel.collapsed .sheet-handle[data-name]:not([data-name=""])::after {
+    content: attr(data-name); max-width: calc(100vw - 32px); overflow: hidden;
+    text-overflow: ellipsis; white-space: nowrap; font-weight: 600; font-size: 15px; color: var(--accent);
+  }
   .actions { display: flex; overflow-x: auto; margin-bottom: 10px; }
   .actions button { flex: none; padding: 8px 12px; font-size: 13px; min-height: 40px; }
   .actions kbd { display: none; }

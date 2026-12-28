@@ -67,7 +67,11 @@ function render() {
     $('pics').replaceChildren(...p.images.map(src => { const i = document.createElement('img'); i.src = src; i.alt = 'Picture of ' + p.name; return i; }));
     $('panel').scrollTop = 0;
 }
-setupSheet($('panel'), $('sheetHandle'), $('title'), h => { const first = h && !chart.inset; chart.inset = h; if (fam && first) chart.fit(); });
+setupSheet($('panel'), $('sheetHandle'), $('title'), h => {
+    const fresh = (h && !chart.inset) || !document.querySelector('.hint').hidden;  // not moved yet: keep the whole tree in view
+    chart.inset = h;
+    if (fam && fresh) chart.fit();
+});
 
 // ---------------------------------------------------------------- search
 let hits = [], cur = 0;
