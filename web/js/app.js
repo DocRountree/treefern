@@ -749,6 +749,7 @@ function loadJsonText(text, name) {
     try { root = fromJson(JSON.parse(text)); }
     catch (e) { setStatus(`Cannot open ${name}: ${e.message}`, true); return false; }
     doc.load(root, name);
+    document.documentElement.classList.remove('loading');
     return true;
 }
 
@@ -1362,6 +1363,7 @@ applyTheme(prefs.theme === 'light' ? 'light' : 'dark');
         recentKey = session.recentKey || '';
         setStatus('Restored your last session');
     } else if (!launched && SAMPLES.length) await openSample(SAMPLES[0], true);
+    document.documentElement.classList.remove('loading');  // also when there was nothing to open
     refresh();
     await loadRecent();
 })();

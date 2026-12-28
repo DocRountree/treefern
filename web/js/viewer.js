@@ -223,6 +223,7 @@ addEventListener('keydown', e => {
 
 // ---------------------------------------------------------------- opening the file
 function showMessage(text, samples = []) {
+    document.documentElement.classList.remove('loading');
     document.body.classList.add('empty-page');
     const p = document.createElement('p'), ul = document.createElement('ul');
     p.textContent = text;
@@ -262,6 +263,7 @@ async function start() {
         const root = fromJson(top);
         const title = typeof top.title === 'string' && top.title ? top.title : root.name;
         doc.load(root, name);
+        document.documentElement.classList.remove('loading');
         $('treeName').textContent = title;
         document.title = title + ' - TreeFern';
         view.relayout(false);

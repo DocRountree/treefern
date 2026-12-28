@@ -178,10 +178,12 @@ async function start() {
         if (!Array.isArray(top?.families)) top = await load(name + '-family').catch(() => top);  // an ordinary tree may have a family version
         fam = new Family(top);
         $('treeName').textContent = fam.title || fam.get(fam.focus).name;
+        document.documentElement.classList.remove('loading');
         home(false);
         const h = location.hash.slice(1);
         if (fam.get(h)) go(h, false);
     } catch (e) {
+        document.documentElement.classList.remove('loading');
         document.body.classList.add('empty-page');
         $('message').textContent = `Cannot open “${name}”: ${e.message}.`;
         $('message').hidden = false;
