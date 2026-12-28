@@ -8,6 +8,7 @@ on:
     paths:
       - 'web/**'
       - 'samples/**'
+      - 'trees/**'
       - 'packaging/treefern.svg'
       - 'docs/social-preview.png'
       - '.github/workflows/pages.yml'

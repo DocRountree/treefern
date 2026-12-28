@@ -1,0 +1,22 @@
+/* The viewer's additions to style.css. */
+.tree-name { margin: 0; font-size: 16px; font-weight: 600; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-actions { align-items: center; }
+.bar-actions select {
+  font: inherit; color: inherit; background: var(--btn);
+  border: 0; border-radius: 8px; padding: 0 8px; height: 34px;
+}
+.message { position: absolute; inset: 0; padding: 12vh 24px 24px; overflow-y: auto; background: var(--bg); }
+.message > * { max-width: 460px; margin: 0 auto 12px; }
+.message a { color: var(--link); }
+.message ul { padding: 0; list-style: none; }
+.message li { padding: 4px 0; }
+.fold-btn { padding: 6px 12px; margin-bottom: 10px; border: 0; border-radius: 8px; background: var(--btn); }
+.fold-btn:hover { background: var(--btn-hover); }
+.info + .pics:not(:empty) { margin-top: 12px; }
+.kids { max-height: none; }
+.kids button { background: none; border: 0; padding: 4px 6px; width: 100%; color: var(--link); text-align: left; border-radius: 6px; }
+.kids li, .kids li:hover { padding: 0; background: none; }
+.kids button:hover { background: var(--btn); }
+.pics button { padding: 0; border: 0; background: none; }
+.viewer.empty-page { grid-template-columns: 1fr; grid-template-areas: "bar" "stage"; }
+.empty-page .panel, .empty-page .bar-actions, .empty-page .zoom-btns { display: none; }

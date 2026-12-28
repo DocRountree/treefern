@@ -1,8 +1,9 @@
 // TreeFern for the web: wires the document, the tree view and the page UI.
-import { Doc, fromJson, toJson, makeNode, walk, depth, countDesc, contains } from './model.js';
+import { Doc, fromJson, toJson, makeNode, depth, countDesc, contains } from './model.js';
 import { TreeView, THEMES } from './view.js';
 import { STANDARD, STYLES, STYLE_NAMES, DEFAULT_SPREAD, DEFAULT_SHRINK, DEFAULT_CURL } from './layout.js';
 import { DEG, C, clamp } from './geom.js';
+import { linkified, searchTree } from './text.js';
 
 let SAMPLES = [];  // [{file, title}], listed from samples/ when the site is built (see build-site.sh)
 const MAX_SEARCH = 200, MAX_RECENT = 8;
@@ -57,39 +58,6 @@ function showToast(s) {
 }
 
 // ---------------------------------------------------------------- hover notes
-// Text as nodes, its web addresses made links that open in a new tab: anything
-// after http:// or https://, anything starting www., and bare names like
-// abc.xyz when they end in a common web suffix (so "e.g." or "life.json" stay
-// text; email addresses too). Trailing punctuation stays outside a link, so a
-// sentence can end with one; a closing bracket stays in when the link opened it,
-// as in Wikipedia's.
-const URL_RE = /(?:https?:\/\/|www\.)[^\s<>"]+|(?<![@\w.-])(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+(?:com|org|net|edu|gov|mil|int|info|biz|io|co|ai|app|dev|xyz|me|tv|ly|site|online|tech|wiki|blog|news|museum|science|bio|eco|earth|club|page|uk|us|ca|au|nz|ie|de|fr|es|it|nl|be|at|ch|se|no|fi|dk|is|pl|cz|pt|gr|ru|ua|eu|jp|cn|kr|in|br|mx|ar|za)(?![\w-])(?:[/?#][^\s<>"]*)?/gi;
-function trimUrl(u) {
-    for (;;) {
-        const last = u.slice(-1);
-        const open = { ')': '(', ']': '[', '}': '{' }[last];
-        if (open ? u.split(open).length <= u.split(last).length - 1 : /[.,;:!?'"]/.test(last)) u = u.slice(0, -1);
-        else return u;
-    }
-}
-function linkified(text) {
-    const out = [];
-    let at = 0;
-    for (const m of text.matchAll(URL_RE)) {
-        m[0] = trimUrl(m[0]);
-        if (m.index > at) out.push(document.createTextNode(text.slice(at, m.index)));
-        const a = document.createElement('a');
-        a.href = /^https?:\/\//i.test(m[0]) ? m[0] : 'https://' + m[0];
-        a.textContent = m[0];
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
-        out.push(a);
-        at = m.index + m[0].length;
-    }
-    if (at < text.length) out.push(document.createTextNode(text.slice(at)));
-    return out;
-}
-
 // A clade's info appears beside the pointer after a short rest on it.
 function hover(id, x, y) {
     hideTip();
@@ -1179,19 +1147,12 @@ function focusSearch() {
 }
 
 let hitsShown = [], cur = 0;
-// Case-insensitive substring match, ranked exact > prefix > word start > anywhere.
 function runSearch() {
     const ul = $('results'), q = $('search').value.trim().toLowerCase();
     ul.innerHTML = '';
     hitsShown = [];
     if (!q || !doc.root) { ul.hidden = true; return; }
-    const hits = [];
-    walk(doc.root, n => {
-        const name = n.name.toLowerCase(), i = name.indexOf(q);
-        if (i < 0) return;
-        hits.push({ rank: name === q ? 0 : i === 0 ? 1 : !/[\p{L}\p{N}]/u.test(name[i - 1]) ? 2 : 3, n });
-    });
-    hits.sort((a, b) => a.rank - b.rank || a.n.name.length - b.n.name.length || a.n.name.toLowerCase().localeCompare(b.n.name.toLowerCase()));
+    const hits = searchTree(doc.root, q);
     const row = (text, sub, n) => {
         const li = document.createElement('li');
         li.textContent = text;
@@ -1201,7 +1162,7 @@ function runSearch() {
         ul.append(li);
     };
     if (!hits.length) row('(no matches)');
-    for (const h of hits.slice(0, MAX_SEARCH)) row(h.n.name, h.n.parent ? 'in ' + h.n.parent.name : '', h.n);
+    for (const h of hits.slice(0, MAX_SEARCH)) row(h.name, h.parent ? 'in ' + h.parent.name : '', h);
     if (hits.length > MAX_SEARCH) row(`… ${hits.length - MAX_SEARCH} more. Refine the search`);
     cur = 0;
     markCur();
