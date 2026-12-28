@@ -18,6 +18,8 @@
 // File format: {"root": id, "nodes": [{id, parent?, name, info, collapsed, color?, images?}, …]}
 // color is an optional "#rrggbb" that the clade's subtree inherits; images are
 // optional pictures for the notes, as PNG or JPEG data URLs.
+// Family files ("people" and "families") open in the view-only genealogy window;
+// see "genealogy view" below.
 
 #include <QSvgGenerator>
 #include <QtWidgets>
@@ -285,6 +287,19 @@ public:
         connect(&watcher_, &QFileSystemWatcher::directoryChanged, this, onChange);
     }
 
+    static QStringList readImages(const QJsonValue& v) {
+        static const QRegularExpression re("^data:image/(png|jpeg);base64,[A-Za-z0-9+/]+=*$");
+        QStringList out;
+        for (const auto& x : v.toArray())
+            if (const QString s = x.toString(); re.match(s).hasMatch()) out << s;
+        return out;
+    }
+
+    static QString readColor(const QString& c) {
+        static const QRegularExpression re("^#[0-9a-fA-F]{6}$");
+        return re.match(c).hasMatch() ? c.toLower() : QString();
+    }
+
     bool isOpen() const { return root_ != nullptr; }
     Node* root() const { return root_.get(); }
     Node* find(const QString& id) const { return id.isEmpty() ? nullptr : index_.value(id); }
@@ -397,19 +412,6 @@ private:
     void reindex() {
         index_.clear();
         if (root_) root_->walk([this](Node* n) { index_[n->id] = n; });
-    }
-
-    static QStringList readImages(const QJsonValue& v) {
-        static const QRegularExpression re("^data:image/(png|jpeg);base64,[A-Za-z0-9+/]+=*$");
-        QStringList out;
-        for (const auto& x : v.toArray())
-            if (const QString s = x.toString(); re.match(s).hasMatch()) out << s;
-        return out;
-    }
-
-    static QString readColor(const QString& c) {
-        static const QRegularExpression re("^#[0-9a-fA-F]{6}$");
-        return re.match(c).hasMatch() ? c.toLower() : QString();
     }
 
     static std::unique_ptr<Node> detach(Node* n) {
@@ -2618,8 +2620,1104 @@ private:
     }};
 };
 
+// ------------------------------------------------------ genealogy view ---
+// Family files, where a person can have two parents. They are only viewed, in
+// a window of their own; the format is that of the web app's family.html:
+//   {"title"?, "about"?, "focus": id,
+//    "people": [{id, name, dates?, info, color?, images?, sources?: [{title, url}], group?}, …],
+//    "families": [{"parents": [one or two ids], "children": [ids], "kind"?: "Married",
+//                  "step"?: true, "likely"?: {parent id: [children]}}, …]}
+// Siblings are the other children of a family. "likely": that parent of those
+// children is probable but not recorded. "group": a set of grandchildren whose
+// own parents are not known. With "about", a note on the whole family, the
+// window opens on that note and "focus" is only where the chart is drawn from.
+struct Person;
+struct Union {  // a couple or single parent, and their children
+    std::vector<Person*> parents, kids;
+    QString kind;
+    bool step = false;
+    QHash<QString, QStringList> likely;
+    bool isLikely(const Person* parent, const Person* child) const;
+    Person* mateOf(const Person* p) const {
+        for (Person* x : parents)
+            if (x != p) return x;
+        return nullptr;
+    }
+};
+struct Person {
+    QString id, name, info, dates;
+    QColor color;
+    bool group = false;
+    QStringList images;
+    std::vector<std::pair<QString, QString>> sources;  // title, address
+    std::vector<Union*> birth, own;                    // unions they are a child of, and a parent in
+};
+bool Union::isLikely(const Person* parent, const Person* child) const { return likely.value(parent->id).contains(child->id); }
+
+class Family {
+public:
+    static constexpr int MAX_GROUPS = 20;  // nested groups followed, in case they form a loop
+    struct Relative { Person* who; bool likely; };
+    using Relatives = std::vector<std::pair<QString, std::vector<Relative>>>;  // by heading
+    struct Step { Person* who; QString is; };  // what they are to the next person
+
+    QString title, about;
+    Person* focus = nullptr;
+    std::vector<std::unique_ptr<Person>> people;
+
+    Person* find(const QString& id) const { return byId_.value(id); }
+
+    static bool looksLike(const QJsonObject& top) { return top.value("people").isArray() && top.value("families").isArray(); }
+
+    // The family in a file, or null: with `err` set if it is a family file but cannot be used.
+    static std::unique_ptr<Family> load(const QString& path, QString& err) {
+        QFile f(path);
+        if (!f.open(QIODevice::ReadOnly)) return nullptr;
+        const QJsonObject top = QJsonDocument::fromJson(f.readAll()).object();
+        if (!looksLike(top)) return nullptr;
+        auto fam = std::make_unique<Family>();
+        fam->read(top);
+        if (fam->people.empty()) {
+            err = "No people in " + path;
+            return nullptr;
+        }
+        return fam;
+    }
+
+    Relatives relatives(const Person* p) const {
+        Relatives out;
+        std::vector<const Person*> seen{p};
+        auto put = [&](const QString& h, const std::vector<Person*>& list, const std::function<bool(Person*)>& likely = {}) {
+            for (Person* x : list) {
+                auto it = std::find_if(out.begin(), out.end(), [&](auto& e) { return e.first == h; });
+                if (it == out.end()) it = out.insert(out.end(), {h, {}});
+                auto& v = it->second;
+                if (std::none_of(v.begin(), v.end(), [&](const Relative& r) { return r.who == x; })) v.push_back({x, likely && likely(x)});
+            }
+        };
+        auto great = [](int n, const QString& s) { QString t = QString("great-").repeated(n) + s; t[0] = t[0].toUpper(); return t; };
+        for (const Union* f : p->birth) {  // through a group, the first named people above
+            std::vector<Union*> up{const_cast<Union*>(f)};
+            int n = 0;
+            while (!up.empty() && up[0]->parents[0]->group && n < MAX_GROUPS) { up = std::vector<Union*>(up[0]->parents[0]->birth); ++n; }
+            for (const Union* g : up)
+                put(f->step ? "Step-parents" : n ? great(n - 1, "grandparents") : "Parents", g->parents, [&](Person* x) { return !n && g->isLikely(x, p); });
+        }
+        for (const Union* f : p->own)
+            if (Person* m = f->mateOf(p)) put(f->kind.isEmpty() ? "Partner" : f->kind, {m});
+        std::function<void(const Union*, int)> down = [&](const Union* f, int n) {
+            std::vector<Person*> named;
+            for (Person* c : f->kids)
+                if (!c->group) named.push_back(c);
+            put(p->group ? "Names" : n ? great(n - 1, "grandchildren") : f->step ? "Stepchildren" : "Children", named, [&](Person* c) { return !n && f->isLikely(p, c); });
+            for (Person* c : f->kids)
+                if (c->group && n < MAX_GROUPS)
+                    for (const Union* g : c->own) down(g, n + 1);
+        };
+        for (const Union* f : p->own) down(f, 0);
+        for (const Union* f : p->birth) {
+            if (f->step || f->parents[0]->group) continue;
+            auto add = [&](const QString& h, const Union* g) {
+                std::vector<Person*> list;
+                for (Person* c : g->kids)
+                    if (!c->group && std::find(seen.begin(), seen.end(), c) == seen.end()) { list.push_back(c); seen.push_back(c); }
+                put(h, list);
+            };
+            add("Siblings", f);
+            for (const Person* x : f->parents)
+                for (const Union* g : x->own)
+                    if (g != f && !g->step) add("Half-siblings", g);
+        }
+        return out;
+    }
+
+    // The shortest way from one person to another, both included; empty if there is none.
+    std::vector<Step> path(Person* from, Person* to) const {
+        QHash<Person*, Step> prev{{from, {nullptr, {}}}};
+        std::vector<Person*> todo{from};
+        for (size_t i = 0; i < todo.size() && !prev.contains(to); ++i) {
+            Person* x = todo[i];
+            auto go = [&](Person* y, const char* is) { if (!prev.contains(y)) { prev[y] = {x, is}; todo.push_back(y); } };
+            for (const Union* f : x->birth) for (Person* y : f->parents) go(y, f->step ? "stepchild" : "child");
+            for (const Union* f : x->own) for (Person* y : f->kids) go(y, f->step ? "step-parent" : "parent");
+            for (const Union* f : x->own) for (Person* y : f->parents) go(y, "partner");
+        }
+        if (!prev.contains(to)) return {};
+        std::vector<Step> out{{to, {}}};
+        for (Step s = prev[to]; s.who; s = prev[s.who]) out.insert(out.begin(), s);
+        return out;
+    }
+
+    // What `p` is to `of`, by descent; empty when no shared ancestor is on record.
+    QString kinship(Person* of, Person* p) const {
+        using Ups = std::vector<std::pair<Person*, int>>;  // ancestors, nearest first, and how far up
+        auto up = [](Person* start) {
+            Ups d{{start, 0}};
+            for (size_t i = 0; i < d.size(); ++i) {
+                const auto [x, n] = d[i];
+                for (const Union* f : x->birth)
+                    if (!f->step)
+                        for (Person* y : f->parents)
+                            if (std::none_of(d.begin(), d.end(), [y = y](auto& e) { return e.first == y; })) d.push_back({y, n + 1});
+            }
+            return d;
+        };
+        const Ups A = up(of), B = up(p);
+        int a = -1, b = -1;
+        for (const auto& [x, n] : A)
+            for (const auto& [y, m] : B)
+                if (x == y && (a < 0 || n + m < a + b)) { a = n; b = m; }
+        if (a < 0 || a + b == 0) return {};
+        if (a && b)
+            for (const Ups* m : {&A, &B})
+                for (const auto& [x, n] : *m)
+                    if (x != of && x != p && x->group) return "relative";
+        auto great = [](int n, const QString& s) {
+            if (n < 1) return s;
+            QStringList parts = s.split(" or ");
+            for (QString& x : parts) x.prepend(n < 3 ? QString("great-").repeated(n) : QString("%1× great-").arg(n));
+            return parts.join(" or ");
+        };
+        if (!b) return a == 1 ? "parent" : great(a - 2, "grandparent");
+        if (!a) return b == 1 ? "child" : great(b - 2, "grandchild");
+        if (a == 1 && b == 1) return "sibling";
+        if (b == 1) return great(a - 2, "aunt or uncle");
+        if (a == 1) return great(b - 2, "niece or nephew");
+        const int n = std::min(a, b) - 1, r = std::abs(a - b);
+        static const QStringList nth{"first", "second", "third", "fourth", "fifth"};
+        return (n <= nth.size() ? nth[n - 1] : QString("%1th").arg(n)) + " cousin"
+             + (r ? QString(", %1 removed").arg(r == 1 ? QString("once") : r == 2 ? QString("twice") : QString("%1 times").arg(r)) : QString());
+    }
+
+    std::vector<Person*> search(const QString& q) const {  // prefix > word start > anywhere, then by name
+        std::vector<std::pair<int, Person*>> hits;
+        for (auto& p : people)
+            if (const int i = p->name.indexOf(q, 0, Qt::CaseInsensitive); i >= 0)
+                hits.push_back({i == 0 ? 0 : !p->name[i - 1].isLetterOrNumber() ? 1 : 2, p.get()});
+        std::stable_sort(hits.begin(), hits.end(), [](auto& a, auto& b) {
+            return a.first != b.first ? a.first < b.first : a.second->name.localeAwareCompare(b.second->name) < 0;
+        });
+        std::vector<Person*> out;
+        for (auto& h : hits) out.push_back(h.second);
+        return out;
+    }
+
+private:
+    std::vector<std::unique_ptr<Union>> unions_;
+    QHash<QString, Person*> byId_;
+
+    std::vector<Person*> list(const QJsonValue& v) const {  // known people, each once
+        std::vector<Person*> out;
+        for (const auto& x : v.toArray())
+            if (Person* p = find(x.toString()); p && std::find(out.begin(), out.end(), p) == out.end()) out.push_back(p);
+        return out;
+    }
+
+    void read(const QJsonObject& top) {
+        title = top.value("title").toString();
+        about = top.value("about").toString();
+        for (const auto& v : top.value("people").toArray()) {
+            const QJsonObject o = v.toObject();
+            const QString id = o.value("id").toString();
+            if (id.isEmpty() || byId_.contains(id)) continue;
+            auto p = std::make_unique<Person>();
+            p->id = id;
+            p->name = o.value("name").toString();
+            if (p->name.isEmpty()) p->name = "Unnamed";
+            p->info = o.value("info").toString();
+            p->dates = o.value("dates").toString();
+            p->group = o.value("group").toBool();
+            const QString c = Model::readColor(o.value("color").toString());
+            p->color = QColor(c.isEmpty() ? QString("#8f96a3") : c);
+            p->images = Model::readImages(o.value("images"));
+            for (const auto& s : o.value("sources").toArray()) {
+                const QString url = s.toObject().value("url").toString(), name = s.toObject().value("title").toString();
+                if (url.startsWith("http://") || url.startsWith("https://")) p->sources.push_back({name.isEmpty() ? url : name, url});
+            }
+            byId_[id] = p.get();
+            people.push_back(std::move(p));
+        }
+        for (const auto& v : top.value("families").toArray()) {
+            const QJsonObject o = v.toObject();
+            auto u = std::make_unique<Union>();
+            u->parents = list(o.value("parents"));
+            if (u->parents.size() > 2) u->parents.resize(2);
+            for (Person* c : list(o.value("children")))
+                if (std::find(u->parents.begin(), u->parents.end(), c) == u->parents.end()) u->kids.push_back(c);
+            if (u->parents.empty() || u->parents.size() + u->kids.size() < 2) continue;
+            u->kind = o.value("kind").toString();
+            u->step = o.value("step").toBool();
+            const QJsonObject likely = o.value("likely").toObject();
+            for (auto it = likely.begin(); it != likely.end(); ++it)
+                for (const auto& c : it.value().toArray()) u->likely[it.key()] << c.toString();
+            for (Person* p : u->parents) p->own.push_back(u.get());
+            for (Person* c : u->kids) c->birth.push_back(u.get());
+            unions_.push_back(std::move(u));
+        }
+        if (!people.empty()) focus = byId_.value(top.value("focus").toString(), people.front().get());
+    }
+};
+
+// The family chart, in the arrangement of ZoomPast (zoompast.com), with discs:
+//  - a couple is side by side, joined by a line, with an M where a marriage is recorded;
+//  - a line drops from the middle of it to a bar, and their children hang from the bar;
+//  - each person's parents are a smaller couple above them, and so on upwards;
+//  - brothers and sisters hang from the same bar, in a grid on the outer side;
+//  - anyone with more family than fits is a disc with their own chart inside, which
+//    opens on zooming in.
+// Keep in step with web/js/zoomchart.js.
+struct Block {
+    enum Kind { Disc, Line, Mark, Group };
+    struct Item {
+        Kind kind;
+        double x = 0, y = 0, r = 0;
+        Person* p = nullptr;     // Disc: who it shows, if anyone
+        Person* of = nullptr;    // Disc without a person: whose family is inside
+        QString title;
+        QPointF a, b;            // Line
+        std::shared_ptr<Block> inner;  // Group: drawn at (x, y); Disc: the family inside
+        double ix = 0, iy = 0, k = 1;  // inner's place (Disc: from the disc's centre) and scale
+    };
+    struct Rect { double x0, y0, x1, y1; };
+    std::vector<Item> items;
+    std::vector<Rect> rects;  // what it covers, for the spacing
+    Rect box{0, 0, 0, 0};
+};
+
+class ChartBuilder {
+public:
+    static std::shared_ptr<Block> build(Person* focus) {
+        ChartBuilder c;
+        auto b = c.household(focus);
+        finish(*b);
+        return b;
+    }
+
+private:
+    using Ptr = std::shared_ptr<Block>;
+    using Rects = std::vector<Block::Rect>;
+    static constexpr double R = 0.5;                // a person's radius
+    static constexpr double UP = 0.66;              // size of parents to their child
+    static constexpr int LEVELS = 3;                // generations up before they fold into a disc
+    static constexpr double MARK = 0.12, GAP = 0.16, DROP = 0.14, BAR = 0.26;
+    QSet<const Union*> done;  // unions already drawn, so a loop cannot recur
+
+    bool take(const Union* f) {
+        if (done.contains(f)) return false;
+        done.insert(f);
+        return true;
+    }
+    bool more(const Person* p) const {
+        auto open = [this](const Union* f) { return !done.contains(f); };
+        return std::any_of(p->own.begin(), p->own.end(), open) || std::any_of(p->birth.begin(), p->birth.end(), open);
+    }
+
+    // ---- block pieces
+    static void node(Block& b, Person* p) {
+        Block::Item i{Block::Disc};
+        i.r = R;
+        i.p = p;
+        i.title = p->name;
+        b.items.push_back(i);
+        b.rects.push_back({-R, -R, R, R});
+    }
+    static void line(Block& b, QPointF p, QPointF q) {
+        Block::Item i{Block::Line};
+        i.a = p;
+        i.b = q;
+        b.items.push_back(i);
+        b.rects.push_back({std::min(p.x(), q.x()), std::min(p.y(), q.y()), std::max(p.x(), q.x()), std::max(p.y(), q.y())});
+    }
+    static void add(Block& b, const Ptr& c, double x, double y, double k) {
+        Block::Item i{Block::Group};
+        i.x = x;
+        i.y = y;
+        i.k = k;
+        i.inner = c;
+        b.items.push_back(i);
+        for (const auto& r : placed(c->rects, x, y, k)) b.rects.push_back(r);
+    }
+    static Rects placed(const Rects& rs, double x, double y, double k) {
+        Rects out;
+        for (const auto& r : rs) out.push_back({x + r.x0 * k, y + r.y0 * k, x + r.x1 * k, y + r.y1 * k});
+        return out;
+    }
+    static bool meet(const Rects& A, const Rects& B, double gap) {
+        for (const auto& a : A)
+            for (const auto& b : B)
+                if (a.x0 < b.x1 + gap && b.x0 < a.x1 + gap && a.y0 < b.y1 + gap && b.y0 < a.y1 + gap) return true;
+        return false;
+    }
+    static void finish(Block& b) {  // every block's bounds, for culling and fitting
+        for (auto& i : b.items)
+            if (i.inner) finish(*i.inner);
+        if (b.rects.empty()) return;
+        b.box = b.rects.front();
+        for (const auto& r : b.rects)
+            b.box = {std::min(b.box.x0, r.x0), std::min(b.box.y0, r.y0), std::max(b.box.x1, r.x1), std::max(b.box.y1, r.y1)};
+    }
+
+    // A disc with a block inside, scaled so that a circle round everything in it fits.
+    static Ptr disc(Person* p, const QString& title, const Ptr& sub, Person* of = nullptr) {
+        struct Circle { double x, y, r; };
+        std::vector<Circle> cs;
+        std::function<void(const Block&, double, double, double)> visit = [&](const Block& b, double x, double y, double k) {
+            for (const auto& i : b.items) {
+                if (i.kind == Block::Group) visit(*i.inner, x + i.x * k, y + i.y * k, k * i.k);
+                else if (i.kind == Block::Line) for (QPointF q : {i.a, i.b}) cs.push_back({x + q.x() * k, y + q.y() * k, 0});
+                else cs.push_back({x + i.x * k, y + i.y * k, i.r * k});
+            }
+        };
+        visit(*sub, 0, 0, 1);
+        double x = 0, y = 0;
+        auto far = [&] {
+            std::pair<double, Circle> m{-1, {0, 0, 0}};
+            for (const Circle& c : cs)
+                if (const double d = std::hypot(c.x - x, c.y - y) + c.r; d > m.first) m = {d, c};
+            return m;
+        };
+        for (int i = 1; i < 400; ++i) {
+            const Circle c = far().second;
+            x += (c.x - x) / (i + 1);
+            y += (c.y - y) / (i + 1);
+        }
+        const double k = R * 0.93 / far().first;
+        auto b = std::make_shared<Block>();
+        Block::Item i{Block::Disc};
+        i.r = R;
+        i.p = p;
+        i.of = of;
+        i.title = title;
+        i.inner = sub;
+        i.k = k;
+        i.ix = -x * k;
+        i.iy = -y * k;
+        b->items.push_back(i);
+        b->rects.push_back({-R, -R, R, R});
+        return b;
+    }
+
+    // ---- arrangement
+    Ptr cell(Person* p) {
+        if (more(p)) return disc(p, p->name, household(p));
+        auto b = std::make_shared<Block>();
+        node(*b, p);
+        return b;
+    }
+    Ptr packed(const std::vector<Person*>& list) {  // people whose exact connection is not known: no lines
+        auto b = std::make_shared<Block>();
+        const int count = int(list.size()), cols = int(std::ceil(std::sqrt(double(count))));
+        for (int i = 0; i < count; ++i) {
+            const int row = i / cols, n = std::min(cols, count - row * cols);
+            add(*b, cell(list[i]), (i % cols - (n - 1) / 2.0) * 1.12, row * 1.12, 1);
+        }
+        return b;
+    }
+    // People hanging from a bar at y, in rows of `cols` from x outwards. Further
+    // rows are fed by a line down the far side. The bar begins at `from`.
+    void grid(Block& b, const std::vector<Person*>& list, double size, int cols, double x, double y, int dir, double from) {
+        std::vector<Ptr> cells;
+        for (Person* p : list) cells.push_back(cell(p));
+        const int count = int(cells.size()), rows = (count + cols - 1) / cols;
+        auto at = [&](int j) { return x + dir * (size / 2 + j * (size + GAP)); };
+        const double step = size + DROP + GAP, side = at(cols - 1) + dir * (size / 2 + GAP / 2), end = rows > 1 ? side : at(count - 1);
+        line(b, {std::min({from, end, at(0)}), y}, {std::max({from, end, at(0)}), y});
+        if (rows > 1) line(b, {side, y}, {side, y + (rows - 1) * step});
+        for (int i = 0; i < count; ++i) {
+            const int row = i / cols, n = std::min(cols, count - row * cols);
+            const double cx = at(dir > 0 ? i % cols : n - 1 - i % cols), top = y + row * step;
+            if (row && i % cols == 0) line(b, {side, top}, {at(0), top});
+            line(b, {cx, top}, {cx, top + DROP});
+            add(b, cells[i], cx, top + DROP + size / 2, size);
+        }
+    }
+    // Children centred below (0, 0), clear of what is there already.
+    void below(Block& b, const std::vector<Person*>& list, double start) {
+        const int n = int(list.size()), cols = n < 6 ? n : n < 11 ? (n + 1) / 2 : (n + 2) / 3;
+        const double size = n < 4 ? 0.92 : n < 6 ? 0.8 : 0.7, wide = cols * size + (cols - 1) * GAP;
+        const Rects rest = b.rects;
+        auto kids = std::make_shared<Block>();
+        grid(*kids, list, size, cols, -wide / 2, 0, 1, 0);
+        double y = R + BAR;
+        while (meet(placed(kids->rects, 0, y, 1), rest, GAP / 2) && y < 30) y += 0.05;
+        line(b, {0, start}, {0, y});
+        add(b, kids, 0, y, 1);
+    }
+    // Two people joined by a line with its middle at (0, 0).
+    static Ptr couple(const Ptr& l, const Ptr& r, bool married) {
+        auto b = std::make_shared<Block>();
+        double a = R + MARK + GAP;
+        while (meet(placed(l->rects, -a, 0, 1), placed(r->rects, a, 0, 1), GAP) && a < 60) a += 0.05;
+        line(*b, {-a + R, 0}, {a - R, 0});
+        add(*b, l, -a, 0, 1);
+        add(*b, r, a, 0, 1);
+        if (married) {
+            Block::Item m{Block::Mark};
+            m.r = MARK;
+            b->items.push_back(m);
+        }
+        return b;
+    }
+    static bool married(const Union* f) { return f->kind == "Married"; }
+
+    // A person at (0, 0). Other partners are beside them on the outer side (-1
+    // left, 1 right), brothers and sisters beyond those, and their parents above.
+    Ptr person(Person* p, int side, int level) {
+        auto b = std::make_shared<Block>();
+        node(*b, p);
+        double edge = R;
+        for (const Union* f : p->own) {
+            if (!take(f)) continue;
+            constexpr double q = 0.74;
+            Person* mate = f->mateOf(p);
+            Ptr inner = mate ? person(mate, 1, 0) : f->kids.empty() ? nullptr : packed(f->kids);
+            if (!inner) continue;
+            if (mate && !f->kids.empty()) below(*inner, f->kids, R);
+            const bool single = mate && inner->items.size() == 1 && inner->items[0].kind == Block::Disc;
+            line(*b, {side * edge, 0}, {side * (edge + 0.2), 0});
+            add(*b, single ? inner : disc(mate, mate ? mate->name : f->step ? "Stepchildren" : "Other children", inner, p), side * (edge + 0.2 + q / 2), 0, q);
+            edge += 0.2 + q;
+        }
+        const Union* f = nullptr;
+        for (const Union* u : p->birth)
+            if (take(u)) { f = u; break; }
+        if (!f) return b;
+        std::vector<Person*> sibs;
+        for (Person* c : f->kids)
+            if (c != p) sibs.push_back(c);
+        const double bar = -(R + BAR);
+        auto part = [&](Person* x, int s) { return level + 1 < LEVELS ? person(x, s, level + 1) : cell(x); };
+        const bool two = f->parents.size() > 1;
+        const Ptr l = part(f->parents[0], two ? -1 : side), r = two ? part(f->parents[1], 1) : nullptr;
+        const Ptr over = r ? couple(l, r, married(f)) : l;
+        double x = 0;
+        if (!sibs.empty()) {
+            const int n = int(sibs.size());
+            const double size = n < 2 ? 0.8 : n < 5 ? 0.66 : 0.54, start = side * (edge + GAP * 1.5);
+            x = (start + side * size / 2) / 2;
+            grid(*b, sibs, size, n < 3 ? 1 : n < 7 ? 2 : 3, start, bar, side, 0);
+        }
+        // Nothing above may hang down to the line that joins this person to their partner.
+        Rects rest = b->rects;
+        rest.push_back(side > 0 ? Block::Rect{-60, -MARK, 0, 60} : Block::Rect{0, -MARK, 60, 60});
+        double y = bar - BAR - R * UP;
+        while (meet(placed(over->rects, x, y, UP), rest, GAP) && y > -30) y -= 0.05;
+        line(*b, {0, -R}, {0, bar});
+        line(*b, {x, bar}, {x, y + (r ? (married(f) ? MARK : 0) : R) * UP});
+        add(*b, over, x, y, UP);
+        return b;
+    }
+    // A person with their partner beside them and their children below.
+    Ptr household(Person* p) {
+        std::vector<const Union*> open;
+        for (const Union* f : p->own)
+            if (!done.contains(f)) open.push_back(f);
+        if (p->group && !open.empty() && std::all_of(p->birth.begin(), p->birth.end(), [this](const Union* f) { return done.contains(f); })) {
+            std::vector<Person*> all;
+            for (const Union* f : open) {
+                take(f);
+                all.insert(all.end(), f->kids.begin(), f->kids.end());
+            }
+            return packed(all);
+        }
+        if (open.empty()) return person(p, -1, 0);
+        auto key = [](const Union* f) { return std::make_tuple(!f->kids.empty(), f->parents.size(), f->kids.size()); };
+        std::stable_sort(open.begin(), open.end(), [&](const Union* a, const Union* b) { return key(a) > key(b); });
+        const Union* f = open.front();
+        take(f);
+        Person* mate = f->mateOf(p);
+        const Ptr l = person(p, -1, 0), b = mate ? couple(l, person(mate, 1, 0), married(f)) : l;
+        if (!f->kids.empty()) below(*b, f->kids, mate ? (married(f) ? MARK : 0) : R);
+        return b;
+    }
+};
+
+class FamilyCanvas : public QWidget {
+    Q_OBJECT
+public:
+    Person* sel = nullptr;
+
+    FamilyCanvas() {
+        setMouseTracking(true);
+        setFocusPolicy(Qt::ClickFocus);
+        setMinimumSize(300, 200);
+        flight_.setStartValue(0.0);
+        flight_.setEndValue(1.0);
+        flight_.setDuration(2 * ANIM_MS);
+        connect(&flight_, &QVariantAnimation::valueChanged, this, [this](const QVariant& v) { fly(v.toDouble()); });
+    }
+
+    // Shows a chart, or nothing. Call before the family it was built from is freed.
+    void setChart(std::shared_ptr<Block> b) {
+        flight_.stop();
+        block_ = std::move(b);
+        where_.clear();
+        hits_.clear();
+        if (block_) locate(*block_, 0, 0, 1);
+        update();
+    }
+    void fit() {
+        flight_.stop();
+        fitted_ = true;
+        if (block_) cam_ = fitCam(0.87);
+        update();
+    }
+    void goTo(const Person* p) {  // their disc filling the view, or them with the people around
+        const auto it = where_.constFind(p);
+        if (it == where_.cend()) return;
+        const double r = it->r * (it->holds ? 1.04 : 4.6);
+        flyTo(view({it->x - r, it->y - r, it->x + r, it->y + r}, 1));
+    }
+    void zoomBy(double f) { zoomBy(f, QRectF(rect()).center()); }
+
+signals:
+    void picked(Person* p);
+
+protected:
+    void paintEvent(QPaintEvent*) override {
+        QPainter p(this);
+        p.fillRect(rect(), T.bg);
+        p.setRenderHint(QPainter::Antialiasing);
+        hits_.clear();
+        if (block_) paint(p, *block_, cam_.x, cam_.y, cam_.k, 1);
+    }
+    void resizeEvent(QResizeEvent* e) override {
+        if (fitted_) return fit();  // not moved yet: keep the whole tree in view
+        if (!e->oldSize().isValid()) return;
+        flight_.stop();
+        cam_.x += (e->size().width() - e->oldSize().width()) / 2.0;
+        cam_.y += (e->size().height() - e->oldSize().height()) / 2.0;
+    }
+    void mousePressEvent(QMouseEvent* e) override {
+        press_ = last_ = e->position();
+        drag_ = e->button();
+        moved_ = false;
+    }
+    void mouseMoveEvent(QMouseEvent* e) override {
+        const QPointF pos = e->position();
+        if (drag_ == Qt::NoButton) {
+            const Hit* h = hitAt(pos, 0);
+            return setCursor(h && !isOpen(*h) ? Qt::PointingHandCursor : Qt::ArrowCursor);
+        }
+        moved_ = moved_ || QLineF(pos, press_).length() > 4;
+        if (moved_) {
+            flight_.stop();
+            fitted_ = false;
+            cam_.x += pos.x() - last_.x();
+            cam_.y += pos.y() - last_.y();
+            update();
+        }
+        last_ = pos;
+    }
+    void mouseReleaseEvent(QMouseEvent* e) override {
+        const auto btn = std::exchange(drag_, Qt::NoButton);
+        if (moved_ || btn != Qt::LeftButton || e->button() != btn) return;
+        const Hit* found = hitAt(e->position(), 6);
+        if (!found || isOpen(*found)) return;
+        const Hit h = *found;  // picked() may redraw
+        emit picked(h.p);
+        if (h.holds) {
+            const double r = h.r * 1.04;
+            flyTo(view({(h.c.x() - r - cam_.x) / cam_.k, (h.c.y() - r - cam_.y) / cam_.k,
+                        (h.c.x() + r - cam_.x) / cam_.k, (h.c.y() + r - cam_.y) / cam_.k}, 1));
+        } else if (h.r < 34) goTo(h.p);
+    }
+    void wheelEvent(QWheelEvent* e) override {
+        const bool fast = e->modifiers() & Qt::ShiftModifier;
+        double notches = e->angleDelta().y() / 120.0;
+        if (notches == 0 && fast) notches = e->angleDelta().x() / 120.0;
+        if (notches != 0) zoomBy(std::pow(fast ? FAST_ZOOM_STEP : ZOOM_STEP, notches), e->position());
+    }
+
+private:
+    struct Cam { double x = 0, y = 0, k = 100; };  // chart point q is at (x, y) + k*q
+    struct Place { double x, y, r; bool holds; };
+    struct Hit { QPointF c; double r; Person* p; bool holds; };
+    struct Row { QString s; int weight; double size, y; };
+    struct Label { std::vector<Row> rows; double size = 0; };  // for a disc of radius 1
+
+    std::shared_ptr<Block> block_;
+    QHash<const Person*, Place> where_;  // the outer disc, for someone who has one
+    std::vector<Hit> hits_;              // discs drawn, outermost first
+    QHash<QString, Label> labels_;
+    Cam cam_, from_, to_;
+    QVariantAnimation flight_;
+    bool fitted_ = true, moved_ = false;
+    Qt::MouseButton drag_ = Qt::NoButton;
+    QPointF press_, last_;
+
+    void locate(const Block& b, double x, double y, double k) {
+        for (const auto& i : b.items) {
+            const double cx = x + i.x * k, cy = y + i.y * k;
+            if (i.kind == Block::Group) locate(*i.inner, cx, cy, k * i.k);
+            else if (i.kind == Block::Disc) {
+                if (i.p && !where_.contains(i.p)) where_[i.p] = {cx, cy, i.r * k, bool(i.inner)};
+                if (i.inner) locate(*i.inner, cx + i.ix * k, cy + i.iy * k, k * i.k);
+            }
+        }
+    }
+
+    // ---- camera
+    Cam view(const Block::Rect& r, double fill) const {
+        const double k = std::min(width() * fill / (r.x1 - r.x0), height() * fill / (r.y1 - r.y0));
+        return {width() / 2.0 - k * (r.x0 + r.x1) / 2, height() / 2.0 - k * (r.y0 + r.y1) / 2, k};
+    }
+    Cam fitCam(double fill) const { return view(block_->box, fill); }
+    void flyTo(const Cam& to) {
+        flight_.stop();
+        fitted_ = false;
+        from_ = cam_;
+        to_ = to;
+        flight_.start();
+    }
+    // Zoom evenly, and move the point in the centre in step with the zoom.
+    void fly(double t) {
+        if (t >= 1) cam_ = to_;
+        else {
+            const double cx = width() / 2.0, cy = height() / 2.0, e = t * t * (3 - 2 * t), ratio = to_.k / from_.k, k = from_.k * std::pow(ratio, e);
+            const double m = std::abs(ratio - 1) < 0.01 ? e : (1 / from_.k - 1 / k) / (1 / from_.k - 1 / to_.k);
+            const double ax = (cx - from_.x) / from_.k, ay = (cy - from_.y) / from_.k, bx = (cx - to_.x) / to_.k, by = (cy - to_.y) / to_.k;
+            cam_ = {cx - k * (ax + (bx - ax) * m), cy - k * (ay + (by - ay) * m), k};
+        }
+        update();
+    }
+    void zoomBy(double f, QPointF at) {
+        if (!block_) return;
+        flight_.stop();
+        fitted_ = false;
+        const double k = std::clamp(cam_.k * f, 0.5 * fitCam(1).k, CAM_MAX_SCALE);
+        cam_ = {at.x() - (at.x() - cam_.x) * k / cam_.k, at.y() - (at.y() - cam_.y) * k / cam_.k, k};
+        update();
+    }
+
+    // ---- hit tests
+    static bool isOpen(const Hit& h) { return h.holds && h.r > 165; }  // its background does not count as the person
+    const Hit* hitAt(QPointF pos, double slack) const {
+        for (auto it = hits_.rbegin(); it != hits_.rend(); ++it)
+            if (QLineF(pos, it->c).length() <= it->r + slack) return &*it;
+        return nullptr;
+    }
+
+    // ---- drawing
+    void paint(QPainter& p, const Block& b, double x, double y, double k, double alpha) {
+        if (x + b.box.x1 * k < 0 || x + b.box.x0 * k > width() || y + b.box.y1 * k < 0 || y + b.box.y0 * k > height()
+            || (b.box.x1 - b.box.x0) * k < 3) return;
+        const QRectF near = QRectF(rect()).adjusted(-10, -10, 10, 10);
+        p.setOpacity(alpha);
+        p.setPen(QPen(T.fg, std::clamp(k * 0.022, 0.6, 5.0)));
+        for (const auto& i : b.items)
+            if (i.kind == Block::Line) {
+                QPointF a(x + i.a.x() * k, y + i.a.y() * k), c(x + i.b.x() * k, y + i.b.y() * k);
+                if (clipLine(near, a, c)) p.drawLine(a, c);
+            }
+        for (const auto& i : b.items) {
+            const QPointF c(x + i.x * k, y + i.y * k);
+            if (i.kind == Block::Group) paint(p, *i.inner, c.x(), c.y(), k * i.k, alpha);
+            else if (i.kind == Block::Mark) drawMark(p, c, i.r * k, alpha);
+            else if (i.kind == Block::Disc) drawDisc(p, i, c, k, alpha);
+        }
+    }
+    void drawMark(QPainter& p, QPointF c, double r, double alpha) {  // M, for married
+        if (!QRectF(rect()).intersects(QRectF(c.x() - r, c.y() - r, 2 * r, 2 * r))) return;
+        p.setOpacity(alpha);
+        p.setPen(QPen(T.fg, std::clamp(r * 0.12, 0.6, 3.0)));
+        p.setBrush(T.bg);
+        circle(p, c, r);
+        if (r < 4) return;
+        p.setFont(fontOf(std::min(r * 1.15, 400.0), QFont::Normal));
+        p.drawText(QRectF(c.x() - 2 * r, c.y() - 2 * r, 4 * r, 4 * r), Qt::AlignCenter, "M");
+    }
+    // A circle with the current pen and brush. QPainter cannot draw one that is
+    // thousands of times the size of the window, so of those only what shows is drawn.
+    void circle(QPainter& p, QPointF c, double r) {
+        if (r < 4000) return p.drawEllipse(c, r, r);
+        const QRectF v = QRectF(rect()).adjusted(-20, -20, 20, 20);
+        double far = 0;
+        for (QPointF q : {v.topLeft(), v.topRight(), v.bottomLeft(), v.bottomRight()}) far = std::max(far, QLineF(c, q).length());
+        if (far < r) return p.fillRect(v, p.brush());
+        const QPointF mid = v.center();  // the edge that shows is within `half` of the direction of the window
+        const double toward = std::atan2(mid.y() - c.y(), mid.x() - c.x()), half = std::min(PI, 2 * QLineF(v.topLeft(), mid).length() / r);
+        QPolygonF edge;
+        for (int i = 0; i <= 128; ++i) {
+            const double a = toward + half * (i / 64.0 - 1);
+            edge << QPointF(c.x() + r * std::cos(a), c.y() + r * std::sin(a));
+        }
+        QPolygonF body = edge;  // closed on the inner side, beyond the window
+        const QPointF in(-std::cos(toward) * 4 * v.width(), -std::sin(toward) * 4 * v.width());
+        body << edge.last() + in << edge.first() + in;
+        const QPen pen = p.pen();
+        p.setPen(Qt::NoPen);
+        p.drawPolygon(body);
+        p.setPen(pen);
+        p.drawPolyline(edge);
+    }
+    // As the fractal tree colours a clade: the chosen hue with the theme's brightness.
+    static QColor tint(const Person* p, double bright = 1) {
+        const QColor c = p ? p->color : QColor("#8f96a3");
+        return QColor::fromHsvF(std::max(0.0, double(c.hsvHueF())), c.hsvSaturationF(), std::min(1.0, T.val * bright));
+    }
+    void drawDisc(QPainter& p, const Block::Item& i, QPointF c, double k, double alpha) {
+        const double r = i.r * k;
+        if (c.x() + r < 0 || c.x() - r > width() || c.y() + r < 0 || c.y() - r > height() || r < 0.4) return;
+        const double open = i.inner ? std::clamp((r - 120) / 50, 0.0, 1.0) : 0;
+        const bool on = i.p && i.p == sel;
+        const QColor full = tint(i.p);
+        QColor fill = full;
+        if (i.inner) {
+            const double t = 0.3 - 0.2 * open;
+            auto mix = [t](int a, int b) { return qRound(a + (b - a) * t); };
+            fill = QColor(mix(T.bg.red(), full.red()), mix(T.bg.green(), full.green()), mix(T.bg.blue(), full.blue()));
+        }
+        p.setOpacity(alpha);
+        p.setPen(QPen(on ? T.accent : i.inner ? full : tint(i.p, 0.65),
+                      on ? std::clamp(r * 0.07, 2.0, 5.0) : std::clamp(r * (i.inner ? 0.035 : 0.06), 0.6, 3.0)));
+        p.setBrush(fill);
+        circle(p, c, r);
+        if (alpha > 0.5) hits_.push_back({c, r, i.p ? i.p : i.of, bool(i.inner)});
+        // The family inside: a faint miniature behind the name, then in full.
+        if (i.inner && r > 30) paint(p, *i.inner, c.x() + i.ix * k, c.y() + i.iy * k, k * i.k, alpha * std::max(0.1, open));
+        if (open < 0.5) {
+            p.setOpacity(alpha * (1 - 2 * open));
+            const double lum = 0.299 * fill.red() + 0.587 * fill.green() + 0.114 * fill.blue();
+            p.setPen(lum > 140 ? QColor("#10131e") : QColor("#f4f6fb"));
+            drawLabel(p, i.title, i.p ? i.p->dates : QString(), c, r);
+        }
+    }
+    QFont fontOf(double px, int weight) const {
+        QFont f = font();
+        f.setPixelSize(std::max(1, int(px)));
+        f.setWeight(QFont::Weight(weight));
+        return f;
+    }
+    // The name, with the dates below it, at the largest size that stays inside the disc.
+    void drawLabel(QPainter& p, const QString& s, const QString& dates, QPointF c, double r) {
+        Label& fit = labels_[s + '\n' + dates];
+        if (fit.rows.empty()) {
+            const QStringList words = s.split(' ');
+            for (int n = 1; n <= std::min(5, int(words.size())); ++n) {
+                QStringList lines;
+                QString line;
+                const double goal = double(s.size()) / n;
+                for (const QString& w : words) {
+                    if (!line.isEmpty() && lines.size() < n - 1 && line.size() + 1 + w.size() > goal + w.size() / 2.0) { lines << line; line = w; }
+                    else line = line.isEmpty() ? w : line + ' ' + w;
+                }
+                lines << line;
+                Label l;
+                double tall = 0, reach = 0;
+                for (const QString& t : lines) l.rows.push_back({t, QFont::DemiBold, 1, 0});
+                if (!dates.isEmpty()) l.rows.push_back({dates, QFont::Normal, 0.78, 0});
+                for (const Row& q : l.rows) tall += q.size * 1.2;
+                double y = -tall / 2;
+                for (Row& q : l.rows) {
+                    q.y = y + q.size * 0.6;
+                    y += q.size * 1.2;
+                    const double w = QFontMetricsF(fontOf(100, q.weight)).horizontalAdvance(q.s) / 100;
+                    reach = std::max(reach, std::hypot(w * q.size / 2, std::abs(q.y) + q.size * 0.4));
+                }
+                l.size = 0.9 / reach;
+                if (l.size > fit.size) fit = l;
+            }
+        }
+        const double px = std::min(fit.size * r, 90.0);
+        if (px < 5) return;
+        for (const Row& q : fit.rows) {
+            p.setFont(fontOf(px * q.size, q.weight));
+            p.drawText(QRectF(c.x() - r * 2, c.y() + q.y * px - px, r * 4, 2 * px), Qt::AlignCenter | Qt::TextSingleLine, q.s);
+        }
+    }
+};
+
+// A window showing one family file, reloaded when the file changes.
+class FamilyWindow : public QMainWindow {
+    Q_OBJECT
+public:
+    const QString path;
+
+    FamilyWindow(const QString& p, std::unique_ptr<Family> f) : path(p) {
+        setAttribute(Qt::WA_DeleteOnClose);
+        setAcceptDrops(true);
+        resize(1280, 800);
+        setWindowTitle("TreeFern — " + path);
+        setCentralWidget(canvas);
+
+        auto mk = [this](QMenu* m, const QString& text, QList<QKeySequence> keys, auto fn) {
+            QAction* a = m->addAction(text);
+            a->setShortcuts(keys);
+            connect(a, &QAction::triggered, this, fn);
+            return a;
+        };
+        QMenu* file = menuBar()->addMenu("&File");
+        mk(file, "&Open…", {QKeySequence::Open}, [this] { emit openRequested(); });
+        mk(file, "&Close", {QKeySequence::Close}, [this] { close(); });
+        file->addSeparator();
+        mk(file, "&Quit", {QKeySequence::Quit}, [] { qApp->closeAllWindows(); });
+        QMenu* go = menuBar()->addMenu("&Go");
+        aBack = mk(go, "&Back", {QKeySequence::Back}, [this] { goBack(); });
+        mk(go, "&Start of the tree", {QKeySequence("Alt+Home")}, [this] { remember(); home(); });
+        mk(go, "&Redraw from here", {QKeySequence("Ctrl+R")}, [this] { if (sel()) redrawFrom(sel()); });
+        mk(go, "&Find a person…", {QKeySequence::Find}, [this] { search->setFocus(); search->selectAll(); });
+        QMenu* view = menuBar()->addMenu("&View");
+        mk(view, "&Fit the tree", {Qt::Key_Home}, [this] { canvas->fit(); });
+        mk(view, "Zoom &in", {QKeySequence("+"), QKeySequence("="), QKeySequence::ZoomIn}, [this] { canvas->zoomBy(1.6); });
+        mk(view, "Zoom &out", {QKeySequence("-"), QKeySequence::ZoomOut}, [this] { canvas->zoomBy(1 / 1.6); });
+        view->addSeparator();
+        aDark = mk(view, "&Dark mode", {QKeySequence("Ctrl+Shift+D")}, [this](bool on) { emit themeRequested(on); });
+        aDark->setCheckable(true);
+
+        QFont big = title->font();
+        big.setPointSize(16);
+        big.setBold(true);
+        title->setFont(big);
+        search->setPlaceholderText("Search by name…  (Ctrl+F)");
+        search->setClearButtonEnabled(true);
+        search->installEventFilter(this);
+        results->setMaximumHeight(220);
+        results->hide();
+        for (QLabel* l : {title, dates, kin}) {
+            l->setWordWrap(true);
+            l->setTextFormat(Qt::PlainText);
+        }
+        text->setOpenLinks(false);
+        auto panel = new QWidget;
+        auto v = new QVBoxLayout(panel);
+        for (QWidget* w : std::initializer_list<QWidget*>{search, results, title, dates, kin, centreBtn}) v->addWidget(w);
+        v->addWidget(text, 1);
+        auto dock = new QDockWidget("Person", this);
+        dock->setWidget(panel);
+        dock->setFeatures(QDockWidget::NoDockWidgetFeatures);
+        dock->setMinimumWidth(340);
+        addDockWidget(Qt::RightDockWidgetArea, dock);
+        statusBar()->addWidget(new QLabel("Click a circle to read about that person. Faded circles hold more family: click or zoom in to open them."));
+
+        connect(canvas, &FamilyCanvas::picked, this, [this](Person* p) { select(p); });
+        connect(centreBtn, &QPushButton::clicked, this, [this] { if (sel()) redrawFrom(sel()); });
+        connect(search, &QLineEdit::textChanged, this, [this] { runSearch(); });
+        connect(results, &QListWidget::itemClicked, this, [this](QListWidgetItem* it) { choose(it); });
+        connect(text, &QTextBrowser::anchorClicked, this, &FamilyWindow::follow);
+        auto changed = [this] { reloadTimer.start(150); };
+        reloadTimer.setSingleShot(true);
+        connect(&reloadTimer, &QTimer::timeout, this, &FamilyWindow::reload);
+        connect(&watcher, &QFileSystemWatcher::fileChanged, this, changed);
+        connect(&watcher, &QFileSystemWatcher::directoryChanged, this, changed);
+        watcher.addPaths({path, QFileInfo(path).absolutePath()});
+        mtime = QFileInfo(path).lastModified();
+
+        fam = std::move(f);
+        home();
+        restyle();
+        canvas->setFocus();  // so that the single-key shortcuts work at once
+    }
+
+    void restyle() {
+        title->setStyleSheet(colorCss(T.accent));
+        dates->setStyleSheet(colorCss(T.dim));
+        kin->setStyleSheet(colorCss(T.dim));
+        aDark->setChecked(T.dark);
+        render();
+        canvas->update();
+    }
+
+signals:
+    void openRequested();
+    void fileDropped(const QString& path);
+    void themeRequested(bool dark);
+
+protected:
+    void dragEnterEvent(QDragEnterEvent* e) override {
+        if (e->mimeData()->hasUrls()) e->acceptProposedAction();
+    }
+    void dropEvent(QDropEvent* e) override {
+        const auto urls = e->mimeData()->urls();
+        if (!urls.isEmpty() && urls.first().isLocalFile()) emit fileDropped(urls.first().toLocalFile());
+    }
+    // Up/Down/Enter in the search box drive the result list; Esc clears it.
+    bool eventFilter(QObject* o, QEvent* e) override {
+        if (o != search || e->type() != QEvent::KeyPress) return QMainWindow::eventFilter(o, e);
+        const int key = static_cast<QKeyEvent*>(e)->key(), n = results->count();
+        if (key == Qt::Key_Escape) search->clear();
+        else if (key == Qt::Key_Down && n) results->setCurrentRow(std::min(n - 1, results->currentRow() + 1));
+        else if (key == Qt::Key_Up && n) results->setCurrentRow(std::max(0, results->currentRow() - 1));
+        else if (key == Qt::Key_Return || key == Qt::Key_Enter) choose(results->currentItem());
+        else return QMainWindow::eventFilter(o, e);
+        return true;
+    }
+
+private:
+    struct Spot { QString sel, centre; bool singled; };  // for Back; ids, as a reload replaces the people
+
+    std::unique_ptr<Family> fam;
+    Person* centre = nullptr;   // the chart is drawn from them
+    bool singled = false;       // it is their tree, not a family's own overview
+    std::vector<Spot> history;
+    QFileSystemWatcher watcher;
+    QTimer reloadTimer;
+    QDateTime mtime;
+    FamilyCanvas* canvas = new FamilyCanvas;
+    QLineEdit* search = new QLineEdit;
+    QListWidget* results = new QListWidget;
+    QLabel *title = new QLabel, *dates = new QLabel, *kin = new QLabel;
+    QPushButton* centreBtn = new QPushButton("Redraw from here");
+    QTextBrowser* text = new QTextBrowser;
+    QAction *aBack, *aDark;
+
+    Person* sel() const { return canvas->sel; }
+
+    // ---- moving about
+    void remember() {
+        history.push_back({sel() ? sel()->id : QString(), centre->id, singled});
+        if (history.size() > 200) history.erase(history.begin());
+    }
+    void showPerson(Person* p) {  // select, without a step in the history
+        canvas->sel = p;
+        render();
+        canvas->update();
+    }
+    void select(Person* p) {
+        if (p == sel()) return;
+        remember();
+        showPerson(p);
+    }
+    void go(Person* p) {
+        select(p);
+        canvas->goTo(p);
+    }
+    void redraw(Person* p, bool single) {
+        centre = p;
+        singled = single;
+        canvas->setChart(ChartBuilder::build(p));
+        canvas->fit();
+    }
+    void redrawFrom(Person* p) {
+        remember();
+        redraw(p, true);
+        showPerson(p);
+    }
+    void home() {
+        const bool overview = !fam->about.isEmpty();
+        redraw(fam->focus, !overview);
+        showPerson(overview ? nullptr : fam->focus);
+    }
+    void restore(const Spot& s) {
+        Person *c = fam->find(s.centre), *p = fam->find(s.sel);
+        if (!c || (!p && fam->about.isEmpty())) return home();
+        if (c != centre || s.singled != singled) redraw(c, s.singled);
+        showPerson(p);
+        if (p && p != c) canvas->goTo(p);
+        else canvas->fit();
+    }
+    void goBack() {
+        if (history.empty()) return;
+        const Spot s = history.back();
+        history.pop_back();
+        restore(s);
+    }
+    void reload() {
+        if (QFile::exists(path) && !watcher.files().contains(path)) watcher.addPath(path);
+        const QDateTime m = QFileInfo(path).lastModified();
+        if (!m.isValid() || m == mtime) return;
+        mtime = m;
+        QString err;
+        auto next = Family::load(path, err);
+        if (!next) return;  // half-written or broken: keep what is shown
+        const Spot s{sel() ? sel()->id : QString(), centre->id, singled};
+        canvas->setChart(nullptr);
+        canvas->sel = centre = nullptr;
+        fam = std::move(next);
+        restore(s);
+        runSearch();
+    }
+
+    // ---- panel. Links are person:<index>, picture:<index> or a web address.
+    void follow(const QUrl& url) {
+        const int i = url.path().toInt();
+        if (url.scheme() == "person") {
+            if (i < int(fam->people.size())) go(fam->people[i].get());
+        } else if (url.scheme() == "picture") {
+            const QString id = sel() ? sel()->id : QString();
+            showPictures(this, [this, id] { const Person* p = fam->find(id); return p ? p->images : QStringList(); }, i);
+        } else if (url.scheme() == "http" || url.scheme() == "https") QDesktopServices::openUrl(url);
+    }
+    QString link(const Person* p) const {
+        const auto it = std::find_if(fam->people.begin(), fam->people.end(), [p](auto& x) { return x.get() == p; });
+        return QString("<a href=\"person:%1\" style=\"color:%2; text-decoration:none\">%3</a>")
+            .arg(it - fam->people.begin()).arg(T.link.name(), p->name.toHtmlEscaped());
+    }
+    void render() {
+        Person* p = sel();
+        aBack->setEnabled(!history.empty());
+        title->setText(p ? p->name : fam->title);
+        dates->setText(p ? p->dates : QString());
+        dates->setVisible(!dates->text().isEmpty());
+        const QString k = p && singled ? fam->kinship(centre, p) : QString();
+        kin->setText(k.isEmpty() ? QString() : QString("%1’s %2").arg(centre->name, k));
+        kin->setVisible(!k.isEmpty());
+        centreBtn->setVisible(p && !(singled && p == centre));
+
+        const auto small = [](const QString& s) { return QString("<p style=\"%1; margin-bottom:2px\">%2</p>").arg(colorCss(T.dim), s); };
+        QString html;
+        text->clear();
+        const QString info = p ? p->info : fam->about;
+        if (!info.isEmpty()) html += linkified(info, T.link);
+        if (p) {
+            for (int i = 0; i < p->images.size(); ++i) {
+                QImage img = imageFromDataUrl(p->images[i]);
+                if (img.isNull()) continue;
+                if (img.width() > 280 || img.height() > 280) img = img.scaled(280, 280, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+                const QString name = QString("picture:%1").arg(i);
+                text->document()->addResource(QTextDocument::ImageResource, QUrl(name), img);
+                html += QString("<p><a href=\"%1\"><img src=\"%1\"></a></p>").arg(name);
+            }
+            for (const auto& [heading, list] : fam->relatives(p)) {
+                QStringList names;
+                for (const auto& r : list) names << link(r.who) + (r.likely ? " (likely)" : "");
+                html += small(heading) + "<div>" + names.join("<br>") + "</div>";
+            }
+            const auto steps = singled && p != centre ? fam->path(p, centre) : std::vector<Family::Step>();
+            if (steps.size() > 2) {
+                html += small("Path to " + centre->name.toHtmlEscaped()) + "<div>";
+                for (const auto& s : steps) html += link(s.who) + (s.is.isEmpty() ? QString() : ", " + s.is + " of<br>");
+                html += "</div>";
+            }
+            if (!p->sources.empty()) {
+                html += small("Sources") + "<div>";
+                for (const auto& [name, url] : p->sources)
+                    html += QString("<a href=\"%1\" style=\"color:%2\">%3</a><br>").arg(url.toHtmlEscaped(), T.link.name(), name.toHtmlEscaped());
+                html += "</div>";
+            }
+        }
+        text->setHtml(html);
+    }
+
+    // ---- search
+    void runSearch() {
+        results->clear();
+        const QString q = search->text().trimmed();
+        results->setVisible(!q.isEmpty());
+        if (q.isEmpty()) return;
+        const auto hits = fam->search(q);
+        if (hits.empty()) (new QListWidgetItem("(no matches)", results))->setFlags(Qt::NoItemFlags);
+        for (size_t i = 0; i < std::min(hits.size(), size_t(MAX_SEARCH)); ++i) {
+            QStringList up;
+            for (const Union* f : hits[i]->birth)
+                for (const Person* x : f->parents) up << x->name;
+            const bool group = !hits[i]->birth.empty() && hits[i]->birth[0]->parents[0]->group;
+            auto it = new QListWidgetItem(hits[i]->name + (up.isEmpty() ? QString() : group ? "   · one of " + up[0] : "   · child of " + up.join(" and ")), results);
+            it->setData(Qt::UserRole, hits[i]->id);
+        }
+        if (!hits.empty()) results->setCurrentRow(0);
+    }
+    void choose(QListWidgetItem* it) {
+        Person* p = it ? fam->find(it->data(Qt::UserRole).toString()) : nullptr;
+        if (!p) return;
+        search->clear();
+        canvas->setFocus();
+        go(p);
+    }
+};
+
 // -------------------------------------------------------- main window ---
-static const char* FILE_FILTER = "Cladogram JSON (*.json);;All files (*)";
+static const char* FILE_FILTER = "TreeFern JSON (*.json);;All files (*)";
 
 class MainWindow : public QMainWindow {
     Q_OBJECT
@@ -2646,7 +3744,7 @@ public:
         fileMenu->addAction(aSaveAs = mk("Save &As…", {QKeySequence("Ctrl+Shift+S")}, [this] { fileSaveAs(); }));
         fileMenu->addAction(aExport = mk("&Export image…", {QKeySequence("Ctrl+E")}, [this] { fileExport(); }));
         fileMenu->addSeparator();
-        fileMenu->addAction(mk("&Quit", {QKeySequence::Quit}, [this] { close(); }));
+        fileMenu->addAction(mk("&Quit", {QKeySequence::Quit}, [] { qApp->closeAllWindows(); }));
 
         aAdd      = mk("Add child (A)", {Qt::Key_A, Qt::Key_D}, [this] { actAdd(); });
         aSister   = mk("Add sister (S)", {Qt::Key_S}, [this] { actAdd(true); });
@@ -2759,7 +3857,21 @@ public:
         refresh();
     }
 
-    bool openPath(const QString& p) { return switched(model.open(p), "Cannot open file"); }
+    // A cladogram opens in this window, a family file in a window of its own.
+    bool openPath(const QString& p) {
+        QString err = model.open(p);
+        if (!err.isEmpty()) {
+            QString famErr;
+            if (auto fam = Family::load(p, famErr)) {
+                openFamily(QFileInfo(p).absoluteFilePath(), std::move(fam));
+                return true;
+            }
+            if (!famErr.isEmpty()) err = famErr;
+        }
+        const bool ok = switched(err, "Cannot open file");
+        if (ok && !isVisible()) show();  // hidden while only family files were open
+        return ok;
+    }
 
     // Open p if it exists, otherwise create it containing the sample tree.
     bool openOrCreate(const QString& p) {
@@ -2779,7 +3891,7 @@ public:
         if (box.clickedButton() == bOpen) fileOpen();
         else if (box.clickedButton() == bNew) fileNew();
         else if (box.clickedButton() == bSample) fileNew(true);
-        return model.isOpen();
+        return model.isOpen() || !familyWindows().isEmpty();
     }
 
 protected:
@@ -2884,6 +3996,7 @@ private:
         aDark->setChecked(dark);
         QSettings().setValue("view/dark", dark);
         canvas->update();
+        for (FamilyWindow* w : familyWindows()) w->restyle();
     }
 
     // ---- navigation, in on-screen order (Layout::ordered)
@@ -2918,6 +4031,30 @@ private:
         else refresh();
     }
 
+    // ---- genealogy windows
+    static QList<FamilyWindow*> familyWindows() {
+        QList<FamilyWindow*> out;
+        for (QWidget* w : QApplication::topLevelWidgets())
+            if (auto f = qobject_cast<FamilyWindow*>(w); f && f->isVisible()) out << f;
+        return out;
+    }
+    void openFamily(const QString& p, std::unique_ptr<Family> fam) {
+        FamilyWindow* w = nullptr;
+        for (FamilyWindow* f : familyWindows())
+            if (f->path == p) w = f;
+        if (!w) {
+            w = new FamilyWindow(p, std::move(fam));
+            connect(w, &FamilyWindow::openRequested, this, [this, w] { fileOpen(w); });
+            connect(w, &FamilyWindow::fileDropped, this, &MainWindow::openPath);
+            connect(w, &FamilyWindow::themeRequested, this, &MainWindow::applyTheme);
+            w->show();
+        }
+        w->raise();
+        w->activateWindow();
+        addRecent(p);
+        if (!model.isOpen()) hide();  // nothing in it
+    }
+
     // ---- file handling
     // Show `err` if there is one; otherwise finish switching to the model's new file.
     bool switched(const QString& err, const char* title, bool resetView = true) {
@@ -2949,8 +4086,9 @@ private:
         return p;
     }
 
-    void fileOpen() {
-        const QString p = QFileDialog::getOpenFileName(this, "Open cladogram", startDir(), FILE_FILTER);
+    void fileOpen(FamilyWindow* from = nullptr) {
+        const QString p = QFileDialog::getOpenFileName(from ? static_cast<QWidget*>(from) : this, "Open cladogram or family tree",
+                                                       from ? QFileInfo(from->path).absolutePath() : startDir(), FILE_FILTER);
         if (!p.isEmpty()) openPath(p);
     }
 

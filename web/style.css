@@ -103,6 +103,29 @@ button { cursor: pointer; }
   color: var(--fg); font-size: 18px; pointer-events: none;
 }
 
+/* ---- placeholders while a page loads: <html class="loading">, set in the page's head and
+   removed by its script. They wait a moment, so that a quick load does not flash them. */
+.skel, .skel-note, .skel-lines { display: none; }
+.loading .skel, .loading .skel-lines { display: block; animation: skel-in .2s .12s both, skel-pulse 1.6s .32s ease-in-out infinite; }
+.loading .skel { position: absolute; inset: 0; width: 100%; height: 100%; padding: 7%; pointer-events: none; }
+.skel path { fill: none; stroke: var(--line); stroke-width: 3; }
+.skel circle { fill: var(--btn); }
+.loading .skel-note { display: block; position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+.loading :is(.hint, .hud) { visibility: hidden; }
+.loading #details { display: none !important; }
+.loading :is(.doc-name, .tree-name):empty { flex: 0 1 150px; height: 14px; border-radius: 7px; background: var(--btn); animation: skel-in .2s .12s both, skel-pulse 1.6s .32s ease-in-out infinite; }
+.loading .empty { animation: skel-in .2s .12s both, skel-pulse 1.6s .32s ease-in-out infinite; }
+.loading .empty span { color: transparent; background: var(--btn); border-radius: 6px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.skel-lines > * { display: block; height: 12px; margin: 0 0 9px; border-radius: 6px; background: var(--btn); }
+.skel-lines b { width: 65%; height: 22px; margin: 4px 0 12px; }
+.skel-lines i { width: 32%; margin: 0 0 16px; }
+.skel-lines p + i { margin-top: 24px; }
+.skel-lines p:nth-of-type(3n+1) { width: 94%; }
+.skel-lines p:nth-of-type(4n) { width: 58%; }
+@keyframes skel-in { from { opacity: 0; } }
+@keyframes skel-pulse { 50% { opacity: .5; } }
+@media (prefers-reduced-motion: reduce) { .loading * { animation: none !important; } }
+
 /* ---- side panel */
 .panel {
   grid-area: panel;
@@ -314,6 +337,7 @@ dialog input[type="radio"], dialog input[type="checkbox"] { padding: 0; margin: 
   #details h2 { font-size: 17px; margin-bottom: 6px; }
   .search input { font-size: 16px; }  /* no zoom-on-focus on iOS */
   .hud { bottom: auto; top: 8px; right: 10px; }
+  .loading .skel { height: calc(100% - var(--sheet, 46vh)); }
   .zoom-btns { bottom: calc(var(--sheet, 30vh) + 10px); }
   .toast { bottom: calc(var(--sheet, 30vh) + 16px); }
   dialog input, dialog textarea { font-size: 16px; }

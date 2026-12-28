@@ -1,0 +1,1056 @@
+{
+ "format": "treefern-family-beta",
+ "title": "The Darwin–Wedgwood family",
+ "focus": "charles",
+ "people": [
+  {
+   "id": "erasmus",
+   "name": "Erasmus Darwin",
+   "dates": "1731–1802",
+   "info": "Physician, botanist and poet from Lichfield. His long poems on plants and nature described ideas about evolution before those of his grandson Charles.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Erasmus Darwin",
+     "url": "https://en.wikipedia.org/wiki/Erasmus_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "mary-howard",
+   "name": "Mary Howard",
+   "dates": "1740–1770",
+   "info": "Erasmus Darwin’s first wife.",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "eliz-collier",
+   "name": "Elizabeth Collier",
+   "info": "Erasmus Darwin’s second wife. She was the widow of Colonel Sacheveral-Pole.",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "charles-elder",
+   "name": "Charles Darwin",
+   "dates": "1758–1778",
+   "info": "An uncle of the naturalist, who was named after him.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Charles Darwin",
+     "url": "https://en.wikipedia.org/wiki/Charles_Darwin_(1758–1778)"
+    }
+   ]
+  },
+  {
+   "id": "erasmus-younger",
+   "name": "Erasmus Darwin the Younger",
+   "dates": "1759–1799",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "robert",
+   "name": "Robert Waring Darwin",
+   "dates": "1766–1848",
+   "info": "A physician in Shrewsbury. His income, and his wife’s inheritance, supported his son Charles’s work.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Robert Waring Darwin",
+     "url": "https://en.wikipedia.org/wiki/Robert_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "edward",
+   "name": "Edward Darwin",
+   "dates": "1782–1829",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "violetta",
+   "name": "Frances Anne Violetta Darwin",
+   "dates": "1783–1874",
+   "info": "Mother of Francis Galton.",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "francis-s",
+   "name": "Francis Sacheverel Darwin",
+   "dates": "1786–1859",
+   "info": "Physician, traveller and naturalist.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Francis Sacheverel Darwin",
+     "url": "https://en.wikipedia.org/wiki/Francis_Sacheverel_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "john",
+   "name": "John Darwin",
+   "dates": "1787–1818",
+   "info": "A clergyman.",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "harriot",
+   "name": "Harriot Darwin",
+   "dates": "1790–1825",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "s-t-galton",
+   "name": "Samuel Tertius Galton",
+   "dates": "1783–1844",
+   "info": "",
+   "color": "#4fa37a",
+   "sources": [
+    {
+     "title": "Wikipedia • Samuel Tertius Galton",
+     "url": "https://en.wikipedia.org/wiki/Samuel_Tertius_Galton"
+    }
+   ]
+  },
+  {
+   "id": "erasmus-galton",
+   "name": "Erasmus Galton",
+   "dates": "1815–1909",
+   "info": "",
+   "color": "#4fa37a"
+  },
+  {
+   "id": "galton",
+   "name": "Francis Galton",
+   "dates": "1822–1911",
+   "info": "Inventor and statistician, who also founded eugenics. He and Charles Darwin shared a grandfather, Erasmus Darwin.",
+   "color": "#4fa37a",
+   "sources": [
+    {
+     "title": "Wikipedia • Francis Galton",
+     "url": "https://en.wikipedia.org/wiki/Francis_Galton"
+    }
+   ]
+  },
+  {
+   "id": "josiah1",
+   "name": "Josiah Wedgwood",
+   "dates": "1730–1795",
+   "info": "Founder of the Wedgwood pottery company, and a friend of Erasmus Darwin.",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Josiah Wedgwood",
+     "url": "https://en.wikipedia.org/wiki/Josiah_Wedgwood"
+    }
+   ]
+  },
+  {
+   "id": "sarah-w",
+   "name": "Sarah Wedgwood",
+   "dates": "1734–1815",
+   "info": "She was a Wedgwood by birth as well as by marriage.",
+   "color": "#c9793f"
+  },
+  {
+   "id": "susannah",
+   "name": "Susannah Wedgwood",
+   "dates": "1765–1817",
+   "info": "Mother of Charles Darwin.",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Susannah Wedgwood",
+     "url": "https://en.wikipedia.org/wiki/Susannah_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "josiah2",
+   "name": "Josiah Wedgwood II",
+   "dates": "1769–1843",
+   "info": "Member of Parliament for Stoke-on-Trent.",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Josiah Wedgwood II",
+     "url": "https://en.wikipedia.org/wiki/Josiah_Wedgwood_II"
+    }
+   ]
+  },
+  {
+   "id": "thomas",
+   "name": "Thomas Wedgwood",
+   "dates": "1771–1805",
+   "info": "A pioneer of photography, and a patron of the poet Samuel Taylor Coleridge.",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Thomas Wedgwood",
+     "url": "https://en.wikipedia.org/wiki/Thomas_Wedgwood_(photographer)"
+    }
+   ]
+  },
+  {
+   "id": "eliz-allen",
+   "name": "Elizabeth Allen",
+   "dates": "1764–1846",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "marianne",
+   "name": "Marianne Darwin",
+   "dates": "1798–1858",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "henry-parker",
+   "name": "Henry Parker",
+   "dates": "1788–1858",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "caroline",
+   "name": "Caroline Sarah Darwin",
+   "dates": "1800–1888",
+   "info": "She married her cousin Josiah Wedgwood III, the brother of Charles Darwin’s wife Emma.",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "susan",
+   "name": "Susan Elizabeth Darwin",
+   "dates": "1803–1866",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "ras",
+   "name": "Erasmus Alvey Darwin",
+   "dates": "1804–1881",
+   "info": "Charles Darwin’s older brother.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Erasmus Alvey Darwin",
+     "url": "https://en.wikipedia.org/wiki/Erasmus_Alvey_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "charles",
+   "name": "Charles Darwin",
+   "dates": "1809–1882",
+   "info": "The naturalist who explained evolution by natural selection.\n\nHe married Emma Wedgwood, his first cousin: his mother Susannah and her father Josiah were sister and brother. They had ten children, three of whom died young.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Charles Darwin",
+     "url": "https://en.wikipedia.org/wiki/Charles_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "catherine",
+   "name": "Emily Catherine Darwin",
+   "dates": "1810–1866",
+   "info": "Charles Langton’s second wife. His first was her cousin Charlotte Wedgwood.",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "langton",
+   "name": "Charles Langton",
+   "info": "He married Charlotte Wedgwood and, after her death, her cousin Catherine Darwin.",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "sarah-e",
+   "name": "Sarah Elizabeth Wedgwood",
+   "dates": "1793–1880",
+   "info": "",
+   "color": "#c9793f"
+  },
+  {
+   "id": "josiah3",
+   "name": "Josiah Wedgwood III",
+   "dates": "1795–1880",
+   "info": "He married his cousin Caroline Darwin. The composer Ralph Vaughan Williams was their grandson.",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Josiah Wedgwood III",
+     "url": "https://en.wikipedia.org/wiki/Josiah_Wedgwood_III"
+    }
+   ]
+  },
+  {
+   "id": "charlotte",
+   "name": "Charlotte Wedgwood",
+   "dates": "1797–1862",
+   "info": "",
+   "color": "#c9793f"
+  },
+  {
+   "id": "henry-allen",
+   "name": "Henry Allen Wedgwood",
+   "dates": "1799–1885",
+   "info": "",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Henry Allen Wedgwood",
+     "url": "https://en.wikipedia.org/wiki/Henry_Allen_Wedgwood"
+    }
+   ]
+  },
+  {
+   "id": "francis-w",
+   "name": "Francis Wedgwood",
+   "dates": "1800–1888",
+   "info": "",
+   "color": "#c9793f"
+  },
+  {
+   "id": "hensleigh",
+   "name": "Hensleigh Wedgwood",
+   "dates": "1803–1891",
+   "info": "Barrister and philologist, author of A Dictionary of English Etymology.",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Hensleigh Wedgwood",
+     "url": "https://en.wikipedia.org/wiki/Hensleigh_Wedgwood"
+    }
+   ]
+  },
+  {
+   "id": "fanny-m",
+   "name": "Frances Mackintosh",
+   "dates": "1800–1889",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "julia",
+   "name": "Frances Julia Wedgwood",
+   "dates": "1833–1913",
+   "info": "",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Frances Julia Wedgwood",
+     "url": "https://en.wikipedia.org/wiki/Frances_Julia_Wedgwood"
+    }
+   ]
+  },
+  {
+   "id": "fanny-w",
+   "name": "Frances Wedgwood",
+   "dates": "1806–1832",
+   "info": "",
+   "color": "#c9793f"
+  },
+  {
+   "id": "emma",
+   "name": "Emma Wedgwood",
+   "dates": "1808–1896",
+   "info": "Wife of Charles Darwin, and his first cousin.",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Emma Wedgwood",
+     "url": "https://en.wikipedia.org/wiki/Emma_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "margaret-w",
+   "name": "Margaret Wedgwood",
+   "info": "",
+   "color": "#c9793f"
+  },
+  {
+   "id": "arthur-vw",
+   "name": "Arthur Vaughan Williams",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "rvw",
+   "name": "Ralph Vaughan Williams",
+   "dates": "1872–1958",
+   "info": "Composer. Charles Darwin was his great-uncle.",
+   "color": "#c9793f",
+   "sources": [
+    {
+     "title": "Wikipedia • Ralph Vaughan Williams",
+     "url": "https://en.wikipedia.org/wiki/Ralph_Vaughan_Williams"
+    }
+   ]
+  },
+  {
+   "id": "william",
+   "name": "William Erasmus Darwin",
+   "dates": "1839–1914",
+   "info": "A banker in Southampton.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • William Erasmus Darwin",
+     "url": "https://en.wikipedia.org/wiki/William_Erasmus_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "sara",
+   "name": "Sara Sedgwick",
+   "dates": "1839–1902",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "annie",
+   "name": "Anne Elizabeth Darwin",
+   "dates": "1841–1851",
+   "info": "Her death at the age of ten caused her father much grief.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Anne Elizabeth Darwin",
+     "url": "https://en.wikipedia.org/wiki/Anne_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "mary-eleanor",
+   "name": "Mary Eleanor Darwin",
+   "dates": "1842",
+   "info": "She died as a baby.",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "etty",
+   "name": "Henrietta Emma Darwin",
+   "dates": "1843–1927",
+   "info": "She helped her father with his work, and edited her mother’s private papers.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Henrietta Emma Darwin",
+     "url": "https://en.wikipedia.org/wiki/Etty_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "litchfield",
+   "name": "Richard Litchfield",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "george",
+   "name": "George Howard Darwin",
+   "dates": "1845–1912",
+   "info": "Astronomer and mathematician.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • George Howard Darwin",
+     "url": "https://en.wikipedia.org/wiki/George_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "maud",
+   "name": "Maud du Puy",
+   "info": "She came from Philadelphia.",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "bessy",
+   "name": "Elizabeth Darwin",
+   "dates": "1847–1926",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "francis",
+   "name": "Francis Darwin",
+   "dates": "1848–1925",
+   "info": "Botanist. He married three times.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Francis Darwin",
+     "url": "https://en.wikipedia.org/wiki/Francis_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "amy",
+   "name": "Amy Ruck",
+   "dates": "died 1876",
+   "info": "She died after the birth of her son Bernard.",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "ellen",
+   "name": "Ellen Crofts",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "florence",
+   "name": "Florence Henrietta Fisher",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "leonard",
+   "name": "Leonard Darwin",
+   "dates": "1850–1943",
+   "info": "Army officer and Member of Parliament.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Leonard Darwin",
+     "url": "https://en.wikipedia.org/wiki/Leonard_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "horace",
+   "name": "Horace Darwin",
+   "dates": "1851–1928",
+   "info": "",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Horace Darwin",
+     "url": "https://en.wikipedia.org/wiki/Horace_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "ida",
+   "name": "Ida Darwin",
+   "dates": "1854–1946",
+   "info": "",
+   "color": "#8f96a3",
+   "sources": [
+    {
+     "title": "Wikipedia • Ida Darwin",
+     "url": "https://en.wikipedia.org/wiki/Ida_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "charles-waring",
+   "name": "Charles Waring Darwin",
+   "dates": "1856–1858",
+   "info": "He died of scarlet fever, days before his father’s theory was first presented in public.",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "gwen",
+   "name": "Gwen Raverat",
+   "dates": "1885–1957",
+   "info": "Artist, and author of Period Piece, a memoir of her childhood among the Darwins.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Gwen Raverat",
+     "url": "https://en.wikipedia.org/wiki/Gwen_Raverat"
+    }
+   ]
+  },
+  {
+   "id": "jacques",
+   "name": "Jacques Raverat",
+   "info": "A French artist.",
+   "color": "#8f96a3",
+   "sources": [
+    {
+     "title": "Wikipedia • Jacques Raverat",
+     "url": "https://en.wikipedia.org/wiki/Jacques_Raverat"
+    }
+   ]
+  },
+  {
+   "id": "galton-darwin",
+   "name": "Charles Galton Darwin",
+   "dates": "1887–1962",
+   "info": "Physicist, and director of the National Physical Laboratory.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Charles Galton Darwin",
+     "url": "https://en.wikipedia.org/wiki/Charles_Galton_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "margaret",
+   "name": "Margaret Elizabeth Darwin",
+   "dates": "1890–1974",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "geoffrey",
+   "name": "Geoffrey Keynes",
+   "info": "Brother of the economist John Maynard Keynes.",
+   "color": "#8f96a3",
+   "sources": [
+    {
+     "title": "Wikipedia • Geoffrey Keynes",
+     "url": "https://en.wikipedia.org/wiki/Geoffrey_Keynes"
+    }
+   ]
+  },
+  {
+   "id": "william-robert",
+   "name": "William Robert Darwin",
+   "dates": "born 1894",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "bernard",
+   "name": "Bernard Darwin",
+   "dates": "1876–1961",
+   "info": "A writer on golf.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Bernard Darwin",
+     "url": "https://en.wikipedia.org/wiki/Bernard_Darwin"
+    }
+   ]
+  },
+  {
+   "id": "elinor",
+   "name": "Elinor Monsell",
+   "dates": "died 1954",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "robin",
+   "name": "Robert Vere Darwin",
+   "dates": "1910–1974",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "ursula",
+   "name": "Ursula Mommens",
+   "dates": "1908–2010",
+   "info": "",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Ursula Mommens",
+     "url": "https://en.wikipedia.org/wiki/Ursula_Mommens"
+    }
+   ]
+  },
+  {
+   "id": "nicola",
+   "name": "Nicola Mary Elizabeth Darwin",
+   "dates": "1916–1976",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "frances-c",
+   "name": "Frances Cornford",
+   "dates": "1886–1960",
+   "info": "A poet.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Frances Cornford",
+     "url": "https://en.wikipedia.org/wiki/Frances_Cornford"
+    }
+   ]
+  },
+  {
+   "id": "francis-c",
+   "name": "Francis Cornford",
+   "dates": "died 1943",
+   "info": "",
+   "color": "#8f96a3",
+   "sources": [
+    {
+     "title": "Wikipedia • Francis Cornford",
+     "url": "https://en.wikipedia.org/wiki/F._M._Cornford"
+    }
+   ]
+  },
+  {
+   "id": "john-c",
+   "name": "John Cornford",
+   "dates": "1915–1936",
+   "info": "A poet, killed in the Spanish Civil War.",
+   "color": "#8f96a3",
+   "sources": [
+    {
+     "title": "Wikipedia • John Cornford",
+     "url": "https://en.wikipedia.org/wiki/John_Cornford"
+    }
+   ]
+  },
+  {
+   "id": "christopher-c",
+   "name": "Christopher Cornford",
+   "dates": "1917–1993",
+   "info": "An artist and writer.",
+   "color": "#8f96a3",
+   "sources": [
+    {
+     "title": "Wikipedia • Christopher Cornford",
+     "url": "https://en.wikipedia.org/wiki/Christopher_Cornford"
+    }
+   ]
+  },
+  {
+   "id": "nora",
+   "name": "Nora Darwin",
+   "dates": "1885–1989",
+   "info": "She edited The Autobiography of Charles Darwin.",
+   "color": "#5b8fd9",
+   "sources": [
+    {
+     "title": "Wikipedia • Nora Darwin",
+     "url": "https://en.wikipedia.org/wiki/Nora_Barlow"
+    }
+   ]
+  },
+  {
+   "id": "alan",
+   "name": "Alan Barlow",
+   "info": "",
+   "color": "#8f96a3"
+  },
+  {
+   "id": "ruth",
+   "name": "Ruth Darwin",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "erasmus-h",
+   "name": "Erasmus Darwin",
+   "info": "",
+   "color": "#5b8fd9"
+  },
+  {
+   "id": "horace-b",
+   "name": "Horace Barlow",
+   "dates": "1921–2020",
+   "info": "Professor of physiology.",
+   "color": "#8f96a3",
+   "sources": [
+    {
+     "title": "Wikipedia • Horace Barlow",
+     "url": "https://en.wikipedia.org/wiki/Horace_Barlow"
+    }
+   ]
+  },
+  {
+   "id": "erasmus-b",
+   "name": "Erasmus Darwin Barlow",
+   "dates": "1915–2005",
+   "info": "Psychiatrist, physiologist and businessman.",
+   "color": "#8f96a3",
+   "sources": [
+    {
+     "title": "Wikipedia • Erasmus Darwin Barlow",
+     "url": "https://en.wikipedia.org/wiki/Erasmus_Darwin_Barlow"
+    }
+   ]
+  }
+ ],
+ "families": [
+  {
+   "parents": [
+    "erasmus",
+    "mary-howard"
+   ],
+   "children": [
+    "charles-elder",
+    "erasmus-younger",
+    "robert"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "erasmus",
+    "eliz-collier"
+   ],
+   "children": [
+    "edward",
+    "violetta",
+    "francis-s",
+    "john",
+    "harriot"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "s-t-galton",
+    "violetta"
+   ],
+   "children": [
+    "erasmus-galton",
+    "galton"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "josiah1",
+    "sarah-w"
+   ],
+   "children": [
+    "susannah",
+    "josiah2",
+    "thomas"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "robert",
+    "susannah"
+   ],
+   "children": [
+    "marianne",
+    "caroline",
+    "susan",
+    "ras",
+    "charles",
+    "catherine"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "josiah2",
+    "eliz-allen"
+   ],
+   "children": [
+    "sarah-e",
+    "josiah3",
+    "charlotte",
+    "henry-allen",
+    "francis-w",
+    "hensleigh",
+    "fanny-w",
+    "emma"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "henry-parker",
+    "marianne"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "charles",
+    "emma"
+   ],
+   "children": [
+    "william",
+    "annie",
+    "mary-eleanor",
+    "etty",
+    "george",
+    "bessy",
+    "francis",
+    "leonard",
+    "horace",
+    "charles-waring"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "josiah3",
+    "caroline"
+   ],
+   "children": [
+    "margaret-w"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "arthur-vw",
+    "margaret-w"
+   ],
+   "children": [
+    "rvw"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "langton",
+    "charlotte"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "langton",
+    "catherine"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "hensleigh",
+    "fanny-m"
+   ],
+   "children": [
+    "julia"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "william",
+    "sara"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "litchfield",
+    "etty"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "george",
+    "maud"
+   ],
+   "children": [
+    "gwen",
+    "galton-darwin",
+    "margaret",
+    "william-robert"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "jacques",
+    "gwen"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "geoffrey",
+    "margaret"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "francis",
+    "amy"
+   ],
+   "children": [
+    "bernard"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "francis",
+    "ellen"
+   ],
+   "children": [
+    "frances-c"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "francis",
+    "florence"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "horace",
+    "ida"
+   ],
+   "children": [
+    "nora",
+    "ruth",
+    "erasmus-h"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "bernard",
+    "elinor"
+   ],
+   "children": [
+    "ursula",
+    "robin",
+    "nicola"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "francis-c",
+    "frances-c"
+   ],
+   "children": [
+    "john-c",
+    "christopher-c"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "alan",
+    "nora"
+   ],
+   "children": [
+    "erasmus-b",
+    "horace-b"
+   ],
+   "kind": "Married"
+  }
+ ]
+}

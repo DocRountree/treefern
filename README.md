@@ -40,6 +40,7 @@ You can also [use TreeFern in your browser](https://docrountree.github.io/treefe
   - **Disks**: nested circle packing, with each daughter clade drawn as a disk inside its mother clade.
   - **Rectangular cladogram**: the right-angled tree of journal figures, with the tips aligned in a column and labelled beside it, and clade names placed along their branches.
   - **Circular cladogram**: the same tree around a circle, with the root at the center and the tip labels radiating outward.
+- **Genealogy view**: family trees with two parents per person, on one page that opens up as you zoom in. See [Genealogy view](#genealogy-view).
 - **Editing**: add daughter clades, rename clades and attach free-form notes to them, collapse or expand subtrees, delete subtrees, and move a subtree to a new mother clade with cut and paste.
 - **Pictures in the notes**: drag pictures onto a clade, the side panel or the Edit box. They are kept in the cladogram file, scaled to at most 1200 px.
 - **Autosave and live sync**: each change is written to disk atomically, and the file is reloaded automatically if another program modifies it.
@@ -140,23 +141,20 @@ Sample cladograms are in the [`samples`](samples) directory.
 
 To publish a tree for viewing only, put its JSON file in a `trees` directory at the top of the repository. It opens by name in the same way and is not listed in the editor's Samples menu. It is still public, like everything else in the repository.
 
-### Beta: zoomable family trees
+### Genealogy view
 
-[`family.html`](https://docrountree.github.io/treefern/family.html) is an experimental, view-only page for family trees, where a person can have two parents. The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the code and drawing are TreeFern's own.
+Family trees, where a person can have two parents, have a view of their own. It is for reading: family files are written by hand or by a script, and TreeFern does not edit them.
+
+- **On the desktop**, open a family file as you would a cladogram. It opens in its own window, and is reloaded when the file changes. [`samples/darwin-wedgwood.json`](samples/darwin-wedgwood.json) is one to try.
+- **On the web**, [`family.html`](https://docrountree.github.io/treefern/family.html) shows a family file kept in `trees`: `family.html?file=name` opens `trees/name.json`. (The older address, `beta.html`, leads there too, and `view.html?file=name` goes there by itself for family files.)
+
+The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the code and drawing are TreeFern's own.
 
 - A couple is side by side, with an M where a marriage is recorded. Their children hang from a bar below them, and each person's parents are a smaller couple above.
 - Brothers and sisters are in a grid on the outer side. Other partners are beside a person.
 - A faded circle has more family inside. Select it, or zoom in, to open it.
 - **Redraw from here** puts the selected person at the centre. The panel shows how they are related to the person at the centre.
-- `family.html?file=name` opens `trees/name.json` (the older address, `beta.html`, leads there too). `view.html?file=name` goes there by itself for family files.
-
-A family file has a `focus` id, a list of `people` (`id`, `name`, `info`, optional `dates`, `color`, `images` and `sources`) and a list of `families`:
-
-```json
-{ "parents": ["a", "b"], "children": ["c", "d"], "kind": "Married" }
-```
-
-A family can have `"step": true`. `"likely": { "b": ["c"] }` marks a parent who is probable but not recorded. A person with `"group": true` is a set of grandchildren whose own parents are not known. The desktop app and the main editor do not open these files, and the format may still change.
+- On the desktop, **Ctrl+F** searches, **Home** fits the tree, **Alt+Left** goes back and **Ctrl+R** redraws from the selected person.
 
 ## File format
 
@@ -186,6 +184,16 @@ A cladogram is a JSON object with the id of the root clade and a flat list of cl
 
 Because the format is plain JSON, files can be generated or edited by scripts and other tools while TreeFern is open; it reloads them automatically. Clades whose parent chain does not reach the root are ignored when a file is loaded.
 
+### Family files
+
+A family file has a `focus` id (whose tree it is), an optional `title`, a list of `people` (`id`, `name`, `info`, and optional `dates`, `color`, `images` and `sources`, each source with a `title` and `url`) and a list of `families`:
+
+```json
+{ "parents": ["a", "b"], "children": ["c", "d"], "kind": "Married" }
+```
+
+A family can have `"step": true`. `"likely": { "b": ["c"] }` marks a parent who is probable but not recorded. A person with `"group": true` is a set of grandchildren whose own parents are not known. With an `about` note on the whole family, the tree opens on that note. This format is newer than the cladogram format and may still change.
+
 ## Screenshots
 
 <p align="center">
@@ -210,6 +218,12 @@ Because the format is plain JSON, files can be generated or edited by scripts an
   <tr>
     <td align="center"><em>Rectangular cladogram layout</em></td>
     <td align="center"><em>Circular cladogram layout</em></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img width="75%" alt="Genealogy view" src="docs/screenshot-genealogy.png"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><em>Genealogy view: <code>samples/darwin-wedgwood.json</code></em></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><img width="50%" alt="Light mode" src="docs/screenshot-light.png"></td>

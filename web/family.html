@@ -7,6 +7,10 @@
 <meta name="description" content="An experimental TreeFern for family trees: one page that opens up as you zoom in.">
 <meta name="theme-color" content="#0e111a">
 <link rel="icon" href="treefern.svg" type="image/svg+xml">
+<script>  // before anything is drawn: the theme, and placeholders until the tree is in
+document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+document.documentElement.classList.add('loading');
+</script>
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="view.css">
 <link rel="stylesheet" href="beta.css">
@@ -31,6 +35,11 @@
 
 <main id="stage">
   <canvas id="tree" tabindex="0" aria-label="Family tree"></canvas>
+  <svg class="skel" viewBox="20 40 360 330" aria-hidden="true">
+    <path d="M130 200H270M60 80H150M250 80H340M105 80V130H130V200M295 80V130H270V200M200 200V275M80 275H320M80 275V330M160 275V330M240 275V330M320 275V330"/>
+    <g><circle cx="130" cy="200" r="40"/><circle cx="270" cy="200" r="40"/><circle cx="60" cy="80" r="26"/><circle cx="150" cy="80" r="26"/><circle cx="250" cy="80" r="26"/><circle cx="340" cy="80" r="26"/><circle cx="80" cy="330" r="30"/><circle cx="160" cy="330" r="30"/><circle cx="240" cy="330" r="30"/><circle cx="320" cy="330" r="30"/></g>
+  </svg>
+  <p class="skel-note" role="status">Loading…</p>
   <p class="hint">Select a circle to read about that person. Faded circles hold more family: zoom in to open them.</p>
   <div id="message" class="message" hidden></div>
   <div class="zoom-btns">
@@ -45,6 +54,7 @@
     <input id="search" type="search" placeholder="Search by name" aria-label="Search by name" autocomplete="off" spellcheck="false">
     <ul id="results" class="results" hidden></ul>
   </div>
+  <div class="skel-lines" aria-hidden="true"><b></b><i></i><p></p><p></p><p></p><p></p><i></i><p></p><p></p><i></i><p></p></div>
   <section id="details">
     <h2 id="title"></h2>
     <p id="dates" class="kin"></p>
@@ -62,6 +72,6 @@
   <header><strong id="recordName"></strong><button id="recordZoom">Actual size</button><button id="recordClose">Close</button></header>
   <div id="recordView" tabindex="0"><img id="recordImage" alt=""></div>
 </dialog>
-<script type="module" src="js/beta.js"></script>
+<script type="module" src="js/beta.js" onerror="document.documentElement.classList.remove('loading')"></script>
 </body>
 </html>

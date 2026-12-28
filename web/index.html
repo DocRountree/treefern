@@ -15,6 +15,15 @@
 <link rel="canonical" href="https://docrountree.github.io/treefern/">
 <link rel="icon" href="treefern.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
+<script>  // before anything is drawn: the theme (as in app.js), and placeholders until the tree is in
+{
+  const dev = document.querySelector('meta[name="treefern-channel"]')?.content;
+  let prefs = null;
+  try { prefs = JSON.parse(localStorage.getItem(dev ? `treefern.${dev}.prefs` : 'treefern.prefs')); } catch { /* no storage */ }
+  document.documentElement.dataset.theme = prefs?.theme || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.classList.add('loading');
+}
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -42,6 +51,11 @@
 
 <main id="stage">
   <canvas id="tree" aria-label="Cladogram view"></canvas>
+  <svg class="skel" viewBox="-58 34 515 301" aria-hidden="true">
+    <path d="M200 300L121 210M121 210L43 197M43 197L-3 222M-3 222L-19 252M-3 222L-38 218M43 197L7 159M7 159L-27 152M7 159L1 125M121 210L119 131M119 131L86 90M86 90L53 80M86 90L83 56M119 131L149 88M149 88L150 54M149 88L182 76M200 300L279 210M279 210L281 131M281 131L251 88M251 88L218 76M251 88L250 54M281 131L314 90M314 90L317 56M314 90L347 80M279 210L357 197M357 197L393 159M393 159L399 125M393 159L427 152M357 197L403 222M403 222L438 218M403 222L419 252"/>
+    <g><circle cx="200" cy="300" r="31"/><circle cx="121" cy="210" r="21"/><circle cx="43" cy="197" r="14"/><circle cx="-3" cy="222" r="9"/><circle cx="-19" cy="252" r="6"/><circle cx="-38" cy="218" r="6"/><circle cx="7" cy="159" r="9"/><circle cx="-27" cy="152" r="6"/><circle cx="1" cy="125" r="6"/><circle cx="119" cy="131" r="14"/><circle cx="86" cy="90" r="9"/><circle cx="53" cy="80" r="6"/><circle cx="83" cy="56" r="6"/><circle cx="149" cy="88" r="9"/><circle cx="150" cy="54" r="6"/><circle cx="182" cy="76" r="6"/><circle cx="279" cy="210" r="21"/><circle cx="281" cy="131" r="14"/><circle cx="251" cy="88" r="9"/><circle cx="218" cy="76" r="6"/><circle cx="250" cy="54" r="6"/><circle cx="314" cy="90" r="9"/><circle cx="317" cy="56" r="6"/><circle cx="347" cy="80" r="6"/><circle cx="357" cy="197" r="14"/><circle cx="393" cy="159" r="9"/><circle cx="399" cy="125" r="6"/><circle cx="427" cy="152" r="6"/><circle cx="403" cy="222" r="9"/><circle cx="438" cy="218" r="6"/><circle cx="419" cy="252" r="6"/></g>
+  </svg>
+  <p class="skel-note" role="status">Loading…</p>
   <div id="hint" class="hint"></div>
   <div id="hud" class="hud"></div>
   <div class="zoom-btns">
@@ -61,7 +75,7 @@
     <input id="search" type="search" placeholder="Search clades by name  (Ctrl+F)" autocomplete="off" spellcheck="false">
     <ul id="results" class="results" hidden></ul>
   </div>
-  <div id="empty" class="empty">No clade selected. Tap or click a node, or search above.</div>
+  <div id="empty" class="empty"><span>No clade selected. Tap or click a node, or search above.</span></div>
   <section id="details" hidden>
     <nav id="crumbs" class="crumbs" aria-label="Clades above this one"></nav>
     <h2 id="title"></h2>
@@ -211,6 +225,6 @@
 </dialog>
 
 <input type="file" id="fileInput" accept=".json,application/json" hidden>
-<script type="module" src="js/app.js"></script>
+<script type="module" src="js/app.js" onerror="document.documentElement.classList.remove('loading')"></script>
 </body>
 </html>
