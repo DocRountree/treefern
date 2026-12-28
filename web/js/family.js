@@ -1,9 +1,11 @@
 // The beta's family data:
-//   {"format": "treefern-family-beta", "title"?, "focus": id,
+//   {"format": "treefern-family-beta", "title"?, "about"?, "focus": id,
 //    "people": [{id, name, dates?, info, color?, images?, sources?: [{title, url}], group?}, ...],
 //    "families": [{"parents": [one or two ids], "children": [ids], "kind"?: "Married",
 //                  "step"?: true, "likely"?: {parent id: [children]}}, ...]}
 // Everything else is worked out: siblings are the other children of a family.
+// With "about", a note on the whole family, the page opens on that note and nobody is
+// singled out; "focus" is then only where the chart is drawn from.
 // "likely": that parent of those children is probable but not recorded. "group": true
 // is a set of grandchildren whose own parents are not known; its children are its members.
 import { IMAGE_URL } from './model.js';
@@ -16,6 +18,7 @@ export class Family {
         if (!top || !Array.isArray(top.people) || !Array.isArray(top.families)) throw new Error('it is not a family file');
         this.people = new Map();
         this.title = str(top.title);
+        this.about = str(top.about);
         for (const o of top.people) {
             if (!o || !str(o.id) || this.people.has(o.id)) continue;
             this.people.set(o.id, { id: o.id, name: str(o.name) || 'Unnamed', info: str(o.info), dates: str(o.dates), group: o.group === true,
