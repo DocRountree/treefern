@@ -1,7 +1,7 @@
 {
   "format": "treefern-family-beta",
   "title": "The Vinovskis and Ristvedt families",
-  "about": "Waldemar Vinovskis and Cynthia Ristvedt married in Omaha in 1985. Their four children grew up in a family whose paths crossed in Nebraska after journeys from Latvia, Minnesota and Texas.\n\nMonika Vinovskis came from Riga after World War II. In Minnesota, the Ristvedt family history spans homesteading and railway work. In Texas, Betty Knobloch grew up near the Kingsbury oil fields and met James Ristvedt in a church choir in San Antonio.",
+  "about": "Waldemar Vinovskis and Cynthia Ristvedt married in Omaha in 1985. Their four children grew up in a family whose paths crossed in Nebraska after journeys from Latvia, Minnesota and Texas.\n\nMonika Vinovskis came from Riga after World War II. In Minnesota, the Ristvedt family history spans homesteading and railway work. In Texas, Betty Knobloch grew up near the Kingsbury oil fields and met James Ristvedt in a church choir in San Antonio.\n\nThe Texas branches follow the Poenitz family history of August Brietzke and Johanna Wolter. Links marked “likely” are provisional.",
   "focus": "waldemar",
   "people": [
     {
@@ -744,6 +744,2535 @@
       ],
       "name": "Maria Hager",
       "info": "Maria is named as the mother of August Brietzke, born in Pomerania in 1829."
+    },
+    {
+      "id": "hazel",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Minnesota state census · 1905 · Becker County, 107-0921, lines 1–13",
+          "url": "https://www.mnhs.org/search/people?familyName=%7B%22field%22%3A%22familyName%22%2C%22term%22%3A%22Ristvedt.*%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22census%22%5D&params=%5B%7B%22recordType%22%3A%22census%22%2C%22pageNum%22%3A1%2C%22pageSize%22%3A100%7D%5D"
+        },
+        {
+          "title": "Minnesota birth index · 1902-00727",
+          "url": "https://www.mnhs.org/search/people?familyName=%7B%22field%22%3A%22familyName%22%2C%22term%22%3A%22Ristvedt.*%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22birth-records%22%5D&params=%5B%7B%22recordType%22%3A%22birth-records%22%2C%22pageNum%22%3A1%2C%22pageSize%22%3A25%7D%5D"
+        }
+      ],
+      "name": "Hazel Adeline Ristvedt",
+      "dates": "b. 1902",
+      "info": "Born on 26 December 1902 in Becker County, Minnesota. The birth index gives Thune as the mother’s surname, as it does for Leander. They were probably siblings."
+    },
+    {
+      "id": "lester",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Minnesota birth index · 1910-00543",
+          "url": "https://www.mnhs.org/search/people?familyName=%7B%22field%22%3A%22familyName%22%2C%22term%22%3A%22Ristvedt.*%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22birth-records%22%5D&params=%5B%7B%22recordType%22%3A%22birth-records%22%2C%22pageNum%22%3A1%2C%22pageSize%22%3A25%7D%5D"
+        }
+      ],
+      "name": "Lester Vincent Ristvedt",
+      "dates": "b. 1910",
+      "info": "Born on 20 October 1910 in Becker County, Minnesota. The birth index gives Thune as the mother’s surname, as it does for Leander. They were probably siblings."
+    },
+    {
+      "id": "delores",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Minnesota birth index · 1914-00700",
+          "url": "https://www.mnhs.org/search/people?familyName=%7B%22field%22%3A%22familyName%22%2C%22term%22%3A%22Ristvedt.*%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22birth-records%22%5D&params=%5B%7B%22recordType%22%3A%22birth-records%22%2C%22pageNum%22%3A1%2C%22pageSize%22%3A25%7D%5D"
+        }
+      ],
+      "name": "Delores Ristvedt",
+      "dates": "b. 1914",
+      "info": "Born on 20 July 1914 in Becker County, Minnesota. The birth index gives Thune as the mother’s surname, as it does for Leander. They were probably siblings."
+    },
+    {
+      "id": "ella",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Minnesota birth index · 1915-00780",
+          "url": "https://www.mnhs.org/search/people?familyName=%7B%22field%22%3A%22familyName%22%2C%22term%22%3A%22Ristvedt.*%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22birth-records%22%5D&params=%5B%7B%22recordType%22%3A%22birth-records%22%2C%22pageNum%22%3A1%2C%22pageSize%22%3A25%7D%5D"
+        }
+      ],
+      "name": "Ella Merrian Ristvedt",
+      "dates": "b. 1915",
+      "info": "Born on 21 December 1915 in Becker County, Minnesota. The birth index gives Thune as the mother’s surname, as it does for Leander. They were probably siblings."
+    },
+    {
+      "id": "donald",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Minnesota birth index · 1917-00744",
+          "url": "https://www.mnhs.org/search/people?familyName=%7B%22field%22%3A%22familyName%22%2C%22term%22%3A%22Ristvedt.*%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22birth-records%22%5D&params=%5B%7B%22recordType%22%3A%22birth-records%22%2C%22pageNum%22%3A1%2C%22pageSize%22%3A25%7D%5D"
+        },
+        {
+          "title": "Steven Bradley Ristvedt · West Kjos Funeral Home",
+          "url": "https://www.westkjos.com/obituaries/4400782"
+        }
+      ],
+      "name": "Donald Thune Ristvedt",
+      "dates": "b. 1917",
+      "info": "Born on 26 March 1917 in Becker County, Minnesota. The birth index gives Thune as the mother’s surname, as it does for Leander. They were probably siblings."
+    },
+    {
+      "id": "francis",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Minnesota birth index · 1918-00792",
+          "url": "https://www.mnhs.org/search/people?familyName=%7B%22field%22%3A%22familyName%22%2C%22term%22%3A%22Ristvedt.*%22%2C%22op%22%3A%22*%22%7D&recordTypes=%5B%22birth-records%22%5D&params=%5B%7B%22recordType%22%3A%22birth-records%22%2C%22pageNum%22%3A1%2C%22pageSize%22%3A25%7D%5D"
+        }
+      ],
+      "name": "Francis Geneva Ristvedt",
+      "dates": "b. 1918",
+      "info": "Born on 25 November 1918 in Becker County, Minnesota. The birth index gives Thune as the mother’s surname, as it does for Leander. They were probably siblings."
+    },
+    {
+      "id": "doris",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Steven Bradley Ristvedt · West Kjos Funeral Home",
+          "url": "https://www.westkjos.com/obituaries/4400782"
+        }
+      ],
+      "name": "Doris Ristvedt",
+      "info": "Doris and Donald raised their family near Lake Park, Minnesota."
+    },
+    {
+      "id": "steven",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Steven Bradley Ristvedt · West Kjos Funeral Home",
+          "url": "https://www.westkjos.com/obituaries/4400782"
+        }
+      ],
+      "name": "Steven Bradley Ristvedt",
+      "dates": "1949–2016",
+      "info": "Born in Moorhead, Steven grew up north of Lake Park. After serving in Vietnam, he worked as a welder in Fargo and later drove long-haul trucks."
+    },
+    {
+      "id": "jerry",
+      "color": "#68ad99",
+      "sources": [
+        {
+          "title": "Steven Bradley Ristvedt · West Kjos Funeral Home",
+          "url": "https://www.westkjos.com/obituaries/4400782"
+        }
+      ],
+      "name": "Jerry Ristvedt",
+      "dates": "d. before 2016",
+      "info": "Jerry was a brother of Steven, Wayne and Cheryl."
+    },
+    {
+      "id": "tx4",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Bertha M. Neumann",
+      "dates": "1874–1953",
+      "info": "Bertha was born 26 Dec 1874 in Richford, Waushara, Wisconsin and died 10 Jan 1953 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx5",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Herman Edwin H. Gerdes",
+      "dates": "1857–1932",
+      "info": "Herman was born 06 Feb 1857 in Guadalupe, Texas and died 12 Apr 1932 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx6",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "George Louis Gerdes",
+      "dates": "1897–1981",
+      "info": "George was born 19 Sep 1897 in Guadalupe, Texas and died 04 Apr 1981 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx7",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Louise Elisa Schmoekel",
+      "dates": "1899–1980",
+      "info": "Louise was born 07 Nov 1899 in Marion, Guadalupe, Texas and died 29 Jul 1980 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx15",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Malcolm Louis Gerdes",
+      "dates": "1931–1968",
+      "info": "Malcolm was born 01 Dec 1931 and died 13 Jun 1968."
+    },
+    {
+      "id": "tx16",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Edwin Herman Gerdes",
+      "dates": "1898–1968",
+      "info": "Edwin was born 05 Dec 1898 in Guadalupe, Texas and died 23 May 1968 in Bexar, Texas."
+    },
+    {
+      "id": "tx17",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Natalie Anne Zwicke",
+      "dates": "1904–1984",
+      "info": "Natalie was born 04 May 1904 and died 15 Feb 1984 in Comal, Texas."
+    },
+    {
+      "id": "tx18",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Dorwin Edwin Gerdes",
+      "dates": "1926–1994",
+      "info": "Dorwin was born 06 Oct 1926 in San Antonio, Bexar, Texas and died 04 Feb 1994 in Austin, Travis, Texas."
+    },
+    {
+      "id": "tx54",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Louise Helen Gerdes",
+      "dates": "1900–1977",
+      "info": "Louise was born 18 Jan 1900 in Guadalupe, Texas and died 18 Jul 1977 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx61",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lilly Alma Gerdes",
+      "dates": "1901–1976",
+      "info": "Lilly was born 21 Jun 1901 in Guadalupe, Texas and died 12 Feb 1976."
+    },
+    {
+      "id": "tx86",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Marvin Hugo Gerdes",
+      "dates": "1903–1988",
+      "info": "Marvin was born 21 Feb 1903 in Elm Creek, Guadalupe, Texas and died 14 Aug 1988."
+    },
+    {
+      "id": "tx96",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Richard Rudolph Gerdes",
+      "dates": "1904–1967",
+      "info": "Richard was born 02 Apr 1904 in Texas and died 06 Jun 1967 in San Benito, Cameron, Texas."
+    },
+    {
+      "id": "tx97",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alwine Stella Gerdes",
+      "dates": "1906–1906",
+      "info": "Alwine was born 26 Jun 1906 and died 06 Nov 1906."
+    },
+    {
+      "id": "tx100",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Walter Rudolph Wilhelm Strey",
+      "dates": "1899–1978",
+      "info": "Walter was born 03 Nov 1899 in Guadalupe, Texas and died 18 Oct 1978 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx113",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Thekla Louise Alvine Strey",
+      "dates": "1901–1985",
+      "info": "Thekla was born 25 Sep 1901 in Olmos, Guadalupe, Texas and died 09 Mar 1985 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx154",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lilie Amanda Euvina Strey",
+      "dates": "1902–1906",
+      "info": "Lilie was born 25 Jan 1902 in Guadalupe, Texas and died 02 Feb 1906."
+    },
+    {
+      "id": "tx155",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Richard Fritz Erich Strey",
+      "dates": "1906–1964",
+      "info": "Richard was born 02 Feb 1906 in Guadalupe, Texas and died 23 Dec 1964 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx194",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lorene Frieda Marlani Strey",
+      "dates": "1910–2001",
+      "info": "Lorene was born 28 Dec 1910 in Guadalupe, Texas and died 15 Jan 2001 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx203",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Helen Viola Strey",
+      "dates": "1913–1985",
+      "info": "Helen was born 14 Feb 1913 in Guadalupe, Texas and died 14 Jul 1985 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx209",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Stella Tonie Ida Strey",
+      "dates": "1915–1999",
+      "info": "Stella was born 10 Jan 1915 in Guadalupe, Texas and died 1999."
+    },
+    {
+      "id": "tx210",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Reno Henry Grimm",
+      "dates": "1918–1999",
+      "info": "Reno was born 03 Mar 1918 in Guadalupe, Texas and died 1999."
+    },
+    {
+      "id": "tx211",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Jeanette Stella Grimm",
+      "dates": "1944–2012",
+      "info": "Jeanette was born 15 Jan 1944 in Guadalupe, Texas and died 07 Dec 2012 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx224",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Emma Louise Neumann",
+      "dates": "1878–1974",
+      "info": "Emma was born 05 May 1878 in Richford, Waushara, Wisconsin and died 30 May 1974 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx225",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ernest Wilhelm Knodel",
+      "dates": "1885–1952",
+      "info": "Ernest was born 15 Sep 1885 in Guadalupe, Texas and died 26 Dec 1952 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx226",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Edna Alma Knodel",
+      "dates": "1911–1999",
+      "info": "Edna was born 24 Aug 1911 in San Antonio, Bexar, Texas and died 16 Oct 1999."
+    },
+    {
+      "id": "tx230",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Arno Ernest Knodel",
+      "dates": "1913–1990",
+      "info": "Arno was born 18 Oct 1913 in San Antonio, Bexar, Texas and died 30 Oct 1990."
+    },
+    {
+      "id": "tx234",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lillian Adeline Knodel",
+      "dates": "1915–1992",
+      "info": "Lillian was born 05 Dec 1915 in San Antonio, Bexar, Texas and died Aug 1992."
+    },
+    {
+      "id": "tx245",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Richard Emil Neumann",
+      "dates": "1880–1975",
+      "info": "Richard was born 19 Aug 1880 in Richford, Waushara, Wisconsin and died 01 Apr 1975 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx246",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ida Heinemeier",
+      "dates": "1883–1979",
+      "info": "Ida was born 03 Mar 1883 in Guadalupe, Texas and died 18 Jun 1979 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx247",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Linda Albertine Dorothee Neumann",
+      "dates": "1912–2009",
+      "info": "Linda was born 17 Jul 1912 in Geronimo, Guadalupe, Texas and died 12 Mar 2009 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx249",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Stella Emma Martha Neumann",
+      "dates": "1913–2009",
+      "info": "Stella was born 19 Aug 1913 in Geronimo, Guadalupe, Texas and died 01 Sep 2009."
+    },
+    {
+      "id": "tx260",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Arno Walter Ludwig Neumann",
+      "dates": "1914–2004",
+      "info": "Arno was born 15 Nov 1914 in Geronimo, Guadalupe, Texas and died 11 Jan 2004."
+    },
+    {
+      "id": "tx261",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Helna Alma Alwine Neumann",
+      "dates": "1916–2006",
+      "info": "Helna was born 01 Apr 1916 in Geronimo, Guadalupe, Texas and died 18 Mar 2006 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx269",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Hilda Ella Bertha Neumann",
+      "dates": "1916–2005",
+      "info": "Hilda was born 01 Apr 1916 in Geronimo, Guadalupe, Texas and died 27 Apr 2005 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx285",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Marvin Milton Ernst Neumann",
+      "dates": "1917–2004",
+      "info": "Marvin was born 08 May 1917 in Geronimo, Guadalupe, Texas and died 23 Dec 2004."
+    },
+    {
+      "id": "tx286",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lilly Adela Adeline Neumann",
+      "dates": "1918–2003",
+      "info": "Lilly was born 23 Dec 1918 in Geronimo, Guadalupe, Texas and died 15 Jul 2003."
+    },
+    {
+      "id": "tx311",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alma Emilia Neumann",
+      "dates": "1882–1974",
+      "info": "Alma was born 05 Apr 1882 in Comal, Texas and died 09 Jan 1974 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx312",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Albert Neumann",
+      "dates": "1883–1883",
+      "info": "Albert was born 21 Jun 1883 in Guadalupe, Texas and died Jul 1883 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx313",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Adeline Ella Neumann",
+      "dates": "1885–1967",
+      "info": "Adeline was born 21 Nov 1885 in Comal, Texas and died 17 Nov 1967 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx314",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Meta Anna Neumann",
+      "dates": "1886–1983",
+      "info": "Meta was born 08 Aug 1886 in Comal, Texas and died 04 Nov 1983 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx320",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Thekla Augusta Neumann",
+      "dates": "1888–1919",
+      "info": "Thekla was born 04 Dec 1888 in O'Daniel, Guadalupe, Texas and died 23 Feb 1919 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx341",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Milton Gideon Neumann",
+      "dates": "1891–1981",
+      "info": "Milton was born 17 Apr 1891 in Seguin, Guadalupe, Texas and died 22 Feb 1981 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx364",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ada Albertine Neumann",
+      "dates": "1893–1972",
+      "info": "Ada was born 10 Apr 1893 in O'Daniel, Guadalupe, Texas and died 20 Aug 1972 in Bexar, Texas."
+    },
+    {
+      "id": "tx365",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Jesse James Latham",
+      "dates": "1891–1981",
+      "info": "Jesse was born 06 Dec 1891 and died 20 Mar 1981."
+    },
+    {
+      "id": "tx371",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Arlon Latham",
+      "dates": "1926–1973",
+      "info": "Arlon was born 03 Aug 1926 and died 05 Aug 1973."
+    },
+    {
+      "id": "tx382",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Willie Julius Neumann",
+      "dates": "1894–1994",
+      "info": "Willie was born 29 Dec 1894 in O'Daniel, Guadalupe, Texas and died 24 Feb 1994 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx383",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Olinska Salge",
+      "dates": "1903–1971",
+      "info": "Olinska was born 21 May 1903 in Comal, Texas and died 14 Mar 1971 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx395",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Leroy Hilmar Neumann",
+      "dates": "1924–1924",
+      "info": "Leroy was born 08 Sep 1924 in Seguin, Guadalupe, Texas and died 14 Sep 1924 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx409",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Samuel Neumann",
+      "dates": "1897–1897",
+      "info": "Samuel was born 09 Sep 1897 in O'Daniel, Guadalupe, Texas and died 18 Sep 1897 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx410",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Louis Adolph Neumann",
+      "dates": "1898–1976",
+      "info": "Louis was born 18 Nov 1898 in O'Daniel, Guadalupe, Texas and died 01 Feb 1976 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx423",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Bertha Brietzke",
+      "dates": "1856–1945",
+      "info": "Bertha was born 17 Feb 1856 in Baumgarten, Dramburg, Pomerania, Prussia and died 03 Jan 1945 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx424",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "August Carl Haese Sr",
+      "dates": "1847–1921",
+      "info": "August was born 22 Jul 1847 in Birkholz, Dramburg, Pomerania, Prussia and died 09 Jul 1921 in Wilson, Texas."
+    },
+    {
+      "id": "tx425",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "August Carl Haese Jr.",
+      "dates": "1876–1961",
+      "info": "August was born 27 Dec 1876 in Guadalupe, Texas and died 15 Feb 1961 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx426",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Terese Agathe Lenz",
+      "dates": "1886–1956",
+      "info": "Terese was born 04 Nov 1886 in Guadalupe, Texas and died 02 Mar 1956 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx427",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Charles Haese",
+      "dates": "1905–1993",
+      "info": "Charles was born 12 Feb 1905 in Wilson, Texas and died 14 Jul 1993."
+    },
+    {
+      "id": "tx429",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Walter Karl Haese Sr.",
+      "dates": "1906–1950",
+      "info": "Walter was born 30 Aug 1906 in Wilson, Texas and died 10 Oct 1950 in Wilson, Texas."
+    },
+    {
+      "id": "tx444",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alton Alfred Haese Sr",
+      "dates": "1920–2009",
+      "info": "Alton was born 25 Feb 1920 in Wilson, Texas and died 05 Nov 2009 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx472",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Milton Haese",
+      "dates": "1923–1977",
+      "info": "Milton was born 01 Apr 1923 in Wilson, Texas and died 11 Aug 1977 in Wilson, Texas."
+    },
+    {
+      "id": "tx475",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Louise Haese",
+      "dates": "1879–1965",
+      "info": "Louise was born 19 May 1879 in Guadalupe, Texas and died 26 Jan 1965 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx476",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Adolph Paul Lewis Haese",
+      "dates": "1882–1947",
+      "info": "Adolph was born 24 Nov 1882 in Wilson, Texas and died 30 Oct 1947 in El Campo, Wharton, Texas."
+    },
+    {
+      "id": "tx477",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alva Smith",
+      "dates": "1882–1947",
+      "info": "Alva was born 12 Feb 1882 in Stockdale, Wilson, Texas and died 11 Jan 1947 in Texas."
+    },
+    {
+      "id": "tx478",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "John Ray Haese",
+      "dates": "1905–1976",
+      "info": "John was born 16 Sep 1905 in La Vernia, Wilson, Texas and died 27 Nov 1976 in Texas."
+    },
+    {
+      "id": "tx484",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Gordon Louis Haese",
+      "dates": "1907–1981",
+      "info": "Gordon was born 17 Feb 1907 in La Vernia, Wilson, Texas and died Nov 1981."
+    },
+    {
+      "id": "tx496",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Robert Marvin Haese",
+      "dates": "1908–1986",
+      "info": "Robert was born 10 Dec 1908 in La Vernia, Wilson, Texas and died Jan 1986 in Amarillo, Potter, Texas."
+    },
+    {
+      "id": "tx521",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Margorie Haese",
+      "dates": "1920–1926",
+      "info": "Margorie was born 30 Jan 1920 in La Vernia, Wilson, Texas and died 18 May 1926."
+    },
+    {
+      "id": "tx522",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Amanda Anna Alma Haese",
+      "dates": "1884–1963",
+      "info": "Amanda was born 06 Nov 1884 in Wilson, Texas and died 28 Feb 1963 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx523",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alfred August Linne",
+      "dates": "1887–1965",
+      "info": "Alfred was born 15 May 1887 in Guadalupe, Texas and died 20 Jun 1965 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx524",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lorene Louise Linne",
+      "dates": "1912–1995",
+      "info": "Lorene was born 04 Jun 1912 in La Vernia, Wilson, Texas and died 02 May 1995."
+    },
+    {
+      "id": "tx559",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Leslie Edward Linne",
+      "dates": "1915–1992",
+      "info": "Leslie was born 29 Dec 1915 in La Vernia, Wilson, Texas and died 29 Aug 1992 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx565",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Dora Linne",
+      "dates": "1917–1917",
+      "info": "Dora was born 03 Sep 1917 in La Vernia, Wilson, Texas and died 03 Sep 1917."
+    },
+    {
+      "id": "tx566",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alfred Eugene Linne Jr.",
+      "dates": "1918–1982",
+      "info": "Alfred was born 09 Dec 1918 in La Vernia, Wilson, Texas and died 26 Nov 1982 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx578",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Isabelle Pauline Linne",
+      "dates": "1920–1981",
+      "info": "Isabelle was born 10 Oct 1920 in La Vernia, Wilson, Texas and died 18 May 1981 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx580",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Carl August Edward Brietzke",
+      "dates": "1858–1938",
+      "info": "Carl was born 12 Sep 1858 in Wutzig, Dramburg, Pomerania, Prussia and died 20 Nov 1938 in New Braunfels, Comal, Texas."
+    },
+    {
+      "id": "tx581",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Agnes Ludwig",
+      "dates": "1875–1957",
+      "info": "Agnes was born 27 Mar 1875 in New Braunfels, Comal, Texas and died 14 Mar 1957 in Texas."
+    },
+    {
+      "id": "tx582",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Herbert Brietzke",
+      "dates": "1903–1989",
+      "info": "Herbert was born 25 Mar 1903 in New Braunfels, Comal, Texas and died 16 Aug 1989 in New Braunfels, Comal, Texas."
+    },
+    {
+      "id": "tx584",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ethelka Brietzke",
+      "dates": "1905–1989",
+      "info": "Ethelka was born 16 Apr 1905 in New Braunfels, Comal, Texas and died 02 Oct 1989."
+    },
+    {
+      "id": "tx587",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Carlon August Brietzke",
+      "dates": "1907–1978",
+      "info": "Carlon was born 29 Sep 1907 in New Braunfels, Comal, Texas and died 20 Apr 1978 in New Braunfels, Comal, Texas."
+    },
+    {
+      "id": "tx588",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Edna Galle",
+      "dates": "1908–1988",
+      "info": "Edna was born 28 Jul 1908 in Guadalupe, Texas and died 17 Oct 1988 in New Braunfels, Comal, Texas."
+    },
+    {
+      "id": "tx589",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Carlon August Brietzke Jr.",
+      "dates": "1925–2007",
+      "info": "Carlon was born 06 Nov 1925 in Comal, Texas and died 21 Nov 2007 in Melrose, Middlesex, Massachusetts."
+    },
+    {
+      "id": "tx611",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Marjorie Agnes Brietzke",
+      "dates": "1928–1991",
+      "info": "Marjorie was born 12 Feb 1928 in Comal, Texas and died 17 Sep 1991."
+    },
+    {
+      "id": "tx612",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "James Rahe",
+      "dates": "1923–2006",
+      "info": "James was born 10 Dec 1923 in Comal, Texas and died 08 Jul 2006 in New Braunfels, Comal, Texas."
+    },
+    {
+      "id": "tx630",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Dawn Louise Rahe",
+      "dates": "1964–1979",
+      "info": "Dawn was born 16 Oct 1964 in Comal, Texas and died 19 Feb 1979 in New Braunfels, Comal, Texas."
+    },
+    {
+      "id": "tx631",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Raymond Hilmar Brietzke Sr",
+      "dates": "1929–2006",
+      "info": "Raymond was born 17 Nov 1929 in New Braunfels, Comal, Texas and died 29 Apr 2006."
+    },
+    {
+      "id": "tx653",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Karen Y. Stokes Pope",
+      "dates": "1945–2001",
+      "info": "Karen was born 13 Feb 1945 and died 18 Nov 2001 in Boerne, Kendall, Texas."
+    },
+    {
+      "id": "tx654",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Wesley Scott Brietzke",
+      "dates": "1975–2007",
+      "info": "Wesley was born 28 Aug 1975 in San Antonio, Bexar, Texas and died 20 May 2007 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx669",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Roger Clark Brietzke",
+      "dates": "1935–2009",
+      "info": "Roger was born 06 May 1935 in Comal, Texas and died 15 Jul 2009 in Boerne, Kendall, Texas."
+    },
+    {
+      "id": "tx721",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Norman Brietzke",
+      "dates": "1909–1970",
+      "info": "Norman was born 03 Dec 1909 in New Braunfels, Comal, Texas and died 09 Mar 1970 in Comal, Texas."
+    },
+    {
+      "id": "tx738",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Emelia Henrietta Brietzke",
+      "dates": "1861–1888",
+      "info": "Emelia was born 21 Apr 1861 in Pomerania, Prussia and died 28 Oct 1888 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx739",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Wilhelm Friedrich Haese",
+      "dates": "1852–1899",
+      "info": "Wilhelm was born 17 Dec 1852 in Birkholz, Dramburg, Pommern, Prussia and died 09 Jan 1899 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx740",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Emil Haese",
+      "dates": "1884–1962",
+      "info": "Emil was born 28 Jan 1884 in Guadalupe, Texas and died 20 Aug 1962 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx741",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Amanda Emilie Haese",
+      "dates": "1885–1948",
+      "info": "Amanda was born 10 May 1885 in Guadalupe, Texas and died 15 Feb 1948 in near New Berlin, Guadalupe County, Texas."
+    },
+    {
+      "id": "tx742",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ernst Henry Schultze",
+      "dates": "1877–1947",
+      "info": "Ernst was born 15 Oct 1877 in Guadalupe, Texas and died 20 Dec 1947 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx743",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Willie Henry Schultze",
+      "dates": "1906–1987",
+      "info": "Willie was born 16 Aug 1906 in New Berlin, Guadalupe, Texas and died 19 Feb 1987 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx744",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Augusta Emma Campbell",
+      "dates": "1904–1980",
+      "info": "Augusta was born 25 Mar 1904 in Oakley Community, Bexar, Texas and died 08 Jul 1980 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx760",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Mary Ann Joyce Schultze",
+      "dates": "1929–2009",
+      "info": "Mary was born 06 Nov 1929 in Guadalupe, Texas and died 15 Nov 2009 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx790",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Hulda I. Schultze",
+      "dates": "1912–1976",
+      "info": "Hulda was born 04 Oct 1912 in New Berlin, Guadalupe, Texas and died 09 Jan 1976."
+    },
+    {
+      "id": "tx821",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ida Bertha Haese",
+      "dates": "1886–1972",
+      "info": "Ida was born 07 Oct 1886 in Guadalupe, Texas and died 12 Oct 1972 in Rosenberg, Fort Bend, Texas."
+    },
+    {
+      "id": "tx822",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Willie Erich Zunker",
+      "dates": "1881–1972",
+      "info": "Willie was born 13 Dec 1881 in Marion, Guadalupe, Texas and died 18 Jul 1972 in Fort Bend, Texas."
+    },
+    {
+      "id": "tx823",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alvin Otto Zunker",
+      "dates": "1906–1913",
+      "info": "Alvin was born 14 Mar 1906 in Guadalupe, Texas and died 11 Dec 1913."
+    },
+    {
+      "id": "tx824",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Erich Carl Zunker",
+      "dates": "1907–1987",
+      "info": "Erich was born 28 Sep 1907 in Marion, Guadalupe, Texas and died 26 Jun 1987."
+    },
+    {
+      "id": "tx840",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Julius Brietzke",
+      "dates": "1864–1945",
+      "info": "Julius was born 12 May 1864 in Pomerania, Prussia and died 27 Jan 1945 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx841",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Helena Sommer",
+      "dates": "1872–1936",
+      "info": "Helena was born 04 Nov 1872 in Brandenburg, Germany and died 05 May 1936 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx842",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Harry Brietzke",
+      "dates": "1916–1969",
+      "info": "Harry was born 22 Aug 1916 in Guadalupe, Texas and died 14 Mar 1969 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx849",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Augusta Brietzke",
+      "dates": "1865–1944",
+      "info": "Augusta was born 03 Oct 1865 in Pomerania, Prussia and died 20 Aug 1944 in Texas."
+    },
+    {
+      "id": "tx854",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "August Friedrich Brietzke",
+      "dates": "1866–1940",
+      "info": "August was born 23 Nov 1866 in Pomerania, Prussia and died 10 Jan 1940 in New Berlin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx855",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Anna Supthut",
+      "dates": "1874–1956",
+      "info": "Anna was born 11 Jan 1874 in Missouri (parents in Hannover, Germany) and died 01 May 1956 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx856",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Otto E Brietzke",
+      "dates": "1895–1920",
+      "info": "Otto was born 04 Nov 1895 in New Berlin, Guadalupe, Texas and died 13 Jan 1920 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx857",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Erna Adela Wihelmine Koepp",
+      "dates": "1895–1958",
+      "info": "Erna was born 15 Jan 1895 in Guadalupe, Texas and died 28 May 1958 in Texas."
+    },
+    {
+      "id": "tx858",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Elmer August Louis Brietzke",
+      "dates": "1916–1994",
+      "info": "Elmer was born 24 Jun 1916 in New Berlin, Guadalupe, Texas and died 17 Dec 1994 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx859",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Marie Mary Warren",
+      "dates": "1918–2008",
+      "info": "Marie was born 11 Sep 1918 in Clarksville, Texas and died 30 Nov 2008 in New Berlin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx860",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Donna Lee Brietzke",
+      "dates": "1942–1956",
+      "info": "Donna was born 05 Jan 1942 and died 07 Jun 1956."
+    },
+    {
+      "id": "tx869",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Son Brietzke",
+      "dates": "1948–1948",
+      "info": "Son was born 17 Dec 1948 in Seguin, Guadalupe, Texas and died 17 Dec 1948 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx877",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ida Brietzke",
+      "dates": "1898–1995",
+      "info": "Ida was born Feb 1898 in New Berlin, Guadalupe, Texas and died 11 Aug 1995 in Austin, Travis, Texas."
+    },
+    {
+      "id": "tx893",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alvina Mary Brietzke",
+      "dates": "1900–1999",
+      "info": "Alvina was born 22 Feb 1900 in New Berlin, Guadalupe, Texas and died 17 Dec 1999 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx894",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "William Henry Helmke",
+      "dates": "1882–1948",
+      "info": "William was born 24 May 1882 in New Berlin, Guadalupe, Texas, United States and died 03 Jun 1948 in New Berlin, Guadalupe, Texas, United States."
+    },
+    {
+      "id": "tx895",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Stanley Louis Helmke",
+      "dates": "1920–2009",
+      "info": "Stanley was born 04 Apr 1920 in New Berlin, Guadalupe County, Texas and died 08 Jan 2009 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx900",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Gloria Mary Ann Helmke",
+      "dates": "1924–1994",
+      "info": "Gloria was born 18 May 1924 and died 14 Aug 1994."
+    },
+    {
+      "id": "tx922",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "William T. Brietzke",
+      "dates": "1902–1990",
+      "info": "William was born 22 Feb 1902 in New Berlin, Guadalupe, Texas and died 01 Apr 1990 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx923",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ella Mae Tondre",
+      "dates": "1904–1979",
+      "info": "Ella was born 02 Sep 1904 in Gonzales, Texas and died 25 Jan 1979 in Marion, Guadalupe, Texas."
+    },
+    {
+      "id": "tx924",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "William Gail Brietzke",
+      "dates": "1930–2000",
+      "info": "William was born 02 Sep 1930 in Guadalupe, Texas and died 06 Jun 2000 in Marion, Guadalupe, Texas."
+    },
+    {
+      "id": "tx949",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Walter R. Brietzke",
+      "dates": "1904–1974",
+      "info": "Walter was born 02 Jun 1904 in New Berlin, Guadalupe, Texas and died 08 Jun 1974 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx951",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Thelka Brietzke",
+      "dates": "1906–2001",
+      "info": "Thelka was born 04 Jun 1906 in Guadalupe, Texas and died 18 Jan 2001 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx956",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Theodor Brietzke",
+      "dates": "1870–1960",
+      "info": "Theodor was born 03 Dec 1870 in Pomerania, Prussia and died 18 Apr 1960 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx957",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Anna C. Sommer",
+      "dates": "1868–1954",
+      "info": "Anna was born 18 Sep 1868 in Brandenburg and died 24 Jul 1954 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx958",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Clara Helena Maria Brietzke",
+      "dates": "1891–1987",
+      "info": "Clara was born 22 Jan 1891 in Texas and died 13 Sep 1987 in Texas."
+    },
+    {
+      "id": "tx959",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "August Edgar Marx",
+      "dates": "1887–1947",
+      "info": "August was born 20 Feb 1887 in New Berlin, Guadalupe, Texas and died 19 Aug 1947 in Bexar, Texas."
+    },
+    {
+      "id": "tx960",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Walter F. Marx",
+      "dates": "1910–1989",
+      "info": "Walter was born 13 Sep 1910 in Texas and died 24 Mar 1989 in Texas."
+    },
+    {
+      "id": "tx961",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Edgar Theodore Marx Sr",
+      "dates": "1915–1992",
+      "info": "Edgar was born 08 Sep 1915 in Texas and died 13 Mar 1992 in Schertz, Guadalupe, Texas."
+    },
+    {
+      "id": "tx962",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Clara Mary Jaksik",
+      "dates": "1922–1976",
+      "info": "Clara was born 03 Aug 1922 and died 30 Apr 1976 in Schertz, Guadalupe, Texas."
+    },
+    {
+      "id": "tx963",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Edgar Theodore Marx Jr.",
+      "dates": "1948–2000",
+      "info": "Edgar was born 06 Jan 1948 in Guadalupe, Texas and died Nov 2000 in Texas."
+    },
+    {
+      "id": "tx967",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Louis Carl Brietzke",
+      "dates": "1892–1966",
+      "info": "Louis was born 06 Feb 1892 in Texas and died 23 Jan 1966 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx969",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Hulda Pauline Bargfrede",
+      "dates": "1895–1946",
+      "info": "Hulda was born 12 Dec 1895 in Texas and died 20 Jan 1946 in Texas."
+    },
+    {
+      "id": "tx970",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lillian Annie Brietzke",
+      "dates": "1921–1990",
+      "info": "Lillian was born 02 Jun 1921 in New Berlin, Guadalupe, Texas and died 16 Jan 1990 in Texas."
+    },
+    {
+      "id": "tx982",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alma Brietzke",
+      "dates": "1892–1936",
+      "info": "Alma was born Jun 1892 in Texas and died 06 Nov 1936."
+    },
+    {
+      "id": "tx983",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Joe R. Gutz",
+      "dates": "1893–1979",
+      "info": "Joe was born 22 Mar 1893 in Texas and died Jan 1979."
+    },
+    {
+      "id": "tx984",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Clarence August Gutz",
+      "dates": "1916–1999",
+      "info": "Clarence was born 13 Oct 1916 in Wilson, Texas and died 23 May 1999."
+    },
+    {
+      "id": "tx986",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alvin \"Ollie\" Fritz Gutz",
+      "dates": "1920–2004",
+      "info": "Alvin was born 06 Feb 1920 in Wilson, Texas and died 11 Apr 2004 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx1015",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "August Frank Brietzke",
+      "dates": "1894–1966",
+      "info": "August was born 26 Dec 1894 in Texas and died 01 Jan 1966 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx1032",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ella Brietzke",
+      "dates": "1898–1986",
+      "info": "Ella was born Jun 1898 in Texas and died 17 Nov 1986 in Texas."
+    },
+    {
+      "id": "tx1033",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Frido Hermann Eduard Gutz",
+      "dates": "1898–1941",
+      "info": "Frido was born 22 Jun 1898 in Marion, Guadalupe, Texas and died 01 Jul 1941."
+    },
+    {
+      "id": "tx1034",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Evelyn Emma Mamie Gutz",
+      "dates": "1921–2013",
+      "info": "Evelyn was born 04 Sep 1921 in Marion, Guadalupe, Texas and died 26 May 2013 in Schertz, Bexar, Texas."
+    },
+    {
+      "id": "tx1049",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Edward Hermann August Gutz",
+      "dates": "1923–2012",
+      "info": "Edward was born 15 Nov 1923 in Marion, Guadalupe, Texas and died 17 Jan 2012 in Marion, Guadalupe, Texas."
+    },
+    {
+      "id": "tx1068",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Anna Brietzke",
+      "dates": "1900–1994",
+      "info": "Anna was born 01 Nov 1900 in Guadalupe, Texas and died 23 Dec 1994 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx1080",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Mamie C. Brietzke",
+      "dates": "1902–1989",
+      "info": "Mamie was born 15 Mar 1902 in Guadalupe, Texas and died 28 May 1989."
+    },
+    {
+      "id": "tx1084",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Arthur \"Bubba\" August Brietzke",
+      "dates": "1906–1980",
+      "info": "Arthur was born 21 Aug 1906 in Guadalupe, Texas and died 24 Sep 1980 in Cibolo, Guadalupe, Texas."
+    },
+    {
+      "id": "tx1087",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Emil Adolph Otto Brietzke",
+      "dates": "1876–1959",
+      "info": "Emil was born 11 Sep 1876 in Solms, Comal County, Texas and died 17 Aug 1959 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx1088",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Emma Muenchow",
+      "dates": "1879–1952",
+      "info": "Emma was born 16 Mar 1879 in Prussia, Germany and died 31 Mar 1952 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx1089",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Alvin Emil August Brietzke",
+      "dates": "1901–1981",
+      "info": "Alvin was born 17 Jun 1901 in New Berlin, Guadalupe, Texas and died 17 Sep 1981 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx1111",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Linda Brietzke",
+      "dates": "1906–1985",
+      "info": "Linda was born 19 Nov 1906 in New Berlin, Guadalupe, Texas and died Aug 1985 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx1125",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Helena Brietzke",
+      "dates": "1912–1987",
+      "info": "Helena was born 23 Feb 1912 in New Berlin, Guadalupe, Texas and died 17 Nov 1987 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx55",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Walter Pauli",
+      "dates": "1896–1980",
+      "info": "Walter was born 08 Aug 1896 in Guadalupe, Texas and died 02 Apr 1980 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx62",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Arthur Henry Pfeil",
+      "dates": "1899–1988",
+      "info": "Arthur was born 13 Jan 1899 in Karnes, Texas and died 20 Oct 1988."
+    },
+    {
+      "id": "tx87",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Thesta Paula Dolle",
+      "dates": "1906–1995",
+      "info": "Thesta was born 15 Jul 1906 and died 25 Aug 1995."
+    },
+    {
+      "id": "tx101",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Marion Lorraine Potter",
+      "dates": "1899–1954",
+      "info": "Marion was born 10 Sep 1899 and died 02 May 1954 in Bexar, Texas."
+    },
+    {
+      "id": "tx114",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "August Henry Wieding",
+      "dates": "1895–1982",
+      "info": "August was born 07 Aug 1895 in San Antonio, Bexar, Texas and died 27 Dec 1982 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx156",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Zadie Smith",
+      "dates": "1909–1976",
+      "info": "Zadie was born 05 Oct 1909 in La Vernia, Wilson, Texas and died 28 Nov 1976 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx195",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "William Clive Maddox Sr",
+      "dates": "1911–1978",
+      "info": "William was born 31 May 1911 in Bexar, Texas and died 26 Nov 1978 in Guadalupe, Texas."
+    },
+    {
+      "id": "tx212",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Russell Allen Franks",
+      "dates": "1942–2009",
+      "info": "Russell was born 01 Apr 1942 and died Jan 2009."
+    },
+    {
+      "id": "tx227",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Wilhelm Martin Benold",
+      "dates": "1915–1984",
+      "info": "Wilhelm was born 06 Oct 1915 in Poth, Wilson, Texas and died 21 Jan 1984 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx235",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Quintin Durward Dunn",
+      "dates": "1911–1979",
+      "info": "Quintin was born 18 Mar 1911 in Stephenville, Erath, Texas and died 31 Jul 1979 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx248",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Claude Hubbard Nye",
+      "dates": "1890–1989",
+      "info": "Claude was born 11 Jan 1890 in Iola, Allen, Kansas and died 20 Feb 1989."
+    },
+    {
+      "id": "tx250",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Bruce Francis Bristol",
+      "dates": "1911–1993",
+      "info": "Bruce was born 29 Aug 1911 in Vancouver, British Columbia, Canada and died 15 Aug 1993."
+    },
+    {
+      "id": "tx262",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Gordon Parker Jones",
+      "dates": "1917–1979",
+      "info": "Gordon was born 25 Jun 1917 in Manchester, Bennington, Vermont and died 12 Jan 1979 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx270",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Donald Anthony Delire",
+      "dates": "1921–2007",
+      "info": "Donald was born 16 Feb 1921 in Warren, J.O. Daviess County, IL and died 01 May 2007 in Victoria, Texas."
+    },
+    {
+      "id": "tx287",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Enoch Edward Williamson",
+      "dates": "1919–1979",
+      "info": "Enoch was born 04 May 1919 in Shiro, Grimes, Texas and died 10 Mar 1979 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx315",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Hanno Jeff Eickenroht",
+      "dates": "1892–1961",
+      "info": "Hanno was born 14 Feb 1892 in Gruene, Comal, Texas and died 30 Jul 1961 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx342",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Hilda Emelie Rabe",
+      "dates": "1902–1987",
+      "info": "Hilda was born 05 Aug 1902 in Kingsbury, Guadalupe, Texas and died 02 Apr 1987 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "tx411",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Esther Lilly Bauer",
+      "dates": "1909–1997",
+      "info": "Esther was born 25 Sep 1909 in Belmont, Gonzales, Texas and died 01 Jun 1997 in San Antonio, Bexar Co., Tx.."
+    },
+    {
+      "id": "tx445",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Esther Helen Gutz",
+      "dates": "1922–2011",
+      "info": "Esther was born 15 Feb 1922 in Wilson, Texas and died 30 Jun 2011 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx525",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Reinhold Jacob Kraft",
+      "dates": "1907–1987",
+      "info": "Reinhold was born 11 Aug 1907 in Guadalupe, Texas and died 18 Dec 1987 in New Braunfels, Comal, Texas."
+    },
+    {
+      "id": "tx567",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Adeline Bertha Hulda Rawe",
+      "dates": "1919–2006",
+      "info": "Adeline was born 30 Mar 1919 in Marion, Guadalupe, Texas and died 14 Feb 2006 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx583",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Olga Weiss",
+      "dates": "1900–1994",
+      "info": "Olga was born 21 Jul 1900 and died 19 Feb 1994 in New Braunfels, Comal, Texas."
+    },
+    {
+      "id": "tx585",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "August Kronkosky",
+      "dates": "1901–1979",
+      "info": "August was born 1901 in New Braunfels, Comal, Texas and died 01 Apr 1979."
+    },
+    {
+      "id": "tx761",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Harold Ernst Young",
+      "dates": "1920–2007",
+      "info": "Harold was born 12 Sep 1920 in Guadalupe, Texas and died 04 Oct 2007 in New Berlin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx791",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Rudolph August Gustav Lenz",
+      "dates": "1902–1963",
+      "info": "Rudolph was born 14 May 1902 in Guadalupe, Texas and died 06 Mar 1963."
+    },
+    {
+      "id": "tx825",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Ola Mae Brawner",
+      "dates": "1910–1989",
+      "info": "Ola was born 02 Aug 1910 in Marion, Guadalupe, Texas and died 26 Jun 1989."
+    },
+    {
+      "id": "tx952",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Arnold V Hildebrandt",
+      "dates": "1910–1978",
+      "info": "Arnold was born 08 Oct 1910 in Guadalupe, Texas and died 25 Sep 1978 in Seguin, Guadalupe, Texas."
+    },
+    {
+      "id": "tx968",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lorena Elfrieda Bargfrede",
+      "dates": "1883–1975",
+      "info": "Lorena was born 22 Dec 1883 in Texas and died 06 Jun 1975 in La Vernia, Wilson, Texas."
+    },
+    {
+      "id": "tx971",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Walter William Schroeder",
+      "dates": "1924–1990",
+      "info": "Walter was born 24 Oct 1924 in Texas and died 16 Jan 1990 in Texas."
+    },
+    {
+      "id": "tx987",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Clara Annie Pierdolla",
+      "dates": "1922–1998",
+      "info": "Clara was born 27 Jan 1922 and died 18 Apr 1998 in La Vernia, Wilson, Texas td>."
+    },
+    {
+      "id": "tx1016",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Anita Emma Auguste Gutz",
+      "dates": "1901–1980",
+      "info": "Anita was born 28 Oct 1901 in Marion, Guadalupe, Texas and died 16 Aug 1980 in Marion, Guadalupe, Texas."
+    },
+    {
+      "id": "tx1035",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Reno Herman Robert Ruedrich",
+      "dates": "1914–1963",
+      "info": "Reno was born 23 Nov 1914 in Texas and died 10 Jul 1963 in Marion, Guadalupe, Texas."
+    },
+    {
+      "id": "tx1050",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Myrtle Pearl Kutz",
+      "dates": "1926–2012",
+      "info": "Myrtle was born 20 Dec 1926 in Guadalupe, Texas and died 05 Dec 2012."
+    },
+    {
+      "id": "tx1085",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Lillian Lucille Dorow",
+      "dates": "1905–1993",
+      "info": "Lillian was born 21 Dec 1905 in Texas and died 29 Jan 1993 in Cibolo, Guadalupe, Texas."
+    },
+    {
+      "id": "tx1090",
+      "color": "#b989be",
+      "sources": [
+        {
+          "title": "Floyd Poenitz · Brietzke family history (compiled genealogy)",
+          "url": "https://www.poenitz.org/genealogy/brietzke/august-friedrich-christian-brietzke/"
+        }
+      ],
+      "name": "Laura Tekla Johanna Kunde",
+      "dates": "1906–1951",
+      "info": "Laura was born 13 Jul 1906 in New Berlin, Guadalupe, Texas and died 24 Aug 1951 in San Antonio, Bexar, Texas."
     }
   ],
   "families": [
@@ -836,14 +3365,32 @@
         "hannah"
       ],
       "children": [
-        "leander"
+        "leander",
+        "hazel",
+        "lester",
+        "delores",
+        "ella",
+        "donald",
+        "francis"
       ],
       "likely": {
         "adolph": [
-          "leander"
+          "leander",
+          "hazel",
+          "lester",
+          "delores",
+          "ella",
+          "donald",
+          "francis"
         ],
         "hannah": [
-          "leander"
+          "leander",
+          "hazel",
+          "lester",
+          "delores",
+          "ella",
+          "donald",
+          "francis"
         ]
       },
       "kind": "Married"
@@ -884,14 +3431,35 @@
         "alwine"
       ],
       "children": [
-        "elsie"
+        "elsie",
+        "tx100",
+        "tx113",
+        "tx154",
+        "tx155",
+        "tx194",
+        "tx203",
+        "tx209"
       ],
       "likely": {
-        "william": [
-          "elsie"
-        ],
         "alwine": [
-          "elsie"
+          "elsie",
+          "tx100",
+          "tx113",
+          "tx154",
+          "tx155",
+          "tx194",
+          "tx203",
+          "tx209"
+        ],
+        "william": [
+          "elsie",
+          "tx100",
+          "tx113",
+          "tx154",
+          "tx155",
+          "tx194",
+          "tx203",
+          "tx209"
         ]
       },
       "kind": "Married"
@@ -902,14 +3470,53 @@
         "henrietta"
       ],
       "children": [
-        "alwine"
+        "alwine",
+        "tx4",
+        "tx224",
+        "tx245",
+        "tx311",
+        "tx312",
+        "tx313",
+        "tx314",
+        "tx320",
+        "tx341",
+        "tx364",
+        "tx382",
+        "tx409",
+        "tx410"
       ],
       "likely": {
-        "karl": [
-          "alwine"
-        ],
         "henrietta": [
-          "alwine"
+          "alwine",
+          "tx4",
+          "tx224",
+          "tx245",
+          "tx311",
+          "tx312",
+          "tx313",
+          "tx314",
+          "tx320",
+          "tx341",
+          "tx364",
+          "tx382",
+          "tx409",
+          "tx410"
+        ],
+        "karl": [
+          "alwine",
+          "tx4",
+          "tx224",
+          "tx245",
+          "tx311",
+          "tx312",
+          "tx313",
+          "tx314",
+          "tx320",
+          "tx341",
+          "tx364",
+          "tx382",
+          "tx409",
+          "tx410"
         ]
       },
       "kind": "Married"
@@ -920,14 +3527,38 @@
         "johanna"
       ],
       "children": [
-        "henrietta"
+        "henrietta",
+        "tx423",
+        "tx580",
+        "tx738",
+        "tx840",
+        "tx849",
+        "tx854",
+        "tx956",
+        "tx1087"
       ],
       "likely": {
         "august": [
-          "henrietta"
+          "henrietta",
+          "tx423",
+          "tx580",
+          "tx738",
+          "tx840",
+          "tx849",
+          "tx854",
+          "tx956",
+          "tx1087"
         ],
         "johanna": [
-          "henrietta"
+          "henrietta",
+          "tx423",
+          "tx580",
+          "tx738",
+          "tx840",
+          "tx849",
+          "tx854",
+          "tx956",
+          "tx1087"
         ]
       },
       "kind": "Married"
@@ -948,6 +3579,1049 @@
           "august"
         ]
       }
+    },
+    {
+      "parents": [
+        "donald",
+        "doris"
+      ],
+      "children": [
+        "steven",
+        "jerry"
+      ]
+    },
+    {
+      "parents": [
+        "tx4",
+        "tx5"
+      ],
+      "children": [
+        "tx6",
+        "tx16",
+        "tx54",
+        "tx61",
+        "tx86",
+        "tx96",
+        "tx97"
+      ],
+      "likely": {
+        "tx4": [
+          "tx6",
+          "tx16",
+          "tx54",
+          "tx61",
+          "tx86",
+          "tx96",
+          "tx97"
+        ],
+        "tx5": [
+          "tx6",
+          "tx16",
+          "tx54",
+          "tx61",
+          "tx86",
+          "tx96",
+          "tx97"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx6",
+        "tx7"
+      ],
+      "children": [
+        "tx15"
+      ],
+      "likely": {
+        "tx6": [
+          "tx15"
+        ],
+        "tx7": [
+          "tx15"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx16",
+        "tx17"
+      ],
+      "children": [
+        "tx18"
+      ],
+      "likely": {
+        "tx16": [
+          "tx18"
+        ],
+        "tx17": [
+          "tx18"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx209",
+        "tx210"
+      ],
+      "children": [
+        "tx211"
+      ],
+      "likely": {
+        "tx209": [
+          "tx211"
+        ],
+        "tx210": [
+          "tx211"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx224",
+        "tx225"
+      ],
+      "children": [
+        "tx226",
+        "tx230",
+        "tx234"
+      ],
+      "likely": {
+        "tx224": [
+          "tx226",
+          "tx230",
+          "tx234"
+        ],
+        "tx225": [
+          "tx226",
+          "tx230",
+          "tx234"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx245",
+        "tx246"
+      ],
+      "children": [
+        "tx247",
+        "tx249",
+        "tx260",
+        "tx261",
+        "tx269",
+        "tx285",
+        "tx286"
+      ],
+      "likely": {
+        "tx245": [
+          "tx247",
+          "tx249",
+          "tx260",
+          "tx261",
+          "tx269",
+          "tx285",
+          "tx286"
+        ],
+        "tx246": [
+          "tx247",
+          "tx249",
+          "tx260",
+          "tx261",
+          "tx269",
+          "tx285",
+          "tx286"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx364",
+        "tx365"
+      ],
+      "children": [
+        "tx371"
+      ],
+      "likely": {
+        "tx364": [
+          "tx371"
+        ],
+        "tx365": [
+          "tx371"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx382",
+        "tx383"
+      ],
+      "children": [
+        "tx395"
+      ],
+      "likely": {
+        "tx382": [
+          "tx395"
+        ],
+        "tx383": [
+          "tx395"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx423",
+        "tx424"
+      ],
+      "children": [
+        "tx425",
+        "tx475",
+        "tx476",
+        "tx522"
+      ],
+      "likely": {
+        "tx423": [
+          "tx425",
+          "tx475",
+          "tx476",
+          "tx522"
+        ],
+        "tx424": [
+          "tx425",
+          "tx475",
+          "tx476",
+          "tx522"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx425",
+        "tx426"
+      ],
+      "children": [
+        "tx427",
+        "tx429",
+        "tx444",
+        "tx472"
+      ],
+      "likely": {
+        "tx425": [
+          "tx427",
+          "tx429",
+          "tx444",
+          "tx472"
+        ],
+        "tx426": [
+          "tx427",
+          "tx429",
+          "tx444",
+          "tx472"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx476",
+        "tx477"
+      ],
+      "children": [
+        "tx478",
+        "tx484",
+        "tx496",
+        "tx521"
+      ],
+      "likely": {
+        "tx476": [
+          "tx478",
+          "tx484",
+          "tx496",
+          "tx521"
+        ],
+        "tx477": [
+          "tx478",
+          "tx484",
+          "tx496",
+          "tx521"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx522",
+        "tx523"
+      ],
+      "children": [
+        "tx524",
+        "tx559",
+        "tx565",
+        "tx566",
+        "tx578"
+      ],
+      "likely": {
+        "tx522": [
+          "tx524",
+          "tx559",
+          "tx565",
+          "tx566",
+          "tx578"
+        ],
+        "tx523": [
+          "tx524",
+          "tx559",
+          "tx565",
+          "tx566",
+          "tx578"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx580",
+        "tx581"
+      ],
+      "children": [
+        "tx582",
+        "tx584",
+        "tx587",
+        "tx721"
+      ],
+      "likely": {
+        "tx580": [
+          "tx582",
+          "tx584",
+          "tx587",
+          "tx721"
+        ],
+        "tx581": [
+          "tx582",
+          "tx584",
+          "tx587",
+          "tx721"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx587",
+        "tx588"
+      ],
+      "children": [
+        "tx589",
+        "tx611",
+        "tx631",
+        "tx669"
+      ],
+      "likely": {
+        "tx587": [
+          "tx589",
+          "tx611",
+          "tx631",
+          "tx669"
+        ],
+        "tx588": [
+          "tx589",
+          "tx611",
+          "tx631",
+          "tx669"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx611",
+        "tx612"
+      ],
+      "children": [
+        "tx630"
+      ],
+      "likely": {
+        "tx611": [
+          "tx630"
+        ],
+        "tx612": [
+          "tx630"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx631",
+        "tx653"
+      ],
+      "children": [
+        "tx654"
+      ],
+      "likely": {
+        "tx631": [
+          "tx654"
+        ],
+        "tx653": [
+          "tx654"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx738",
+        "tx739"
+      ],
+      "children": [
+        "tx740",
+        "tx741",
+        "tx821"
+      ],
+      "likely": {
+        "tx738": [
+          "tx740",
+          "tx741",
+          "tx821"
+        ],
+        "tx739": [
+          "tx740",
+          "tx741",
+          "tx821"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx741",
+        "tx742"
+      ],
+      "children": [
+        "tx743",
+        "tx790"
+      ],
+      "likely": {
+        "tx741": [
+          "tx743",
+          "tx790"
+        ],
+        "tx742": [
+          "tx743",
+          "tx790"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx743",
+        "tx744"
+      ],
+      "children": [
+        "tx760"
+      ],
+      "likely": {
+        "tx743": [
+          "tx760"
+        ],
+        "tx744": [
+          "tx760"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx821",
+        "tx822"
+      ],
+      "children": [
+        "tx823",
+        "tx824"
+      ],
+      "likely": {
+        "tx821": [
+          "tx823",
+          "tx824"
+        ],
+        "tx822": [
+          "tx823",
+          "tx824"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx840",
+        "tx841"
+      ],
+      "children": [
+        "tx842"
+      ],
+      "likely": {
+        "tx840": [
+          "tx842"
+        ],
+        "tx841": [
+          "tx842"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx854",
+        "tx855"
+      ],
+      "children": [
+        "tx856",
+        "tx877",
+        "tx893",
+        "tx922",
+        "tx949",
+        "tx951"
+      ],
+      "likely": {
+        "tx854": [
+          "tx856",
+          "tx877",
+          "tx893",
+          "tx922",
+          "tx949",
+          "tx951"
+        ],
+        "tx855": [
+          "tx856",
+          "tx877",
+          "tx893",
+          "tx922",
+          "tx949",
+          "tx951"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx856",
+        "tx857"
+      ],
+      "children": [
+        "tx858"
+      ],
+      "likely": {
+        "tx856": [
+          "tx858"
+        ],
+        "tx857": [
+          "tx858"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx858",
+        "tx859"
+      ],
+      "children": [
+        "tx860",
+        "tx869"
+      ],
+      "likely": {
+        "tx858": [
+          "tx860",
+          "tx869"
+        ],
+        "tx859": [
+          "tx860",
+          "tx869"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx893",
+        "tx894"
+      ],
+      "children": [
+        "tx895",
+        "tx900"
+      ],
+      "likely": {
+        "tx893": [
+          "tx895",
+          "tx900"
+        ],
+        "tx894": [
+          "tx895",
+          "tx900"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx922",
+        "tx923"
+      ],
+      "children": [
+        "tx924"
+      ],
+      "likely": {
+        "tx922": [
+          "tx924"
+        ],
+        "tx923": [
+          "tx924"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx956",
+        "tx957"
+      ],
+      "children": [
+        "tx958",
+        "tx967",
+        "tx982",
+        "tx1015",
+        "tx1032",
+        "tx1068",
+        "tx1080",
+        "tx1084"
+      ],
+      "likely": {
+        "tx956": [
+          "tx958",
+          "tx967",
+          "tx982",
+          "tx1015",
+          "tx1032",
+          "tx1068",
+          "tx1080",
+          "tx1084"
+        ],
+        "tx957": [
+          "tx958",
+          "tx967",
+          "tx982",
+          "tx1015",
+          "tx1032",
+          "tx1068",
+          "tx1080",
+          "tx1084"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx958",
+        "tx959"
+      ],
+      "children": [
+        "tx960",
+        "tx961"
+      ],
+      "likely": {
+        "tx958": [
+          "tx960",
+          "tx961"
+        ],
+        "tx959": [
+          "tx960",
+          "tx961"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx961",
+        "tx962"
+      ],
+      "children": [
+        "tx963"
+      ],
+      "likely": {
+        "tx961": [
+          "tx963"
+        ],
+        "tx962": [
+          "tx963"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx967",
+        "tx969"
+      ],
+      "children": [
+        "tx970"
+      ],
+      "likely": {
+        "tx967": [
+          "tx970"
+        ],
+        "tx969": [
+          "tx970"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx982",
+        "tx983"
+      ],
+      "children": [
+        "tx984",
+        "tx986"
+      ],
+      "likely": {
+        "tx982": [
+          "tx984",
+          "tx986"
+        ],
+        "tx983": [
+          "tx984",
+          "tx986"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx1032",
+        "tx1033"
+      ],
+      "children": [
+        "tx1034",
+        "tx1049"
+      ],
+      "likely": {
+        "tx1032": [
+          "tx1034",
+          "tx1049"
+        ],
+        "tx1033": [
+          "tx1034",
+          "tx1049"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "tx1087",
+        "tx1088"
+      ],
+      "children": [
+        "tx1089",
+        "tx1111",
+        "tx1125"
+      ],
+      "likely": {
+        "tx1087": [
+          "tx1089",
+          "tx1111",
+          "tx1125"
+        ],
+        "tx1088": [
+          "tx1089",
+          "tx1111",
+          "tx1125"
+        ]
+      },
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx54",
+        "tx55"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx61",
+        "tx62"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx86",
+        "tx87"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx100",
+        "tx101"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx113",
+        "tx114"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx155",
+        "tx156"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx194",
+        "tx195"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx211",
+        "tx212"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx226",
+        "tx227"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx234",
+        "tx235"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx247",
+        "tx248"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx249",
+        "tx250"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx261",
+        "tx262"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx269",
+        "tx270"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx286",
+        "tx287"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx314",
+        "tx315"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx341",
+        "tx342"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx410",
+        "tx411"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx444",
+        "tx445"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx524",
+        "tx525"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx566",
+        "tx567"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx582",
+        "tx583"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx584",
+        "tx585"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx760",
+        "tx761"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx790",
+        "tx791"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx824",
+        "tx825"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx951",
+        "tx952"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx967",
+        "tx968"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx970",
+        "tx971"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx986",
+        "tx987"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx1015",
+        "tx1016"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx1034",
+        "tx1035"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx1049",
+        "tx1050"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx1084",
+        "tx1085"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "tx1089",
+        "tx1090"
+      ],
+      "children": [],
+      "kind": "Married"
     }
   ]
 }
