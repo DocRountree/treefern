@@ -3357,26 +3357,156 @@
   {
    "id": "mosesf",
    "name": "Rev. Moses Freeman",
-   "dates": "1778–1859",
-   "info": "Born in Buncombe County, North Carolina on September 14, 1778. He died in Madison County, North Carolina and is buried beside Fanny in an unmarked grave.",
+   "dates": "1774–1859",
+   "info": "Moses Freeman was a Baptist preacher in the mountains north of Asheville, North Carolina. He was born on September 14, 1774 in western North Carolina; accounts name Rowan, Wilkes or Iredell County. One record gives the year as 1778, but the 1850 census lists him as 77. He married Fanny Ball in about 1792.\n\nHe was ordained on August 8, 1812 by Elders Thomas Snelson and Stephen Morgan. In 1818 he was a charter member and the first pastor of Bull Creek Baptist Church, which met in a windowless building of logs, mud and stone. On December 6, 1829 he and Isaac Mills constituted the congregation that became First Baptist Church of Asheville. He later belonged to the Newfound, Walnut Creek and Bear Creek churches, and is said to have pastored 13 in all.\n\nAfter Fanny died he married Elizabeth Jarvis Ball, a widow, on December 28, 1845. They signed an agreement beforehand: he would hold her horse, 22 hogs, 5 cattle, 9 sheep and household goods, worth $174, for her and her heirs.\n\nThe 1850 slave schedule for Buncombe County lists Moses Freeman as holding five Black people in slavery: a woman of 53, a man of 52, and three boys and young men of 18, 16 and 13. Their names were not recorded.\n\nHe died in Madison County on January 18, 1859 without a will, and is buried beside Fanny in an unmarked grave at Dry Pond Cemetery in Marshall.",
    "color": "#d9824a",
    "sources": [
     {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
+    },
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
+    },
+    {
+     "title": "Bull Creek Baptist Church • history",
+     "url": "https://www.bullcreekbaptistchurch.com/about"
+    },
+    {
+     "title": "Asheville First Baptist Church • records",
+     "url": "https://zsr.wfu.edu/special/collections/finding-aids/ms775"
     }
    ]
   },
   {
    "id": "fanny",
    "name": "Mary \"Fanny\" Ball",
-   "dates": "1778–1837",
-   "info": "",
+   "dates": "d. by 1845",
+   "info": "Fanny was a charter member of Bull Creek Baptist Church. Accounts of her birth, death and parents differ.",
    "color": "#d9824a",
    "sources": [
     {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
+    },
+    {
+     "title": "WikiTree • Fanny Ball",
+     "url": "https://www.wikitree.com/wiki/Ball-119"
+    }
+   ]
+  },
+  {
+   "id": "elizj",
+   "name": "Elizabeth Jarvis",
+   "dates": "b. c. 1799",
+   "info": "Elizabeth was the widow of Joel Ball, whom she married in Wilkes County, North Carolina in 1820. In 1850 three of her daughters were living with her and Moses.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
+    },
+    {
+     "title": "WikiTree • Elizabeth Jarvis",
+     "url": "https://www.wikitree.com/wiki/Jarvis-15"
+    }
+   ]
+  },
+  {
+   "id": "greenhill",
+   "name": "Green Hill Freeman",
+   "dates": "1794–1867",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
+    }
+   ]
+  },
+  {
+   "id": "alcey",
+   "name": "Alcey Blackwell",
+   "dates": "b. 1798",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
+    }
+   ]
+  },
+  {
+   "id": "lydiaf",
+   "name": "Lydia Roberts",
+   "dates": "1799–1867",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
+    }
+   ]
+  },
+  {
+   "id": "maryjanef",
+   "name": "Mary Jane Reese",
+   "dates": "1801–1884",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
+    }
+   ]
+  },
+  {
+   "id": "williamf",
+   "name": "William Freeman",
+   "dates": "c. 1805–1858",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
     }
    ]
   },
@@ -3390,6 +3520,27 @@
     {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
+    },
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    }
+   ]
+  },
+  {
+   "id": "susanf",
+   "name": "Susan Coker",
+   "dates": "b. c. 1812",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Moses Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-818"
+    },
+    {
+     "title": "Ball family history • Moses Freeman",
+     "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
     }
    ]
   },
@@ -3397,22 +3548,38 @@
    "id": "aaronf",
    "name": "Aaron Freeman",
    "dates": "1745–1825",
-   "info": "",
+   "info": "Born in Chowan County, North Carolina. Aaron married Mary Bentley in Rowan County on December 17, 1769, and later moved west to Buncombe County. The Daughters of the American Revolution recognize him for patriotic service in the Revolution.\n\nHis parents are not known for certain.",
    "color": "#d9824a",
    "sources": [
     {
+     "title": "WikiTree • Aaron Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-111"
+    },
+    {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
+    },
+    {
+     "title": "Appalachian Aristocracy • Mary Bentley",
+     "url": "https://appalachianaristocracy.com/getperson.php?personID=I1020&tree=01"
     }
    ]
   },
   {
    "id": "marybent",
    "name": "Mary Bentley",
-   "dates": "1749–1830",
-   "info": "",
+   "dates": "c. 1749–c. 1830",
+   "info": "Her father gave written permission for her marriage to Aaron in 1769, and her brother Benjamin signed the bond.",
    "color": "#d9824a",
    "sources": [
+    {
+     "title": "Appalachian Aristocracy • Mary Bentley",
+     "url": "https://appalachianaristocracy.com/getperson.php?personID=I1020&tree=01"
+    },
+    {
+     "title": "WikiTree • Mary Bentley",
+     "url": "https://www.wikitree.com/wiki/Bentley-40"
+    },
     {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
@@ -3429,6 +3596,10 @@
     {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
+    },
+    {
+     "title": "WikiTree • Aaron Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-111"
     }
    ]
   },
@@ -3442,6 +3613,36 @@
     {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
+    },
+    {
+     "title": "WikiTree • Aaron Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-111"
+    }
+   ]
+  },
+  {
+   "id": "thomasf",
+   "name": "Thomas C. Freeman",
+   "dates": "1777–1865",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Aaron Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-111"
+    }
+   ]
+  },
+  {
+   "id": "isaacf",
+   "name": "Isaac Freeman",
+   "dates": "",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "WikiTree • Aaron Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-111"
     }
    ]
   },
@@ -3455,6 +3656,10 @@
     {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
+    },
+    {
+     "title": "WikiTree • Aaron Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-111"
     }
    ]
   },
@@ -3468,6 +3673,57 @@
     {
      "title": "Find a Grave • Rev. Moses Freeman",
      "url": "https://www.findagrave.com/memorial/7312570"
+    },
+    {
+     "title": "WikiTree • Aaron Freeman",
+     "url": "https://www.wikitree.com/wiki/Freeman-111"
+    }
+   ]
+  },
+  {
+   "id": "thomasb",
+   "name": "Thomas Bentley",
+   "dates": "c. 1716–c. 1789",
+   "info": "Probably born in England. Thomas lived in Frederick County, Maryland before moving to Rowan County, North Carolina.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Appalachian Aristocracy • Mary Bentley",
+     "url": "https://appalachianaristocracy.com/getperson.php?personID=I1020&tree=01"
+    },
+    {
+     "title": "WikiTree • Mary Bentley",
+     "url": "https://www.wikitree.com/wiki/Bentley-40"
+    }
+   ]
+  },
+  {
+   "id": "hannahb",
+   "name": "Hannah Bentley",
+   "dates": "",
+   "info": "Her birth name is not known.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Appalachian Aristocracy • Mary Bentley",
+     "url": "https://appalachianaristocracy.com/getperson.php?personID=I1020&tree=01"
+    },
+    {
+     "title": "WikiTree • Mary Bentley",
+     "url": "https://www.wikitree.com/wiki/Bentley-40"
+    }
+   ]
+  },
+  {
+   "id": "benjaminb",
+   "name": "Benjamin Bentley",
+   "dates": "",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Appalachian Aristocracy • Mary Bentley",
+     "url": "https://appalachianaristocracy.com/getperson.php?personID=I1020&tree=01"
     }
    ]
   },
@@ -4614,9 +4870,23 @@
     "fanny"
    ],
    "children": [
+    "greenhill",
     "tabitha",
-    "elisha"
+    "alcey",
+    "lydiaf",
+    "maryjanef",
+    "williamf",
+    "elisha",
+    "susanf"
    ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "mosesf",
+    "elizj"
+   ],
+   "children": [],
    "kind": "Married"
   },
   {
@@ -4628,8 +4898,21 @@
     "joshuaf",
     "jessef",
     "mosesf",
+    "thomasf",
+    "isaacf",
     "aaronp",
     "jamesf"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "thomasb",
+    "hannahb"
+   ],
+   "children": [
+    "benjaminb",
+    "marybent"
    ],
    "kind": "Married"
   },
