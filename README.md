@@ -131,6 +131,15 @@ There is no save command: every change is written to the file as soon as it is m
 
 Sample cladograms are in the [`samples`](samples) directory.
 
+### Sharing a tree to view
+
+`view.html` is a view-only page: it shows one tree, with search, notes, pictures and the four layouts, and has no editing commands. Name the file in the link:
+
+- `https://docrountree.github.io/treefern/view.html?file=life` shows `samples/life.json`.
+- Add `&layout=disks`, `rectangular` or `circular` to start in another layout.
+
+To publish a tree for viewing only, put its JSON file in a `trees` directory at the top of the repository. It opens by name in the same way and is not listed in the editor's Samples menu. It is still public, like everything else in the repository.
+
 ## File format
 
 A cladogram is a JSON object with the id of the root clade and a flat list of clades. Every clade except the root names its mother clade in `parent`.

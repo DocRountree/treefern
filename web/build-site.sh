@@ -9,6 +9,8 @@ mkdir -p "$out"
 cp -r "$src/web/." "$out/"
 rm -f "$out/build-site.sh"
 cp -r "$src/samples" "$out/"
+# Trees shown only by the viewer (view.html?file=name), not listed in any menu.
+if [ -d "$src/trees" ]; then cp -r "$src/trees" "$out/"; fi
 # List the samples for the web app's menu, so a sample committed to samples/
 # appears without touching the code. Each is titled by its optional "title",
 # else its root clade's name; files that do not parse are left out.
@@ -37,6 +39,7 @@ cp "$src/packaging/treefern.svg" "$out/"
 [ -f "$src/docs/social-preview.png" ] && cp "$src/docs/social-preview.png" "$out/"
 if [ "$channel" = dev ]; then
   sed -i 's|<head>|<head>\n<meta name="robots" content="noindex">\n<meta name="treefern-channel" content="dev">|' "$out/index.html"
+  sed -i 's|<head>|<head>\n<meta name="robots" content="noindex">|' "$out/view.html"
   sed -i 's|<title>TreeFern|<title>TreeFern (development)|' "$out/index.html"
   sed -i 's|"name": "TreeFern"|"name": "TreeFern (development)"|; s|"short_name": "TreeFern"|"short_name": "TreeFern dev"|' "$out/manifest.webmanifest"
 fi
