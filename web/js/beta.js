@@ -7,7 +7,7 @@ import { linkified } from './text.js';
 import { setupSheet } from './sheet.js';
 
 const $ = id => document.getElementById(id);
-const DEFAULT = 'jakelski-family';
+const DEFAULT = document.body.dataset.family || 'jakelski-family';
 let fam = null, at = '', centre = '', hub = null;  // hub: whose tree it is, or null for a family's own overview
 const chart = new ZoomChart($('tree'), { select: id => select(id), moved: () => { document.querySelector('.hint').hidden = true; } });
 

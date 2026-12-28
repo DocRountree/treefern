@@ -48,3 +48,5 @@ fi
 version=$(git -C "$src" describe --always --dirty --abbrev=7 --exclude='*' 2>/dev/null || echo local)
 sed -i "s|<head>|<head>\\n<meta name=\"treefern-version\" content=\"$version\">|; s#\\(href\\|src\\)=\"\\([a-z/]*\\.\\(css\\|js\\)\\)\"#\\1=\"\\2?v=$version\"#g" "$out"/*.html
 sed -i "s#from '\\(\\./[a-z]*\\.js\\)'#from '\\1?v=$version'#" "$out"/js/*.js
+# Keep the family viewer and the dedicated page in sync.
+sed 's/<body /<body data-family="vinovskis-family" /;s|<title>TreeFern family tree|<title>Vinovskis and Ristvedt · TreeFern|' "$out/family.html" > "$out/vinovskis.html"
