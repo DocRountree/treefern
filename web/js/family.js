@@ -24,7 +24,7 @@ export class Family {
             this.people.set(o.id, { id: o.id, name: str(o.name) || 'Unnamed', info: str(o.info), dates: str(o.dates), group: o.group === true,
                                     color: /^#[0-9a-f]{6}$/i.test(o.color) ? o.color : '#8f96a3',
                                     images: Array.isArray(o.images) ? o.images.filter(s => typeof s === 'string' && IMAGE_URL.test(s)) : [],
-                                    sources: (Array.isArray(o.sources) ? o.sources : []).filter(x => x && /^https?:\/\//.test(x.url)).map(x => ({ title: str(x.title) || x.url, url: x.url })),
+                                    sources: (Array.isArray(o.sources) ? o.sources : []).filter(x => x && /^https?:\/\//.test(x.url)).map(x => ({ title: str(x.title) || x.url, url: x.url, note: str(x.note), image: Number.isInteger(x.image) ? x.image : -1 })),
                                     birth: [], own: [] });  // families they are a child of, and a parent in
         }
         if (!this.people.size) throw new Error('it has no people');

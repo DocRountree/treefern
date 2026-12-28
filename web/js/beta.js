@@ -40,6 +40,30 @@ addEventListener('popstate', () => {
     if (fam.get(id)) go(id, false); else if (fam.about) home(false); else go(fam.focus, false);
 });
 
+function setZoom(large) {
+    $('recordView').classList.toggle('large', large);
+    $('recordZoom').textContent = large ? 'Fit' : 'Actual size';
+}
+$('recordClose').onclick = () => $('record').close();
+$('recordZoom').onclick = () => setZoom(!$('recordView').classList.contains('large'));
+$('recordImage').onclick = () => $('recordZoom').click();
+function preview(src, title) {
+    const img = document.createElement('img');
+    img.alt = title;
+    img.src = src;
+    const b = button('', () => {
+        $('recordName').textContent = title;
+        $('recordImage').alt = title;
+        $('recordImage').src = src;
+        setZoom(false);
+        $('record').showModal();
+        $('recordView').scrollTo(0, 0);
+    });
+    b.setAttribute('aria-label', 'Enlarge ' + title);
+    b.append(img);
+    return b;
+}
+
 function render() {
     const p = fam.get(at) || { name: fam.title, dates: '', info: fam.about, sources: [], images: [] }, kin = at && hub ? fam.kinship(centre, at) : '';
     $('title').textContent = p.name;
@@ -64,13 +88,25 @@ function render() {
     }));
     $('info').replaceChildren(...linkified(p.info));
     $('sources').hidden = !p.sources.length;
-    $('sourceList').replaceChildren(...p.sources.map(({ title, url }) => {
+    const linked = new Set();
+    $('sources').open = p.sources.some(s => s.note || s.image >= 0);
+    $('sourceList').replaceChildren(...p.sources.map(({ title, url, note, image }) => {
         const li = document.createElement('li'), a = document.createElement('a');
         Object.assign(a, { href: url, textContent: title, target: '_blank', rel: 'noopener' });
         li.append(a);
+        if (note) {
+            const description = document.createElement('p');
+            description.textContent = note;
+            li.append(description);
+        }
+        if (p.images[image]) {
+            linked.add(image);
+            li.append(preview(p.images[image], title));
+        }
         return li;
     }));
-    $('pics').replaceChildren(...p.images.map(src => { const i = document.createElement('img'); i.src = src; i.alt = 'Picture of ' + p.name; return i; }));
+    $('pics').replaceChildren(...p.images.flatMap((src, i) =>
+        linked.has(i) ? [] : [preview(src, p.name + ' · ' + (i + 1))]));
     $('panel').scrollTop = 0;
 }
 setupSheet($('panel'), $('sheetHandle'), $('title'), h => {
@@ -123,7 +159,7 @@ $('fitBtn').addEventListener('click', () => { if (fam) chart.fit(); });
 $('zoomIn').addEventListener('click', () => { if (fam) chart.zoom(1.6); });
 $('zoomOut').addEventListener('click', () => { if (fam) chart.zoom(1 / 1.6); });
 addEventListener('keydown', e => {
-    if (!fam || e.target.closest?.('input') || e.altKey) return;
+    if ($('record').open || !fam || e.target.closest?.('input') || e.altKey) return;
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') { e.preventDefault(); $('search').focus(); }
     else if (e.key === 'Home') chart.fit();
 });

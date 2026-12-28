@@ -31,3 +31,16 @@
   #relations button { padding: 8px 6px; }
   #relations dt { padding-top: 9px; }
 }
+#sources #sourceList { padding: 0; list-style: none; }
+#sourceList li { padding: 12px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+#sourceList p { margin: 5px 0; color: var(--fg); line-height: 1.45; }
+#sourceList button { margin-top: 6px; display: block; padding: 0; border: 0; background: none; cursor: zoom-in; }
+#sourceList img { display: block; max-width: 100%; max-height: 160px; border-radius: 5px; }
+#record { width: fit-content; max-width: 95vw; max-height: 92dvh; }
+#record[open] { display: flex; flex-direction: column; }
+#record header { display: flex; gap: 8px; align-items: center; padding: 10px; }
+#record strong { flex: 1; font-size: 14px; overflow-wrap: anywhere; }
+#record button { padding: 10px; background: var(--btn); border: 0; border-radius: 6px; }
+#recordView { overflow: auto; }
+#recordImage { display: block; max-width: 94vw; max-height: 69dvh; margin: auto; cursor: zoom-in; }
+#recordView.large img { max-width: none; max-height: none; cursor: zoom-out; }
