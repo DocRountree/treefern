@@ -1,14 +1,26 @@
 {
   "format": "treefern-family-beta",
   "title": "The Vinovskis and Ristvedt families",
-  "about": "Waldemar Vinovskis and Cynthia Ristvedt married in Omaha in 1985. Their four children grew up in a family whose paths crossed in Nebraska after journeys from Latvia, Minnesota and Texas.\n\nMonika Vinovskis came from Riga after World War II. In Minnesota, the Ristvedt family history spans homesteading and railway work. In Texas, Betty Knobloch grew up near the Kingsbury oil fields and met James Ristvedt in a church choir in San Antonio.\n\nThe Texas branches follow the Poenitz family history of August Brietzke and Johanna Wolter. Links marked “likely” are provisional.",
+  "about": "Waldemar Vinovskis and Cynthia Ristvedt married in Omaha in 1985. Their four children grew up in a family whose paths crossed in Nebraska after journeys from Latvia, Minnesota and Texas.\n\nBrothers Voldemārs and Arveds Vinovskis settled in Nebraska after World War II. Arveds’s family lived near Blair in 1950. Voldemārs reached New Orleans in 1951 and later made his home in Omaha with Monika, who was born in Riga.\n\n In Minnesota, the Ristvedt family history spans homesteading and railway work. In Texas, Betty Knobloch grew up near the Kingsbury oil fields and met James Ristvedt in a church choir in San Antonio.\n\nThe Texas branches follow the Poenitz family history of August Brietzke and Johanna Wolter. Links marked “likely” are provisional.",
   "focus": "waldemar",
   "people": [
     {
       "id": "monika",
       "name": "Monika Loretta Vinovskis",
-      "info": "Born in Riga, Latvia, on November 25, 1924, Monika emigrated to the United States after World War II. She died on June 26, 2013, survived by two children and four grandchildren.",
+      "info": "Monika was born in Riga on November 25, 1924. She emigrated after World War II and served as secretary of the Latvian association in Omaha. In 1977 she thanked the teachers at the Sunday school graduation where her daughter Laima played piano. Monika died on June 26, 2013.",
       "sources": [
+        {
+          "title": "Laiks · 27 July 1977 · Voldemārs Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=71930557&isArticle=true"
+        },
+        {
+          "title": "Laiks · 5 July 1961 · Omaha Latvian association",
+          "url": "https://periodika.lv/viewerOpener?id=68584593&isArticle=true"
+        },
+        {
+          "title": "Latvija Amerikā · 4 June 1977 · Omaha Sunday school",
+          "url": "https://periodika.lv/viewerOpener?id=8413848&isArticle=true"
+        },
         {
           "title": "Monika L. Vinovskis · obituary",
           "url": "https://www.dignitymemorial.com/obituaries/omaha-ne/monika-vinovskis-5582960"
@@ -23,9 +35,25 @@
     },
     {
       "id": "valdemars",
-      "name": "Valdemars Vinovskis",
-      "info": "Valdemars came from Latvia. The Douglas County, Nebraska, naturalization index lists him on February 24, 1966. He died on July 10, 1977, aged about 65, and was buried in Forest Lawn in Omaha. Monika was buried beside him in 2013.",
+      "name": "Voldemārs (Valdemars) Vinovskis",
+      "info": "Born in Vecmuiža, Latvia, in May 1912, Voldemārs sailed from Bremerhaven to New Orleans with Alvine Vinovskis aboard the General Greely. They arrived on November 6, 1951.\n\nIn Omaha, Voldemārs helped organize his church’s anniversary celebrations. Friends gathered at his home for his 65th birthday in May 1977. He died of a heart attack on July 10 and was buried beside his mother at Forest Lawn. He was survived by his wife Monika, their children Laima and Waldemar, and his brother Arveds.",
       "sources": [
+        {
+          "title": "Laiks · 27 July 1977 · Voldemārs Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=71930557&isArticle=true"
+        },
+        {
+          "title": "Latvija Amerikā · 13 August 1977 · Omaha",
+          "url": "https://periodika.lv/viewerOpener?id=83484175&isArticle=true"
+        },
+        {
+          "title": "Latvija Amerikā · 10 November 1951 · arrivals in New Orleans",
+          "url": "https://periodika.lv/viewerOpener?id=18181635&isArticle=true"
+        },
+        {
+          "title": "Laiks · 25 May 1977 · Omaha community news",
+          "url": "https://periodika.lv/viewerOpener?id=56155841&isArticle=true"
+        },
         {
           "title": "Monika L. Vinovskis · obituary",
           "url": "https://www.dignitymemorial.com/obituaries/omaha-ne/monika-vinovskis-5582960"
@@ -43,14 +71,26 @@
           "url": "https://omahaobits.wordpress.com/v/"
         }
       ],
-      "dates": "c. 1912–1977",
+      "dates": "1912–1977",
       "color": "#79a7cf"
     },
     {
       "id": "laima",
       "name": "Laima Kuring",
-      "info": "Laima, Waldemar’s sister, lived with her husband Norman in Bowie, Maryland, in 2013.",
+      "info": "Laima attended Benson High School in Omaha. In 1977 she received awards from the Arnold Air Society and Army ROTC. She and her brother Waldemar were confirmed together at Omaha’s Latvian Lutheran church. By 2013 she and her husband Norman Kuring lived in Bowie, Maryland.",
       "sources": [
+        {
+          "title": "Laiks · 25 May 1977 · Omaha community news",
+          "url": "https://periodika.lv/viewerOpener?id=56155841&isArticle=true"
+        },
+        {
+          "title": "Laiks · 3 June 1978 · Omaha confirmation photograph",
+          "url": "https://periodika.lv/viewerOpener?id=86877693&isArticle=true"
+        },
+        {
+          "title": "Laiks · 27 July 1977 · Voldemārs Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=71930557&isArticle=true"
+        },
         {
           "title": "Monika L. Vinovskis · obituary",
           "url": "https://www.dignitymemorial.com/obituaries/omaha-ne/monika-vinovskis-5582960"
@@ -88,6 +128,14 @@
         {
           "title": "Monika L. Vinovskis · obituary",
           "url": "https://www.dignitymemorial.com/obituaries/omaha-ne/monika-vinovskis-5582960"
+        },
+        {
+          "title": "Laiks · 27 July 1977 · Voldemārs Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=71930557&isArticle=true"
+        },
+        {
+          "title": "Laiks · 3 June 1978 · Omaha confirmation photograph",
+          "url": "https://periodika.lv/viewerOpener?id=86877693&isArticle=true"
         }
       ],
       "dates": "",
@@ -3273,6 +3321,159 @@
       "name": "Laura Tekla Johanna Kunde",
       "dates": "1906–1951",
       "info": "Laura was born 13 Jul 1906 in New Berlin, Guadalupe, Texas and died 24 Aug 1951 in San Antonio, Bexar, Texas."
+    },
+    {
+      "id": "alvine",
+      "color": "#79a7cf",
+      "sources": [
+        {
+          "title": "Latvija Amerikā · 10 November 1951 · arrivals in New Orleans",
+          "url": "https://periodika.lv/viewerOpener?id=18181635&isArticle=true"
+        },
+        {
+          "title": "Laiks · 27 July 1977 · Voldemārs Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=71930557&isArticle=true"
+        },
+        {
+          "title": "Forest Lawn, Omaha · cemetery register",
+          "url": "https://www.interment.net/data/us/ne/douglas/forestl/records-v.htm"
+        },
+        {
+          "title": "Omaha World-Herald index · Vinovsky, July 12, 1977, p. 30",
+          "url": "https://omahaobits.wordpress.com/v/"
+        }
+      ],
+      "name": "Alvine Vinovskis",
+      "dates": "c. 1890–1969",
+      "info": "Alvine came to the United States with Voldemārs in November 1951. She died on March 27, 1969, and was buried at Forest Lawn in Omaha. She was probably his mother. His obituary says he was buried beside his mother, and Alvine’s grave is immediately next to his in lot 345."
+    },
+    {
+      "id": "arveds",
+      "color": "#79a7cf",
+      "sources": [
+        {
+          "title": "Laiks · 14 May 1983 · Arveds Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=69624714&isArticle=true"
+        },
+        {
+          "title": "Laiks · 27 July 1977 · Voldemārs Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=71930557&isArticle=true"
+        },
+        {
+          "title": "1950 U.S. census · Washington County, Nebraska · sheet 23, lines 23–26",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Nebraska/43290879-Nebraska-029393/43290879-Nebraska-029393-0024.jpg"
+        },
+        {
+          "title": "University of Michigan · Maris Vinovskis on his childhood",
+          "url": "https://cpsblog.isr.umich.edu/?p=167"
+        },
+        {
+          "title": "Laiks · 21 November 1962 · three generations in Omaha",
+          "url": "https://periodika.lv/viewerOpener?id=55700492&isArticle=true"
+        },
+        {
+          "title": "Forest Lawn, Omaha · cemetery register",
+          "url": "https://www.interment.net/data/us/ne/douglas/forestl/records-v.htm"
+        },
+        {
+          "title": "Douglas County · naturalization index",
+          "url": "https://genealogytrails.com/neb/douglas/naturalizations_index_22.htm"
+        }
+      ],
+      "name": "Arveds Vinovskis",
+      "dates": "c. 1905–1983",
+      "info": "Born in Vecumnieki parish, Latvia, Arveds studied law at the University of Latvia. His family lived near Blair, Nebraska, in 1950. In 1957 he took a job in an Omaha meatpacking plant. He later represented an older generation of Latvian immigrants in a newspaper interview.\n\nArveds died on April 21, 1983. His wife Lūcija, their children Daila, Māris and Edvards, and four grandchildren survived him. His obituary gives October 17, 1903, but the ages given in the 1950 census and a 1962 interview point to 1905."
+    },
+    {
+      "id": "lucija",
+      "color": "#79a7cf",
+      "sources": [
+        {
+          "title": "1950 U.S. census · Washington County, Nebraska · sheet 23, lines 23–26",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Nebraska/43290879-Nebraska-029393/43290879-Nebraska-029393-0024.jpg"
+        },
+        {
+          "title": "Laiks · 14 May 1983 · Arveds Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=69624714&isArticle=true"
+        },
+        {
+          "title": "Laiks · 4 January 1978 · Lūcija’s 70th birthday",
+          "url": "https://periodika.lv/viewerOpener?id=56904781&isArticle=true"
+        },
+        {
+          "title": "Forest Lawn, Omaha · cemetery register",
+          "url": "https://www.interment.net/data/us/ne/douglas/forestl/records-v.htm"
+        }
+      ],
+      "name": "Lūcija Vinovska",
+      "dates": "b. c. 1907",
+      "info": "In 1950 Lūcija and Arveds lived in Washington County, Nebraska, with Daila and Māris. At her 70th birthday celebration the Latvian community in Omaha presented her with a book and flowers."
+    },
+    {
+      "id": "daila",
+      "color": "#79a7cf",
+      "sources": [
+        {
+          "title": "1950 U.S. census · Washington County, Nebraska · sheet 23, lines 23–26",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Nebraska/43290879-Nebraska-029393/43290879-Nebraska-029393-0024.jpg"
+        },
+        {
+          "title": "Laiks · 14 May 1983 · Arveds Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=69624714&isArticle=true"
+        },
+        {
+          "title": "University of Michigan · Maris Vinovskis on his childhood",
+          "url": "https://cpsblog.isr.umich.edu/?p=167"
+        },
+        {
+          "title": "Omaha Central High School Foundation · annual report",
+          "url": "https://chsfomaha.org/wp-content/uploads/annual-reports/CHSF_Annual_Report_2013_FINAL_web.pdf#page=13"
+        }
+      ],
+      "name": "Daila Vinovskis Kuhr",
+      "dates": "b. c. 1941",
+      "info": "Daila was born in Latvia. She was nine when the family appeared in the 1950 Nebraska census. She and Māris started school together without speaking English. She belonged to Omaha Central High School’s class of 1960."
+    },
+    {
+      "id": "maris",
+      "color": "#79a7cf",
+      "sources": [
+        {
+          "title": "Laiks · 14 May 1983 · Arveds Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=69624714&isArticle=true"
+        },
+        {
+          "title": "1950 U.S. census · Washington County, Nebraska · sheet 23, lines 23–26",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Nebraska/43290879-Nebraska-029393/43290879-Nebraska-029393-0024.jpg"
+        },
+        {
+          "title": "University of Michigan · Maris Vinovskis on his childhood",
+          "url": "https://cpsblog.isr.umich.edu/?p=167"
+        },
+        {
+          "title": "Laiks · 19 July 1975 · Harvard doctorate",
+          "url": "https://periodika.lv/viewerOpener?id=52488446&isArticle=true"
+        }
+      ],
+      "name": "Māris Arveds Vinovskis",
+      "dates": "b. 1943",
+      "info": "Born in Riga, Māris fled Latvia with his family during World War II. They spent several years in a displaced persons camp near Munich before settling near Blair, Nebraska.\n\nMāris earned his doctorate in history at Harvard and became a professor at the University of Michigan. His research explored population, families and American education."
+    },
+    {
+      "id": "edvards",
+      "color": "#79a7cf",
+      "sources": [
+        {
+          "title": "Laiks · 14 May 1983 · Arveds Vinovskis",
+          "url": "https://periodika.lv/viewerOpener?id=69624714&isArticle=true"
+        },
+        {
+          "title": "Central High Register · February 26, 1969",
+          "url": "https://archive.chsfomaha.org/wp-content/uploads/2022/10/1969-02-26.pdf#page=4"
+        }
+      ],
+      "name": "Edvards Vinovskis",
+      "info": "Edvards was one of Arveds’s three children, along with Daila and Māris. An Edward Vinovskis appears in Omaha Central High School’s senior class records in 1969."
     }
   ],
   "families": [
@@ -3285,13 +3486,7 @@
         "laima",
         "waldemar"
       ],
-      "kind": "Married",
-      "likely": {
-        "valdemars": [
-          "laima",
-          "waldemar"
-        ]
-      }
+      "kind": "Married"
     },
     {
       "parents": [
@@ -4622,6 +4817,38 @@
       ],
       "children": [],
       "kind": "Married"
+    },
+    {
+      "parents": [
+        "alvine"
+      ],
+      "children": [
+        "valdemars",
+        "arveds"
+      ],
+      "likely": {
+        "alvine": [
+          "valdemars",
+          "arveds"
+        ]
+      }
+    },
+    {
+      "parents": [
+        "arveds",
+        "lucija"
+      ],
+      "children": [
+        "daila",
+        "maris",
+        "edvards"
+      ],
+      "kind": "Married",
+      "likely": {
+        "lucija": [
+          "edvards"
+        ]
+      }
     }
   ]
 }
