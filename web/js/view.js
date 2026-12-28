@@ -4,7 +4,7 @@ import {
     PI, C, add, sub, mul, scale, abs, norm, arg, polar, remainder, clamp, Local, Frame,
     compose, uncompose, finiteFrame, lerpZ, lerpLocal, easeOutCubic, easeInOutCubic,
 } from './geom.js';
-import { Layout, STANDARD, DISKS, CIRC, STD_WIDTH, INSIDE_NODE, isClado } from './layout.js';
+import { Layout, STANDARD, DISKS, CIRC, STD_WIDTH, STD_CURVE, INSIDE_NODE, isClado } from './layout.js';
 import { hidesKids, depth as nodeDepth, contains, countDesc } from './model.js';
 
 const ANIM_MS = 380;            // relayout animation; camera flights take twice as long
@@ -14,7 +14,6 @@ const LABEL_GAP = 2;
 const INSIDE_MIN_FONT = 8, INSIDE_MAX_FONT = 400;  // px: labels inside nodes
 const INSIDE_FILL = 0.88;  // fraction of a node's radius its label may reach
 const MAX_WRAP_LINES = 6;
-const STD_CURVE = 0.1;
 const MIN_PX = 0.6;
 const FIT_MARGIN = 120;
 const CAM_MAX_SCALE = 1e9, CAM_MIN_ROOT_PX = 20, CAM_MAX_UP = 1e9;

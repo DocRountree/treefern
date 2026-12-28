@@ -1,21 +1,4 @@
-/* The beta's chart and forms, on top of style.css and view.css. */
-#chart { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
-#chart text { font: 13px var(--font); fill: var(--fg); text-anchor: middle; pointer-events: none; }
-#chart .role { font-size: 11px; fill: var(--dim); }
-.edge { fill: none; stroke: var(--dim); stroke-width: 2; }
-.edge.loose { stroke-dasharray: 5 5; }
-.person, .row, .more-people { cursor: pointer; outline: none; }
-.person rect { fill: color-mix(in srgb, var(--c, var(--dim)) 20%, var(--bg)); stroke: var(--c, var(--dim)); stroke-width: 1.5; }
-.person:hover rect, .person:focus-visible rect { fill: color-mix(in srgb, var(--c, var(--dim)) 38%, var(--bg)); }
-.person.me rect { stroke: var(--accent); stroke-width: 3; }
-#chart .person.me text { font-weight: 700; font-size: 14px; }
-.more-people rect { fill: var(--btn); }
-#chart .more-people text { font-size: 11px; }
-.list > rect { fill: var(--chrome); stroke: var(--line); }
-.list.loose > rect { stroke: var(--dim); stroke-dasharray: 5 5; }
-#chart .list text { text-anchor: start; }
-.row rect { fill: transparent; }
-.row:hover rect, .row:focus-visible rect { fill: var(--btn); }
+/* The beta's panel and forms, on top of style.css and view.css. */
 .beta .hint { margin: 0; }
 .file-btns { display: flex; gap: 4px; }
 .file-btns button { background: none; border: 0; border-radius: 6px; padding: 6px 10px; }
@@ -24,7 +7,12 @@
 [hidden].file-btns { display: none; }
 .beta #info { margin-top: 12px; }
 #relations { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 8px 0; }
-#relations dt { color: var(--dim); font-size: 13px; padding-top: 3px; max-width: 120px; }
+#relations .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+.kin { margin: 0 0 6px; color: var(--dim); }
+.kin:empty { display: none; }
+.centre-btn { margin: 4px 0; border: 0; border-radius: 8px; padding: 8px 12px; background: var(--btn); }
+.centre-btn:hover { background: var(--btn-hover, var(--line)); }
+#relations dt { color: var(--dim); font-size: 13px; padding-top: 3px; max-width: 130px; }
 #relations div { display: flex; flex-wrap: wrap; gap: 2px 4px; }
 #relations button { background: none; border: 0; padding: 3px 6px; color: var(--link); text-align: left; border-radius: 6px; }
 #relations button:hover { background: var(--btn); }
@@ -38,6 +26,7 @@ dialog select { font: inherit; padding: 8px; border-radius: 8px; border: 1px sol
   .beta #details { display: flex; flex-direction: column; }
   .beta #info { margin-top: 0; }
   .beta #relations { order: 1; margin-top: 16px; }
+  .beta .centre-btn { order: 2; align-self: flex-start; }
   .beta .channel { display: none; }
   #relations button { padding: 8px 6px; }
   #relations dt { padding-top: 9px; }

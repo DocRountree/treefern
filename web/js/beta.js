@@ -1,8 +1,10 @@
-// TreeFern beta: relationship charts in which a person can have several parents.
+// TreeFern beta: fractal family trees in which a person can have several parents.
 //   beta.html              edit, starting from the last tree kept in this browser
 //   beta.html?file=name    view trees/name.json (or samples/); #id opens a person
 import { Graph } from './graph.js';
-import { Chart } from './chart.js';
+import { FamilyView, growTree, ROLE_COLORS } from './familyview.js';
+import { Doc } from './model.js';
+import { THEMES } from './view.js';
 import { linkified } from './text.js';
 import { setupSheet } from './sheet.js';
 
@@ -10,9 +12,23 @@ const $ = id => document.getElementById(id);
 const wanted = new URLSearchParams(location.search).get('file');
 const editing = wanted === null;
 const KEY = 'treefern.graph-beta' + (document.querySelector('meta[name="treefern-channel"]') ? '.dev' : '');
-let graph = new Graph(), at = '', fileName = 'family.json', undo = [];
+let graph = new Graph(), at = '', centre = '', fileName = 'family.json', undo = [];
 
-const chart = new Chart($('chart'), id => go(id));
+const doc = new Doc();
+const view = new FamilyView($('tree'), doc, {
+    select: id => { if (id) go(id, { move: false }); },
+    edit: id => { if (id) { go(id); } },
+    menu: id => { if (id) go(id, { move: false }); },
+    viewChanged: () => {}, hover: () => {},
+    focus: () => $('tree').focus({ preventScroll: true }),
+});
+function grow(id, animate = true) {  // lay the tree out from this person
+    centre = id;
+    const t = growTree(graph, id);
+    view.setTree(t);
+    doc.load(t.root, fileName);
+    view.relayout(animate);
+}
 
 function button(text, run) {
     const b = document.createElement('button');
@@ -23,18 +39,33 @@ function button(text, run) {
 }
 
 // ---------------------------------------------------------------- showing a person
-function go(id, push = true) {
+function go(id, { push = true, move = true } = {}) {
     if (!graph.get(id)) return;
     at = id;
+    if (!doc.find(id)) { grow(id, false); view.fitView(); }  // not connected to the rest
     if (push && location.hash.slice(1) !== id) history.pushState(null, '', '#' + id);
     render();
     $('panel').scrollTop = 0;
+    if (move || view.cramped()) view.frameFamily();
+    else view.revealSelected();
 }
-addEventListener('popstate', () => go(graph.get(location.hash.slice(1)) ? location.hash.slice(1) : graph.focus, false));
+addEventListener('popstate', () => go(graph.get(location.hash.slice(1)) ? location.hash.slice(1) : graph.focus, { push: false }));
 
 function render() {
     const p = graph.get(at);
-    chart.show(graph, at);
+    const roles = new Map();
+    const mark = (role, people) => { for (const x of people) if (!roles.has(x.id)) roles.set(x.id, role); };
+    mark('Parent', graph.parents(at));
+    mark('Child', graph.children(at));
+    mark('Sibling', graph.siblings(at).flatMap(s => s[1]));
+    mark('Partner', graph.partners(at).map(x => x.who));
+    mark('Related', graph.links(at).flatMap(l => l[1]));
+    view.selId = at;
+    view.setRoles(roles);
+    view.draw();
+    const hub = graph.get(centre), kin = graph.kinship(centre, at);
+    $('kin').textContent = kin ? `${hub.name}’s ${kin}` : '';
+    $('centreBtn').hidden = at === centre;
     $('title').textContent = p.name;
     $('treeName').textContent = graph.title || graph.get(graph.focus).name;
     document.title = `${p.name} - TreeFern beta`;
@@ -43,7 +74,10 @@ function render() {
     const groups = [['Parents', graph.parents(at)], ...partners, ['Children', graph.children(at)], ...graph.siblings(at), ...graph.links(at)];
     $('relations').replaceChildren(...groups.filter(g => g[1].length).flatMap(([label, people]) => {
         const dt = document.createElement('dt'), box = document.createElement('div');
-        dt.textContent = label;
+        const dot = document.createElement('span');
+        dot.className = 'dot';
+        dot.style.background = ROLE_COLORS[roles.get(people[0].id)];
+        dt.append(dot, label);
         box.append(...people.map(x => button(x.name, () => go(x.id))));
         return [dt, box];
     }));
@@ -53,8 +87,8 @@ function render() {
     $('removeBtn').disabled = graph.people.size < 2;
 }
 setupSheet($('panel'), $('sheetHandle'), $('title'), h => {
-    chart.inset = h;
-    if (at && !chart.touched) chart.fit();
+    view.insetBottom = h;
+    if (at) view.revealSelected();
 });
 
 // ---------------------------------------------------------------- search
@@ -89,6 +123,7 @@ $('search').addEventListener('keydown', e => {
 
 // ---------------------------------------------------------------- editing
 const keep = () => { try { localStorage.setItem(KEY, JSON.stringify({ fileName, json: graph.toJson() })); } catch { /* full or blocked: Download still works */ } };
+function regrow() { grow(graph.get(centre) ? centre : graph.focus); render(); view.frameFamily(); }
 function change(f) {  // f returns an error message, or nothing
     const before = JSON.stringify(graph.toJson()), err = f();
     if (err) { graph = Graph.from(JSON.parse(before)); return err; }
@@ -96,7 +131,7 @@ function change(f) {  // f returns an error message, or nothing
     if (undo.length > 100) undo.shift();
     if (!graph.get(at)) at = graph.focus;
     keep();
-    render();
+    regrow();
     return '';
 }
 $('undoBtn').addEventListener('click', () => {
@@ -104,7 +139,7 @@ $('undoBtn').addEventListener('click', () => {
     graph = Graph.from(JSON.parse(undo.pop()));
     if (!graph.get(at)) at = graph.focus;
     keep();
-    render();
+    regrow();
 });
 
 const radio = (name, value, text, checked, type = 'radio') => {
@@ -171,7 +206,11 @@ function load(g, name) {
     fileName = name;
     undo = [];
     const h = location.hash.slice(1);
-    go(graph.get(h) ? h : graph.focus, false);
+    at = graph.get(h) ? h : graph.focus;
+    grow(graph.focus, false);
+    render();
+    view.fitView();
+    if (at !== graph.focus) view.frameFamily();
 }
 $('newBtn').addEventListener('click', () => {
     if (graph.people.size > 1 && !confirm('Start a new tree? Download this one first if you want to keep it.')) return;
@@ -200,17 +239,20 @@ $('saveBtn').addEventListener('click', () => {
 function setTheme(name) {
     document.documentElement.dataset.theme = name;
     document.querySelector('meta[name="theme-color"]').content = name === 'dark' ? '#0e111a' : '#f6f7fa';
+    view.theme = THEMES[name];
+    view.draw();
 }
 $('themeBtn').addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
-$('backBtn').addEventListener('click', () => go(graph.focus));
-$('fitBtn').addEventListener('click', () => chart.fit(true));
-$('zoomIn').addEventListener('click', () => chart.zoom(1.4));
-$('zoomOut').addEventListener('click', () => chart.zoom(1 / 1.4));
+$('backBtn').addEventListener('click', () => { grow(graph.focus); go(graph.focus, { move: false }); view.fitView(); });
+$('centreBtn').addEventListener('click', () => { grow(at, false); render(); view.fitView(); });
+$('fitBtn').addEventListener('click', () => view.fitView());
+$('zoomIn').addEventListener('click', () => view.zoomAt(1.6));
+$('zoomOut').addEventListener('click', () => view.zoomAt(1 / 1.6));
 addEventListener('keydown', e => {
     if (document.querySelector('dialog[open]') || e.target.closest('input, textarea') || e.altKey) return;
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') { e.preventDefault(); $('search').focus(); }
     else if (editing && (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); $('undoBtn').click(); }
-    else if (e.key === 'Home') chart.fit(true);
+    else if (e.key === 'Home') view.fitView();
 });
 
 async function start() {

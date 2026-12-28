@@ -11,6 +11,7 @@ const POLY_GAP = 0.94;         // fraction of its wedge a child fills (both styl
 const POLY_ONLY_CHILD = 0.78;  // radius of a single child
 const POLY_EXP = 0.68;         // wedge share = weight^POLY_EXP (both styles)
 // standard style
+export const STD_CURVE = 0.1;  // how far a branch bows, as a fraction of its length
 export const STD_WIDTH = 0.09;  // branch width, in units of the frame it leaves
 // Labels inside nodes: every node is a disc of this radius, in its own units
 // (1 = its outgoing branch), with its name fitted inside. Tune here; above

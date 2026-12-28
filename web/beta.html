@@ -26,15 +26,15 @@
     <button class="icon-btn" id="themeBtn" title="Light or dark" aria-label="Light or dark">
       <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
     </button>
-    <button class="icon-btn" id="fitBtn" title="Fit the chart (Home)" aria-label="Fit the chart">
+    <button class="icon-btn" id="fitBtn" title="Fit the tree (Home)" aria-label="Fit the tree">
       <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
     </button>
   </div>
 </header>
 
 <main id="stage">
-  <svg id="chart" aria-label="Relationship chart"></svg>
-  <p class="hint">Parents are above, children below. Select anyone to put them in the centre.</p>
+  <canvas id="tree" tabindex="0" aria-label="Family tree"></canvas>
+  <p class="hint">Tap anyone to see their parents, siblings, children and partners. Zoom in for more names. Dashed lines are indirect or uncertain links.</p>
   <div id="message" class="message" hidden></div>
   <div class="zoom-btns">
     <button class="icon-btn" id="zoomIn" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -50,9 +50,11 @@
   </div>
   <section id="details">
     <h2 id="title"></h2>
+    <p id="kin" class="kin"></p>
     <div id="editBtns" class="actions" hidden>
       <button id="relBtn">Add relative…</button><button id="editBtn">Edit…</button><button id="removeBtn" class="danger">Remove</button>
     </div>
+    <button id="centreBtn" class="centre-btn">Grow the tree from here</button>
     <div id="relations"></div>
     <div id="info" class="info"></div>
     <div id="pics" class="pics"></div>

@@ -78,6 +78,26 @@ export class Graph {
             }
         return [...by];
     }
+    // What `id` is to `of`, by descent from a shared ancestor; '' if there is none on record.
+    kinship(of, id) {
+        const up = start => {
+            const d = new Map([[start, 0]]);
+            for (const [x, n] of d) for (const p of this.parents(x)) if (!d.has(p.id)) d.set(p.id, n + 1);
+            return d;
+        };
+        const A = up(of), B = up(id);
+        let a = Infinity, b = Infinity;
+        for (const [x, n] of A) if (B.has(x) && n + B.get(x) < a + b) { a = n; b = B.get(x); }
+        if (a + b === 0 || a === Infinity) return '';
+        const great = (n, s) => n < 1 ? s : s.split(' or ').map(x => (n < 3 ? 'great-'.repeat(n) : `${n}× great-`) + x).join(' or ');
+        if (!b) return a === 1 ? 'parent' : great(a - 2, 'grandparent');
+        if (!a) return b === 1 ? 'child' : great(b - 2, 'grandchild');
+        if (a === 1 && b === 1) return 'sibling';
+        if (b === 1) return great(a - 2, 'aunt or uncle');
+        if (a === 1) return great(b - 2, 'niece or nephew');
+        const n = Math.min(a, b) - 1, r = Math.abs(a - b), nth = ['first', 'second', 'third', 'fourth', 'fifth'][n - 1] || `${n}th`;
+        return `${nth} cousin` + (r ? `, ${r === 1 ? 'once' : r === 2 ? 'twice' : r + ' times'} removed` : '');
+    }
     isAncestor(a, id) {  // a is id, or one of id's ancestors
         const seen = new Set(), todo = [id];
         while (todo.length) {
