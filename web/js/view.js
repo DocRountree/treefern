@@ -4,7 +4,7 @@ import {
     PI, C, add, sub, mul, scale, abs, norm, arg, polar, remainder, clamp, Local, Frame,
     compose, uncompose, finiteFrame, lerpZ, lerpLocal, easeOutCubic, easeInOutCubic,
 } from './geom.js';
-import { Layout, STANDARD, DISKS, CIRC, STD_WIDTH, STD_CURVE, INSIDE_NODE, isClado } from './layout.js';
+import { Layout, STANDARD, DISKS, CIRC, STD_WIDTH, INSIDE_NODE, isClado } from './layout.js';
 import { hidesKids, depth as nodeDepth, contains, countDesc } from './model.js';
 
 const ANIM_MS = 380;            // relayout animation; camera flights take twice as long
@@ -14,6 +14,7 @@ const LABEL_GAP = 2;
 const INSIDE_MIN_FONT = 8, INSIDE_MAX_FONT = 400;  // px: labels inside nodes
 const INSIDE_FILL = 0.88;  // fraction of a node's radius its label may reach
 const MAX_WRAP_LINES = 6;
+const STD_CURVE = 0.1;
 const MIN_PX = 0.6;
 const FIT_MARGIN = 120;
 const CAM_MAX_SCALE = 1e9, CAM_MIN_ROOT_PX = 20, CAM_MAX_UP = 1e9;
@@ -39,12 +40,12 @@ export const THEMES = {
              cut: [215, 45, 45], labelBg: 'rgba(255,255,255,0.8)', labelBgHover: 'rgba(255,255,255,0.96)', sat: 0.70, val: 0.72 },
 };
 
-const css = ([r, g, b]) => `rgb(${r},${g},${b})`;
-function hsv(h, s, v) {
+export const css = ([r, g, b]) => `rgb(${r},${g},${b})`;
+export function hsv(h, s, v) {
     const f = (n, k = (n + h / 60) % 6) => v - v * s * Math.max(Math.min(k, 4 - k, 1), 0);
     return [f(5) * 255, f(3) * 255, f(1) * 255].map(Math.round);
 }
-function toHsv(hex) {  // "#rrggbb" -> [h (deg), s, v]
+export function toHsv(hex) {  // "#rrggbb" -> [h (deg), s, v]
     const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255);
     const v = Math.max(r, g, b), d = v - Math.min(r, g, b);
     const h = !d ? 0 : v === r ? ((g - b) / d + 6) % 6 : v === g ? (b - r) / d + 2 : (r - g) / d + 4;

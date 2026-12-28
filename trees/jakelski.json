@@ -1,3286 +1,1600 @@
 {
- "format": "treefern-graph-beta",
- "title": "The family of Merrick Jakelski",
- "focus": "31393fd022",
- "people": [
-  {
-   "id": "31393fd022",
-   "name": "Merrick Jakelski",
-   "info": "Child of Brian P. Jakelski and Valerie J. Becker, as supplied by the family. These are the only two parents recorded.\n\nElmer B. Mauger's obituary names Merrick and Alora Jakelski as his grandchildren, and Christopher Mauger's notice calls them his nephew and niece. Neither says how they are related. A 2007 marriage entry for Brian Patrick Jakelski and Margaret Adlyn Mauger suggests the connection is through marriage.",
-   "color": "#e0a83a"
-  },
-  {
-   "id": "366e4113a4",
-   "name": "Brian P. Jakelski",
-   "info": "Merrick's father, son of Patrick Jakelski, according to the family. His mother is not established. A 2007 marriage entry pairs Brian Patrick Jakelski with Margaret Adlyn Mauger.\n\nSources\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
-   "color": "#5b8def"
-  },
-  {
-   "id": "64d27c416c",
-   "name": "Valerie J. Becker",
-   "info": "Merrick's mother, also known as Valerie Jakelski. Daughter of Ruth Becker. Her father is not established.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
-   "color": "#2fae8c"
-  },
-  {
-   "id": "d0daa6c7db",
-   "name": "Patrick Jakelski",
-   "info": "Brian's father, Merrick's grandfather. Son of Julius and Marie, aged 3 in the 1950 census. Married Deborah Pugh in 1968.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1\n[13] 1950 census • Julius and Patrick: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186011%2F43290879-Indiana-186011-0038.jpg/full/full/0/default.jpg",
-   "color": "#5b8def"
-  },
-  {
-   "id": "8a4eff557b",
-   "name": "Julius Harold Jakelski",
-   "info": "Patrick's father, Merrick's great-grandfather.\n\nBorn November 10, 1910 in Michigan City, Indiana. Died December 25, 1995.\nMarried Marie Theresa Bankowski on September 7, 1935.\nWorked for Weil-McLain.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[13] 1950 census • Julius and Patrick: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186011%2F43290879-Indiana-186011-0038.jpg/full/full/0/default.jpg\n[16] 1920 Soundex • Julius and Edward: https://archive.org/details/soundex1920in101/page/n2605/mode/1up\n[17] Julius Harold Jakelski • 1940: https://catalog.archives.gov/id/704450256?objectId=704454527\n[30] Michigan City obituary index: https://www.mclib.org/explore-topics/genealogy/\n[187] Julius’s mother • 1995: https://www.wikitree.com/wiki/Kruszka-64#Sources",
-   "color": "#5b8def"
-  },
-  {
-   "id": "232d740cb4",
-   "name": "Marie Theresa Bankowski",
-   "info": "Patrick's mother, Merrick's great-grandmother. 1916–2015. Married Julius Jakelski on September 7, 1935.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services",
-   "color": "#5b8def"
-  },
-  {
-   "id": "4c415fa8ea",
-   "name": "Fabian Jakelski",
-   "info": "Julius's father, Merrick's great-great-grandfather and the earliest Jakelski identified.\n\nBorn about 1871 in West Prussia. A family profile gives March 2, 1871, not confirmed. His village is unknown.\nReported crossing from Hamburg to New York on November 15, 1893.\nMarried Mary Kruszka about 1895.\nWorked in a Michigan City chair factory. Naturalized in 1922.\nDied early 1950. A family profile gives March 5; a newspaper notice ran March 6.\n\nThe surname also appears as Jakielski, Jagielski, Jackelski and Jachalski.\n\nParents: unnamed. The 1900 census says both were born in German Poland.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[20] 1900 census • Fabian and Mary: https://archive.org/details/12thcensusofpopu384unit/page/n455/mode/1up\n[22] 1910 census • 521 Center: https://archive.org/details/13thcensus1910po363unit/page/n632/mode/1up\n[23] 1918 declaration • abstract: https://archive.org/details/naturalizationre00lapo/page/n68/mode/1up\n[24] 1922 certificate receipt • index: https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00259&WORK_RECORD_ID=307\n[30] Michigan City obituary index: https://www.mclib.org/explore-topics/genealogy/\n[189] Fabian’s reported dates: https://www.wikitree.com/wiki/Jakelski-1#Sources",
-   "color": "#5b8def"
-  },
-  {
-   "id": "184cb72933",
-   "name": "Mary Kruszka",
-   "info": "Julius's mother. Born November 1875 in Indiana. Her daughter Anna's death entry spells the name Kruska. Her reported death on March 5, 1953 still needs checking against notices published March 12 and 13.\n\nParents: unnamed. The 1900 census says both were born in German Poland.\n\nSources\n[20] 1900 census • Fabian and Mary: https://archive.org/details/12thcensusofpopu384unit/page/n455/mode/1up\n[30] Michigan City obituary index: https://www.mclib.org/explore-topics/genealogy/\n[187] Julius’s mother • 1995: https://www.wikitree.com/wiki/Kruszka-64#Sources\n[188] Anna’s parents • 1981: https://www.wikitree.com/wiki/Jakielski-1#Sources",
-   "color": "#5b8def"
-  },
-  {
-   "id": "3cbd3a7a22",
-   "name": "Vincent Bankowski",
-   "info": "Marie's father. A Vincent \"Bankonski\", 32, filed a declaration in Michigan City in 1919 and may be the same man.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176\n[109] Vincent Bankonski • declaration: https://archive.org/details/naturalizationre00lapo/page/n62/mode/1up",
-   "color": "#5b8def"
-  },
-  {
-   "id": "09db194c6c",
-   "name": "Helen Zawacki",
-   "info": "Marie's mother, 1898–1973. Born in Illinois in May 1898. She also used the names Bankowski and Kuskowski. Six children.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[4] Helen Kuskowski • 1898–1973: https://www.ancestry.se/search/collections/60525/records/107041269?pid=&queryId=c1be56fc-215c-47cf-902b-ad8b6f85ebff&tid=\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up",
-   "color": "#5b8def"
-  },
-  {
-   "id": "9a5d49ead6",
-   "name": "Frank Zawacki",
-   "info": "Helen's father. Born 1861 in Poland. The family lived at 2202 Buffalo Street, Michigan City.\n\nFrank Zawacki's own parents are unnamed. The 1900 census gives Poland as their birthplace, and the 1910 census specifies the Russian partition.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[62] 1910 census • Zawacki family: https://archive.org/details/13thcensus1910po363unit/page/n870/mode/1up\n[92] Frank Zawacki • burial index: https://peoplelegacy.com/frank_zawacki-4F7s3%2E",
-   "color": "#5b8def"
-  },
-  {
-   "id": "8758529f6b",
-   "name": "Mary Zawacki",
-   "info": "Helen's mother. Born 1861 in Poland. Her birth surname is not given.\n\nMary Zawacki's own parents are unnamed. The 1900 census gives Poland as their birthplace, and the 1910 census specifies the Russian partition.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[62] 1910 census • Zawacki family: https://archive.org/details/13thcensus1910po363unit/page/n870/mode/1up\n[93] Mary Zawacki • burial index: https://peoplelegacy.com/mary_zawacki-2K7s3%2E",
-   "color": "#5b8def"
-  },
-  {
-   "id": "5744fec2f0",
-   "name": "Ruth Becker",
-   "info": "Valerie's mother, Merrick's grandmother. Born Ruth Christiansen on August 22, 1926 in Hammond, Indiana. Died 2022. Telephone operator in 1950.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[115] 1940 census • Ruth and siblings: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/lake-county/ed/45-111/m-t0627-01068-00012.jpg\n[116] 1950 census • Ruth’s work: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-173914%2F43290879-Indiana-173914-0002.jpg/full/full/0/default.jpg",
-   "color": "#2fae8c"
-  },
-  {
-   "id": "f998bcf226",
-   "name": "Helmer Christiansen",
-   "info": "Ruth's father, Merrick's great-grandfather. Born June 29, 1895 or 1896 in Washburn, Wisconsin. Worked for DuPont in East Chicago and lived on 165th Street in Hammond.\n\nSources\n[115] 1940 census • Ruth and siblings: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/lake-county/ed/45-111/m-t0627-01068-00012.jpg\n[116] 1950 census • Ruth’s work: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-173914%2F43290879-Indiana-173914-0002.jpg/full/full/0/default.jpg\n[117] Helmer Christiansen • 1942: https://catalog.archives.gov/id/380135468?objectId=380135545\n[122] Bayfield County • birth index: https://wigenwebsites.org/bayfield/births/births-caddotte.html\n[123] 1900 census • nine children: https://archive.org/details/12thcensusofpopu1778unit/page/n236/mode/1up",
-   "color": "#2fae8c"
-  },
-  {
-   "id": "81109507f3",
-   "name": "Lillian Pernier",
-   "info": "Ruth's mother, Merrick's great-grandmother. Born about 1900 in Wisconsin.\n\nParents: unnamed. The 1950 census says both were born in the United States.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[115] 1940 census • Ruth and siblings: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/lake-county/ed/45-111/m-t0627-01068-00012.jpg\n[116] 1950 census • Ruth’s work: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-173914%2F43290879-Indiana-173914-0002.jpg/full/full/0/default.jpg",
-   "color": "#2fae8c"
-  },
-  {
-   "id": "5b3c68b0cb",
-   "name": "Fred Christiansen",
-   "info": "Helmer's father. Born about 1860 in Norway. Blacksmith at the DuPont powder works in Washburn, Wisconsin. Died at 55; the newspaper's wording points to January 29, 1916.\n\nSources\n[124] 1910 census • Fred and Carrie: https://archive.org/details/13thcensus1910po1700unit/page/n546/mode/1up\n[126] Silver anniversary • 1908: https://www.loc.gov/resource/sn85040437/1908-07-23/ed-1/?sp=4\n[128] Fred Christiansen • 1916: https://www.loc.gov/resource/sn85040437/1916-02-03/ed-1/?sp=5\n[129] Fred’s funeral • 1916: https://www.loc.gov/resource/sn85040437/1916-02-10/ed-1/?sp=1",
-   "color": "#2fae8c"
-  },
-  {
-   "id": "1ef7a8a1eb",
-   "name": "Carrie Hanson",
-   "info": "Helmer's mother. Born in Norway; her obituary gives June 18, 1860. Came to America in 1883, married Fred that year in Cumberland, Wisconsin, and moved to Washburn in 1886. Died December 6, 1913.\n\nUnconfirmed: she may be Karen Hansdatter, born June 17, 1860 in Jevnaker, daughter of Hans Hansen and Kari Christoffersdatter. That family is not in this tree.\n\nSources\n[123] 1900 census • nine children: https://archive.org/details/12thcensusofpopu1778unit/page/n236/mode/1up\n[126] Silver anniversary • 1908: https://www.loc.gov/resource/sn85040437/1908-07-23/ed-1/?sp=4\n[127] Carrie Hanson Christianson • 1913: https://www.loc.gov/resource/sn85040437/1913-12-11/ed-1/?sp=5\n[133] Karen Hansen • passenger list: https://media.digitalarkivet.no/em20110222650399\n[135] Hadeland Lag • family 294: https://hadelandlag.org/history/Brua/pdf/EmSearch-2009.pdf#page=1",
-   "color": "#2fae8c"
-  },
-  {
-   "id": "0a59526a6b",
-   "name": "Deborah Pugh",
-   "info": "Married Patrick in 1968. The evidence doesn't establish who Brian's mother was.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
-   "color": "#5b8def"
-  },
-  {
-   "id": "66212900e8",
-   "name": "Ralph G. Becker",
-   "info": "The evidence doesn't establish who Valerie's father was.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294",
-   "color": "#2fae8c"
-  },
-  {
-   "id": "bf9cfea988",
-   "name": "Ken Bruce",
-   "info": "Listed as Valerie's partner in Ruth's 2022 notice.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294",
-   "color": "#2fae8c"
-  },
-  {
-   "id": "693b268187",
-   "name": "Martha Jakelski",
-   "info": "Fabian and Mary's daughter, born November 1896. In 1913 she worked at the Reliance shirt factory. The 1920 census lists Zygmunt, 25, as Fabian's son-in-law. The family later lived in Chicago.\n\nSources\n[21] 1900 census • three daughters: https://archive.org/details/12thcensusofpopu384unit/page/n456/mode/1up\n[28] 1913 directory • Jachalski: https://archive.org/details/smithsdirectoryo00gary/page/n242/mode/1up\n[74] Martha • daughter, line 9: https://archive.org/details/soundex1920in178/page/n2291/mode/1up\n[75] Zygmunt • son-in-law, line 10: https://archive.org/details/soundex1920in178/page/n2742/mode/1up\n[78] 1940 • Martha and four sons: https://nara-1940-census.s3.amazonaws.com/population-schedules/il/cook-county/ed/103-636/m-t0627-00941-00086.jpg\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "c2d24075bb",
-   "name": "Zygmunt Skibinski",
-   "info": "See the notes for Martha Jakelski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "9f1402f613",
-   "name": "Anna Marie Jakelski",
-   "info": "Anna was Fabian and Mary's daughter, born about 1898 (July 3; records differ on the year), died April 7, 1981. John was born June 29, 1901 (or 1900) in \"Lamber\", Austria. A family profile gives their marriage as November 16, 1919. They lived at 115 Union Street, Michigan City.\n\nSources\n[21] 1900 census • three daughters: https://archive.org/details/12thcensusofpopu384unit/page/n456/mode/1up\n[188] Anna’s parents • 1981: https://www.wikitree.com/wiki/Jakielski-1#Sources\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/\n[191] John’s contact was Fabian • 1942: https://catalog.archives.gov/id/705414704?objectId=705420116\n[193] John and Anna • 1940: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/laporte-county/ed/46-24/m-t0627-01069-00734.jpg\n[194] John and Anna • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186015%2F43290879-Indiana-186015-0002.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "36e6f7ff1b",
-   "name": "John Joseph Wildhart",
-   "info": "See the notes for Anna Marie Jakelski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "167c87ba84",
-   "name": "Edward Frank Jakelski",
-   "info": "Edward was Fabian and Mary's youngest child, born September 1912. A newspaper notice for him ran August 7, 1980.\n\nSources\n[16] 1920 Soundex • Julius and Edward: https://archive.org/details/soundex1920in101/page/n2605/mode/1up\n[19] Edward Frank Jakelski • 1940: https://catalog.archives.gov/id/704450256?objectId=704454521\n[30] Michigan City obituary index: https://www.mclib.org/explore-topics/genealogy/\n[39] 1950 census • Edward and Margaret: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186025%2F43290879-Indiana-186025-0008.jpg/full/full/0/default.jpg\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "0728749b38",
-   "name": "Margaret Pearl Peo",
-   "info": "Recorded as a sibling of Carl W. Peo. The parents shown are Carl’s; the records do not say whether they share both.\n\nSee the notes for Edward Frank Jakelski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "701e4e89bd",
-   "name": "Helen Jakelski",
-   "info": "Born 1900. Traced from 1900 to 1920.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[21] 1900 census • three daughters: https://archive.org/details/12thcensusofpopu384unit/page/n456/mode/1up",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "6a9d73dd5d",
-   "name": "Nettie Jakelski",
-   "info": "Born c. 1903. Called Netta in the 1922 certificate index. She may be Arnetta Janiak of South Bend, but no document has settled it.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[24] 1922 certificate receipt • index: https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00259&WORK_RECORD_ID=307\n[208] The name Arnetta V. “Nettie”: https://www.ancestry.com/search/categories/42?name=_Jakelski",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "ea06bb8bc8",
-   "name": "Stanley Leo Jakelski",
-   "info": "1906–1961.\n\nSources\n[18] Stanley Leo Jakelski • 1940: https://catalog.archives.gov/id/704450256?objectId=704454533\n[31] Stanley Leo Jakelski • 1961: https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00204&WORK_RECORD_ID=3403",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5caa14e82d",
-   "name": "Walter Jakelski",
-   "info": "Born c. 1908. Walter John Jakielski of Joliet, Illinois (born June 26, 1908 in Michigan City) is a strong candidate for the same man. The families are kept separate until a record names his parents.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[43] Walter John Jakielski • draft card: https://catalog.archives.gov/id/696930837?objectId=696931046",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "f641b10efe",
-   "name": "Edward Henry Skibinski",
-   "info": "Son of Martha and Zygmunt. Two months old in the 1920 census; born in Michigan City.\n\nSources\n[76] Edward • grandchild, line 11: https://archive.org/details/soundex1920in178/page/n1617/mode/1up\n[79] Edward Henry • registration: https://catalog.archives.gov/id/699138905?objectId=699139077\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "727efcb1be",
-   "name": "Esther M. Skibinski",
-   "info": "See the notes for Edward Henry Skibinski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "12b835156a",
-   "name": "Jerome Frank Skibinski",
-   "info": "Son of Martha and Zygmunt, born October 23, 1923. Also recorded as Harold.\n\nSources\n[80] Jerome Frank • registration: https://catalog.archives.gov/id/699138905?objectId=699139112\n[81] Harold and Jerome • cross-reference: https://catalog.archives.gov/id/699138905?objectId=699139099\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "82adc3b60d",
-   "name": "Alice H. Skibinski",
-   "info": "See the notes for Jerome Frank Skibinski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "803d3be719",
-   "name": "Eugene Skibinski",
-   "info": "Son of Martha and Zygmunt. Born c. 1931.\n\nSources\n[78] 1940 • Martha and four sons: https://nara-1940-census.s3.amazonaws.com/population-schedules/il/cook-county/ed/103-636/m-t0627-00941-00086.jpg\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "81fa3d1949",
-   "name": "John Skibinski",
-   "info": "Son of Martha and Zygmunt. Born c. 1933.\n\nSources\n[78] 1940 • Martha and four sons: https://nara-1940-census.s3.amazonaws.com/population-schedules/il/cook-county/ed/103-636/m-t0627-00941-00086.jpg\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "1c2c7489a6",
-   "name": "James E. Skibinski",
-   "info": "Son of Edward Henry Skibinski, listed in the 1950 census.\n\nSources\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "82e000a1bf",
-   "name": "Barbara Jakelski",
-   "info": "Edward's daughter, listed in the 1950 census.\n\nSources\n[39] 1950 census • Edward and Margaret: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186025%2F43290879-Indiana-186025-0008.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "b7c5903755",
-   "name": "Carl W. Peo",
-   "info": "Carl's 2015 obituary names Margaret Jakelski as his sister.\n\nSources\n[207] Carl W. Peo • 2015: https://www.otthaverstock.com/obituary/Carl-Peo/services",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "c200cf3095",
-   "name": "Marian H. Peters",
-   "info": "See the notes for Carl W. Peo.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "187548ea63",
-   "name": "Clarence Peo",
-   "info": "Recorded as a sibling of Carl W. Peo. The parents shown are Carl’s; the records do not say whether they share both.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "3c91d6283d",
-   "name": "Edward Peo",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "2fc1525544",
-   "name": "Mary Niesopodziany",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "7c4af30e4a",
-   "name": "Joseph James Wildhart",
-   "info": "Joseph was Anna and John's son. The couple married in South Bend on December 27, 1941.\n\nSources\n[193] John and Anna • 1940: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/laporte-county/ed/46-24/m-t0627-01069-00734.jpg\n[196] Joseph James Wildhart • draft: https://catalog.archives.gov/id/705414704?objectId=705420124\n[200] Joseph and Lois • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186044%2F43290879-Indiana-186044-0015.jpg/full/full/0/default.jpg\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a16080f41f",
-   "name": "Lois L. Hoffman",
-   "info": "See the notes for Joseph James Wildhart.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "b4268b2ea5",
-   "name": "Harry Howard Wildhart",
-   "info": "Harry was Anna and John's son, born May 27, 1923, died April 24, 1984. The couple married April 27, 1946.\n\nSources\n[195] Harry Howard Wildhart • draft: https://catalog.archives.gov/id/705414704?objectId=705420120\n[198] Harry’s parents • 1984: https://www.wikitree.com/wiki/Wildhart-3#Sources\n[203] Harry and Luella • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186031%2F43290879-Indiana-186031-0011.jpg/full/full/0/default.jpg\n[204] Wildhart and McGary • 1946: https://sbags.org/maps-and-databases/marriage-databases-index/",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5f98679333",
-   "name": "Luella June McGary",
-   "info": "See the notes for Harry Howard Wildhart.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "98185e833e",
-   "name": "John M. Wildhart",
-   "info": "John was Anna and John's son. The couple married October 3, 1953 at St. Patrick's in Chesterton.\n\nSources\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/\n[194] John and Anna • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186015%2F43290879-Indiana-186015-0002.jpg/full/full/0/default.jpg\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "8199c764e7",
-   "name": "Janice G. Nelson",
-   "info": "See the notes for John M. Wildhart.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "cbe6462924",
-   "name": "Alice J. Wildhart",
-   "info": "Daughter of Anna and John. Born c. 1925.\n\nSources\n[193] John and Anna • 1940: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/laporte-county/ed/46-24/m-t0627-01069-00734.jpg\n[194] John and Anna • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186015%2F43290879-Indiana-186015-0002.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "2340c0dbfd",
-   "name": "Michael Wildhart",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "8e4c911159",
-   "name": "Anna Prociou",
-   "info": "Also recorded as Johanna Prociow.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "1d24b01a85",
-   "name": "Randal Joseph Wildhart",
-   "info": "Son of Joseph and Lois. His notice names two daughters, two stepsons and four grandchildren.\n\nSources\n[200] Joseph and Lois • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186044%2F43290879-Indiana-186044-0015.jpg/full/full/0/default.jpg\n[202] Randal Joseph Wildhart • 2024: https://www.echovita.com/us/obituaries/in/la-porte/randal-wildhart-18312941",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "cef1ba1437",
-   "name": "Bozena",
-   "info": "See the notes for Randal Joseph Wildhart.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "7c4c9ba820",
-   "name": "Dennis Wildhart",
-   "info": "Son of Joseph and Lois.\n\nSources\n[200] Joseph and Lois • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186044%2F43290879-Indiana-186044-0015.jpg/full/full/0/default.jpg\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "aeab9903ed",
-   "name": "Sheila Ritchie",
-   "info": "See the notes for Dennis Wildhart.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "2dbf3c8c5c",
-   "name": "Michael Wildhart",
-   "info": "Son of Joseph and Lois. Aged 1 in the 1950 census.\n\nSources\n[200] Joseph and Lois • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186044%2F43290879-Indiana-186044-0015.jpg/full/full/0/default.jpg\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "71dd0826e2",
-   "name": "James Wildhart",
-   "info": "Son of Joseph and Lois, named in Lois's obituary.\n\nSources\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "0c512bbc8e",
-   "name": "Sharon",
-   "info": "See the notes for James Wildhart.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a0cedda1ab",
-   "name": "Otto Hoffman",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "c87e911bf0",
-   "name": "Emilia Batzel",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "359359f1c5",
-   "name": "Kelly Usmen",
-   "info": "Randal's daughter.\n\nSources\n[202] Randal Joseph Wildhart • 2024: https://www.echovita.com/us/obituaries/in/la-porte/randal-wildhart-18312941",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a4d732916f",
-   "name": "Karie Venice",
-   "info": "Karie is Randal's daughter.\n\nSources\n[202] Randal Joseph Wildhart • 2024: https://www.echovita.com/us/obituaries/in/la-porte/randal-wildhart-18312941",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "4d66301221",
-   "name": "James Venice",
-   "info": "See the notes for Karie Venice.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "edf0a60109",
-   "name": "Martin Slusarczyk",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "6accfee593",
-   "name": "Luke Slusarczyk",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "56d21fc16c",
-   "name": "Ian Wright",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "67ce5e909f",
-   "name": "James Venice",
-   "info": "Randal's grandchild. Listed separately from the James Venice named with Karie.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "8e68cf04ca",
-   "name": "Zaane Usmen",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "1388e51186",
-   "name": "Marika Slusarczyk",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "f47c228e36",
-   "name": "One of Randal’s children (name not recorded)",
-   "info": "The records list Randal Joseph Wildhart’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "781ea0b9dd",
-   "name": "Sandra J. Wildhart",
-   "info": "Daughter of Harry and Luella. Aged 3 in the 1950 census.\n\nSources\n[203] Harry and Luella • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186031%2F43290879-Indiana-186031-0011.jpg/full/full/0/default.jpg",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "222cc82043",
-   "name": "Harry Howard Wildhart (1948–1970)",
-   "info": "Son of Harry and Luella.\n\nSources\n[203] Harry and Luella • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186031%2F43290879-Indiana-186031-0011.jpg/full/full/0/default.jpg\n[205] Harry H. Wildhart Jr. • 1948–1970: https://www.ancientfaces.com/person/harry-howard-wildhart-birth-1948-death-1970/37438575",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "6b8484c354",
-   "name": "Becky Wildhart",
-   "info": "Daughter of John M. and Janice.\n\nSources\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "1aca213a72",
-   "name": "John Tiedeman",
-   "info": "See the notes for Becky Wildhart.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5beb604847",
-   "name": "Mary Wildhart",
-   "info": "Daughter of John M. and Janice.\n\nSources\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "cbec6aa3cc",
-   "name": "Tom Bryant",
-   "info": "See the notes for Mary Wildhart.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "4334b89833",
-   "name": "Elizabeth Wildhart",
-   "info": "Daughter of John M. and Janice.\n\nSources\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "2c59081830",
-   "name": "Clarence Emil Nelson",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "fb603a2065",
-   "name": "Dorothy DuMont",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "83ec143cca",
-   "name": "Jonathon",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "adb81a87d1",
-   "name": "Kathryn",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "d8c450c0af",
-   "name": "Abbey",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "ef20c9412d",
-   "name": "Clare",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "840239e336",
-   "name": "Meredith",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "ed7f59f0a9",
-   "name": "Ian",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "754991f39a",
-   "name": "One of Janice’s children (name not recorded)",
-   "info": "The records list Janice G. Nelson’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "ceb47834e1",
-   "name": "Andrew",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "dcc5fd0cd1",
-   "name": "Charlotte",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "36252c54d9",
-   "name": "Robert",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "b1258c797a",
-   "name": "Emily",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "3fbc9ea7e6",
-   "name": "Julia",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "054cca336f",
-   "name": "One of Janice’s grandchildren (name not recorded)",
-   "info": "The records list Janice G. Nelson’s great-grandchildren without saying which of the grandchildren is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "40152ace6f",
-   "name": "Nancy Marie Jakelski",
-   "info": "Nancy 1939–2023. Married in Michigan City on September 1, 1962.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1\n[98] Nancy Marie Jakelski Borth: https://peoplelegacy.com/nancy_marie_jakelski_borth-5s5P4T1\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "3436a86d25",
-   "name": "Richard E. Borth",
-   "info": "See the notes for Nancy Marie Jakelski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "e8040cbb6c",
-   "name": "Richard Joseph Jakelski",
-   "info": "Richard 1950–2026. Married 1974.\n\nSources\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "4dda328cde",
-   "name": "Mary Alice Hall",
-   "info": "See the notes for Richard Joseph Jakelski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "c83698eeac",
-   "name": "Jerome J. Jakelski",
-   "info": "Married 1962. Jerome died before Nancy (2023).\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5232568baf",
-   "name": "Mary E. Ewing",
-   "info": "See the notes for Jerome J. Jakelski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "c2f2c3b7c7",
-   "name": "Phil Borth",
-   "info": "Son of Nancy and Richard.\n\nSources\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "3e3211cfc9",
-   "name": "Kellie",
-   "info": "See the notes for Phil Borth.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "3bf03596b9",
-   "name": "Tim Borth",
-   "info": "Son of Nancy and Richard.\n\nSources\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a0e1167cc5",
-   "name": "Linda Piazza",
-   "info": "See the notes for Tim Borth.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "f8549aa51d",
-   "name": "Greg Borth",
-   "info": "Son of Nancy and Richard.\n\nSources\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a6f6dd1923",
-   "name": "Jill",
-   "info": "See the notes for Greg Borth.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5cfbfc4ba3",
-   "name": "Max Borth",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "f9e5a90d3f",
-   "name": "Luke Borth",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "1e2c907dec",
-   "name": "Mollie Borth",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "7513e48ad3",
-   "name": "Zach Borth",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "016cdb7e85",
-   "name": "Alyssa Kussow",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "f77b4840a5",
-   "name": "Jimmy Kussow",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "636711c10e",
-   "name": "Austin Borth",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "8cd06d3cf0",
-   "name": "Evan Borth",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "4dbf405ec8",
-   "name": "One of Nancy’s children (name not recorded)",
-   "info": "The records list Nancy Marie Jakelski’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "6b6f3a8a90",
-   "name": "Sadie",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a8149cea70",
-   "name": "One of Nancy’s grandchildren (name not recorded)",
-   "info": "The records list Nancy Marie Jakelski’s great-grandchildren without saying which of the grandchildren is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "7749f7fc72",
-   "name": "Lisa Jakelski",
-   "info": "Richard Joseph's child.\n\nSources\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "9b9e7c1105",
-   "name": "Steven Yi",
-   "info": "See the notes for Lisa Jakelski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "0824f8c857",
-   "name": "Sarah Jakelski",
-   "info": "Richard Joseph's child.\n\nSources\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "262553b39f",
-   "name": "Richard Jakelski",
-   "info": "Richard Joseph's child.\n\nSources\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "3a900db115",
-   "name": "Matthew F. Bankowski",
-   "info": "Matthew 1919–2003.\n\nSources\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "bd1db4fd9a",
-   "name": "Martha Pizarek",
-   "info": "See the notes for Matthew F. Bankowski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a4b97389b8",
-   "name": "Michael Bankowski",
-   "info": "Matthew F.'s son.\n\nSources\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "7d6709a394",
-   "name": "Lou Ann",
-   "info": "See the notes for Michael Bankowski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "dde4d7b9a9",
-   "name": "Matthew Bankowski",
-   "info": "Matthew F.'s son.\n\nSources\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "98a18a9ac1",
-   "name": "Denise",
-   "info": "See the notes for Matthew Bankowski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "32699ad9d8",
-   "name": "Heather Bankowski",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "4d88e92e60",
-   "name": "Tom Bankowski",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "8cae2a1399",
-   "name": "Katie Bankowski",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "ac4a1d2dd2",
-   "name": "One of Matthew’s children (name not recorded)",
-   "info": "The records list Matthew F. Bankowski’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "a9acf38e5f",
-   "name": "Ignatz F. Zawacki",
-   "info": "Born 1886. The city directories suggest he also went by Fred.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[56] Ignatz F. Zawacki • 1942: https://catalog.archives.gov/id/380788272?objectId=380789148",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "591db26101",
-   "name": "Leo Zawacki",
-   "info": "Born December 1888 in Poland.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[84] 1902 • Leo at 2202 Buffalo: https://archive.org/details/polklaporteindia00polk/page/n373/mode/1up",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "57e50f5d47",
-   "name": "John A. Zawacki",
-   "info": "John 1891–1959. Helen T. 1891–1972.\n\nSources\n[57] John A. Zawacki • 1942: https://catalog.archives.gov/id/380788272?objectId=380789150\n[94] John A. Zawacki • 1891–1959: https://peoplelegacy.com/john_a_zawacki-2S7o211\n[95] Helen T. Zawacki • 1891–1972: https://peoplelegacy.com/helen_t_zawacki-3H7o211",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "8d0c4cb25a",
-   "name": "Helen T. Zawacki",
-   "info": "See the notes for John A. Zawacki.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "86181b4225",
-   "name": "Stephen Zawacki",
-   "info": "Stephen John Zawacki. His draft records give Chicago as his birthplace.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[59] Stephen John Zawacki • 1942: https://catalog.archives.gov/id/380788272?objectId=380789154\n[106] Stephen John Zawacki • WWI: https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00306&WORK_RECORD_ID=134930",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "2dfc39b795",
-   "name": "Stanley Alexander Zawacki",
-   "info": "Stanley 1897–1959. Helen L. 1902–1997.\n\nSources\n[58] Stanley Alexander Zawacki • 1942: https://catalog.archives.gov/id/380788272?objectId=380789152\n[96] Stanley A. Zawacki • 1897–1959: https://peoplelegacy.com/stanley_a_zawacki-3k7o211\n[97] Helen L. Zawacki • 1902–1997: https://peoplelegacy.com/helen_l_zawacki-7x6o211",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "2d737f162e",
-   "name": "Helen L. Zawacki",
-   "info": "See the notes for Stanley Alexander Zawacki.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "1393fe45a9",
-   "name": "Theresa Zawacki",
-   "info": "Living with Frank and Mary in 1920.\n\nSources\n[33] 1920 Soundex • Zawacki family: https://archive.org/details/soundex1920in229/page/n2831/mode/1up",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "417ada656d",
-   "name": "Lorraine Ann Kuskowski",
-   "info": "Helen Zawacki's daughter. Jerome was known as \"Lefty\". They were the parents of Lori Mitchell.\n\nSources\n[4] Helen Kuskowski • 1898–1973: https://www.ancestry.se/search/collections/60525/records/107041269?pid=&queryId=c1be56fc-215c-47cf-902b-ad8b6f85ebff&tid=\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "8c6848031d",
-   "name": "Jerome Jarka",
-   "info": "See the notes for Lorraine Ann Kuskowski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a28aaf3db9",
-   "name": "Gloria Kuskowski",
-   "info": "Gloria Wilson, 1934–2016. Daughter of Helen Zawacki and William Kuskowski.\n\nSources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5976d5177d",
-   "name": "Jack Wilson",
-   "info": "See the notes for Gloria Kuskowski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "b49297bc61",
-   "name": "Leona Bankowski",
-   "info": "1925–1989. The marriage comes from an Ancestry member tree and is provisional.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[9] Leona Bankowski • 1925–1989: https://www.ancestry.com/genealogy/records/leona-marian-bankowski-24-10ykc60",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "e3aa866036",
-   "name": "Roman S. Sobecki",
-   "info": "See the notes for Leona Bankowski.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "426147c50b",
-   "name": "Adeline Williams",
-   "info": "Named as a sister in Matthew Bankowski's obituary.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "7610bb2630",
-   "name": "Dan Williams",
-   "info": "See the notes for Adeline Williams.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "0e7e0d6ab3",
-   "name": "William Kuskowski",
-   "info": "Named as Gloria's father in her obituary.\n\nSources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "115c9bf20d",
-   "name": "Lori Mitchell",
-   "info": "1961–2022. Daughter of Lorraine and Jerome.\n\nSources\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "1175978f9a",
-   "name": "Charmian Kalk",
-   "info": "Recorded as a sibling of Lori Mitchell. The parents shown are Lori’s; the records do not say whether they share both.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "6b745e2458",
-   "name": "Melony Jarka",
-   "info": "Recorded as a sibling of Lori Mitchell. The parents shown are Lori’s; the records do not say whether they share both.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "eb735ed6e5",
-   "name": "Kerry Jarka",
-   "info": "Recorded as a sibling of Lori Mitchell. The parents shown are Lori’s; the records do not say whether they share both.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "e75453ac05",
-   "name": "Bethany Flores",
-   "info": "Lori's daughter.\n\nSources\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "eaa24e2944",
-   "name": "Felix Flores",
-   "info": "See the notes for Bethany Flores.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "f57bb36e5c",
-   "name": "Jessica Jarka",
-   "info": "Lori's daughter.\n\nSources\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "250059aa43",
-   "name": "Kensley",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5857d82bd5",
-   "name": "Bella",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5d2ebfb68b",
-   "name": "One of Lori’s children (name not recorded)",
-   "info": "The records list Lori Mitchell’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "b9d33b1d4b",
-   "name": "Bruce Wilson",
-   "info": "Gloria's son.\n\nSources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "148adaffca",
-   "name": "Cindy",
-   "info": "See the notes for Bruce Wilson.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "3913608cc9",
-   "name": "Steven Wilson",
-   "info": "Gloria's son.\n\nSources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "982d42b49e",
-   "name": "Jack Wilson",
-   "info": "Gloria's grandchild, who shares a name with her husband.",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "b902cdc33b",
-   "name": "Chelsey Manion",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "227c93b5e4",
-   "name": "Michael Manion",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "02ff9bf2ea",
-   "name": "Ethan Rebac",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "e5e21aee1f",
-   "name": "Adrienne",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "a9821d13b3",
-   "name": "One of Gloria’s children (name not recorded)",
-   "info": "The records list Gloria Kuskowski’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "928f68c8af",
-   "name": "Milly Manion",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "5a54e4b553",
-   "name": "Piper Rebac",
-   "info": "",
-   "color": "#7fa3c7"
-  },
-  {
-   "id": "611bd69aaf",
-   "name": "One of Gloria’s grandchildren (name not recorded)",
-   "info": "The records list Gloria Kuskowski’s great-grandchildren without saying which of the grandchildren is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "27ff0d146a",
-   "name": "Anna Christiansen",
-   "info": "Born 1884. Taught school in 1910.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "512fd2cd14",
-   "name": "Louis Christiansen",
-   "info": "Born 1886.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "d9636ef0a9",
-   "name": "Emma Christiansen",
-   "info": "Born 1888. Living in San Francisco in 1916.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "157e5607a9",
-   "name": "Melius Christiansen",
-   "info": "Born 1890.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "fabdcd4849",
-   "name": "Frank Christiansen",
-   "info": "Born 1892.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "c3b2dc26c9",
-   "name": "Fred Christiansen",
-   "info": "Born 1894.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "62aef9c02c",
-   "name": "Melvin Christiansen",
-   "info": "Born 1898.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "b833a40c41",
-   "name": "Morris Christiansen",
-   "info": "Born 1900. Called Monroe in his father's death notice.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "3cae4c25a5",
-   "name": "Bertha Hovind",
-   "info": "Living in Bisbee, Arizona in 1913.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "312a856a8f",
-   "name": "Marie Olson",
-   "info": "Living in Norway in 1913.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "007bcb4b19",
-   "name": "E. A. Hanson",
-   "info": "Living in Borup, Minnesota in 1913.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "3c4808cd57",
-   "name": "Julius Hanson",
-   "info": "Living in Borup, Minnesota in 1913.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "388035407e",
-   "name": "Betty Christiansen",
-   "info": "Born c. 1923 in Wisconsin.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "fbdfa871ba",
-   "name": "Elmer Christiansen",
-   "info": "Born January 28, 1924. His draft registration says South Chicago, Illinois.\n\nSources\n[118] Elmer Christianson • registration: https://catalog.archives.gov/id/703774604?objectId=703774652",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "7daf1e2cf3",
-   "name": "Dorothy Christiansen",
-   "info": "Born c. 1929.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "9f2786b11a",
-   "name": "Robert Christiansen",
-   "info": "Born c. 1931.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "ecebf27e08",
-   "name": "Jean Christiansen",
-   "info": "Born c. 1933.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "4928722894",
-   "name": "Patricia Christiansen",
-   "info": "Born c. 1937.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "e70ad75202",
-   "name": "Cheryl Davis",
-   "info": "Cheryl is Ruth Becker's daughter. Joseph is known as Joe.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "193e81de84",
-   "name": "Joseph Davis",
-   "info": "See the notes for Cheryl Davis.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "389fd9282a",
-   "name": "Jennifer Soper",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "627fbfa415",
-   "name": "James Soper",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "5b523e340b",
-   "name": "Alyssa Stephen",
-   "info": "The Davis notice spells the surname Steven.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "f84b9f1ae7",
-   "name": "Rob Stephen",
-   "info": "See the notes for Alyssa Stephen.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "d1d37ee7bc",
-   "name": "Kathleen Lynn",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "89254d8d28",
-   "name": "John Lynn",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "647dd56700",
-   "name": "One of Ruth’s children (name not recorded)",
-   "info": "The records list Ruth Becker’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "a73a206c81",
-   "name": "Joshua McCarty",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "f068b36859",
-   "name": "Zachary Flores",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "031d61bccc",
-   "name": "Jeffery Soper",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "1d01b057bd",
-   "name": "Isabel Flores",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "ff2a89d667",
-   "name": "Lily Farmer",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "d3885d4719",
-   "name": "Justin Soper",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "c37cd9a66c",
-   "name": "Cassidy Farmer",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "fc2ce3fecd",
-   "name": "Chevelle Stephen",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "92e506d93b",
-   "name": "One of Ruth’s grandchildren (name not recorded)",
-   "info": "The records list Ruth Becker’s great-grandchildren without saying which of the grandchildren is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "57861dd00d",
-   "name": "Mary Lucille Beckman",
-   "info": "Joseph Davis's mother and her husband. Her 2018 notice also lists Jennifer Soper, Alyssa Stephen and Kathleen Lynn as step-grandchildren.\n\nSources\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "ff005e6bff",
-   "name": "Jerome F. Davis",
-   "info": "See the notes for Mary Lucille Beckman.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "95e01eb78d",
-   "name": "Loretta Davis McKinstry",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "4b07a691b9",
-   "name": "Wayne McKinstry",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "6f5bd7b959",
-   "name": "Julie Olthoff",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "f58e476305",
-   "name": "Ron Olthoff",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "3b6512e5ed",
-   "name": "Audrey Worthington",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "bf60ab30bf",
-   "name": "Philip Davis",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "f4d376f350",
-   "name": "Lorna",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "fd7a88dd63",
-   "name": "Teresa McGinley",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "cd2ef991b2",
-   "name": "Frank McGinley",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "89ff1c5cc3",
-   "name": "Pauline Dravet",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "cc3e048044",
-   "name": "Jim Dravet",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "543044abae",
-   "name": "Gregory Mikels",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "6b7f501b03",
-   "name": "Demi",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "a35a458308",
-   "name": "Alan Worthington",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "74712ae046",
-   "name": "Colleen Scholes",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "ffdd00225e",
-   "name": "Brandon Scholes",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "a302c56c02",
-   "name": "Carla Edmiston",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "879c2265d4",
-   "name": "Jesse Edmiston",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "7c8454da81",
-   "name": "Sarah Davis Reitinger",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "fbfe3d1bfc",
-   "name": "Jon Reitinger",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "2de3751809",
-   "name": "Michael Davis",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "633d1667c4",
-   "name": "Kathleen Davis",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "9bcc6667bb",
-   "name": "Eric McGinley",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "51677bb90e",
-   "name": "Karrigan",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "113a123802",
-   "name": "Justine McGinley",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "b9d5064b5a",
-   "name": "One of Mary’s children (name not recorded)",
-   "info": "The records list Mary Lucille Beckman’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "10c544b974",
-   "name": "James P. Beckman",
-   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "ce3fa6b278",
-   "name": "Dorothy Pictor",
-   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "2de1ed0c16",
-   "name": "Catherine Ochs",
-   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "2083c81e72",
-   "name": "Carolyn Anello",
-   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "940f30ef9b",
-   "name": "John Beckman",
-   "info": "Recorded as a sibling of Mary Lucille Beckman. The parents shown are Mary’s; the records do not say whether they share both.",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "7026de2485",
-   "name": "Edward Beckman",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "378ecfa46d",
-   "name": "Sabena Berg",
-   "info": "",
-   "color": "#7dbba5"
-  },
-  {
-   "id": "0539a8bb66",
-   "name": "Elmer B. Mauger",
-   "info": "His obituary names Merrick and Alora Jakelski as grandchildren. It does not say how. See the notes for Merrick Jakelski.\n\n1943–2021.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger",
-   "color": "#c0855a"
-  },
-  {
-   "id": "0c44478122",
-   "name": "Margaret Jakelski",
-   "info": "Elmer B.'s daughter. Probably the Margaret Adlyn Mauger in the 2007 marriage entry with Brian Patrick Jakelski.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
-   "color": "#c0855a"
-  },
-  {
-   "id": "98e54fc83f",
-   "name": "George Friedrich",
-   "info": "See the notes for Margaret Jakelski.",
-   "color": "#c0855a"
-  },
-  {
-   "id": "75d40734f3",
-   "name": "Christopher J. Mauger",
-   "info": "His notice calls Merrick and Alora Jakelski his nephew and niece.\n\n1967–2023. Son of Elmer B. Mauger and Barbara Stedman.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
-   "color": "#c0855a"
-  },
-  {
-   "id": "e6a43d875c",
-   "name": "Nancy Wright",
-   "info": "Elmer B.'s daughter.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
-   "color": "#c0855a"
-  },
-  {
-   "id": "691049c6ae",
-   "name": "Patrick Wright",
-   "info": "See the notes for Nancy Wright.",
-   "color": "#c0855a"
-  },
-  {
-   "id": "0dcdbc23eb",
-   "name": "Barbara Stedman",
-   "info": "Sources\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
-   "color": "#c0855a"
-  },
-  {
-   "id": "53cdb6c949",
-   "name": "Elmer O. Mauger",
-   "info": "",
-   "color": "#c0855a"
-  },
-  {
-   "id": "5e905b57f0",
-   "name": "Margaret McGuire",
-   "info": "",
-   "color": "#c0855a"
-  },
-  {
-   "id": "6d53af2758",
-   "name": "Jeri Brown",
-   "info": "Recorded as a sibling of Elmer B. Mauger. The parents shown are Elmer’s; the records do not say whether they share both.",
-   "color": "#c0855a"
-  },
-  {
-   "id": "e019eab8b0",
-   "name": "Gary Brown",
-   "info": "",
-   "color": "#c0855a"
-  },
-  {
-   "id": "fc34146463",
-   "name": "Peggy Yonker",
-   "info": "Recorded as a sibling of Elmer B. Mauger. The parents shown are Elmer’s; the records do not say whether they share both.",
-   "color": "#c0855a"
-  },
-  {
-   "id": "faace54c11",
-   "name": "Mary Jo Mauger",
-   "info": "Recorded as a sibling of Elmer B. Mauger. The parents shown are Elmer’s; the records do not say whether they share both.",
-   "color": "#c0855a"
-  },
-  {
-   "id": "b658fe43d8",
-   "name": "Alora Jakelski",
-   "info": "Named with Merrick as Elmer B.'s grandchild. Alora's parents, and the exact relationship to Merrick, are not specified.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
-   "color": "#c0855a"
-  },
-  {
-   "id": "10d71c4a6d",
-   "name": "One of Elmer’s children (name not recorded)",
-   "info": "The records list Elmer B. Mauger’s grandchildren without saying which of the children is the parent of each. They may have different parents, and the parent may be someone already in this tree.",
-   "color": "#8f96a3",
-   "group": true
-  },
-  {
-   "id": "231dc141b4",
-   "name": "Carrie’s parents (not recorded)",
-   "info": "The records name Carrie Hanson’s siblings but not their parents.",
-   "color": "#8f96a3"
-  }
- ],
- "edges": [
-  {
-   "type": "parent",
-   "from": "366e4113a4",
-   "to": "31393fd022"
-  },
-  {
-   "type": "parent",
-   "from": "64d27c416c",
-   "to": "31393fd022"
-  },
-  {
-   "type": "parent",
-   "from": "d0daa6c7db",
-   "to": "366e4113a4"
-  },
-  {
-   "type": "parent",
-   "from": "5744fec2f0",
-   "to": "64d27c416c"
-  },
-  {
-   "type": "partner",
-   "from": "d0daa6c7db",
-   "to": "0a59526a6b",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "5744fec2f0",
-   "to": "66212900e8",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "64d27c416c",
-   "to": "bf9cfea988",
-   "label": "Partner"
-  },
-  {
-   "type": "partner",
-   "from": "8a4eff557b",
-   "to": "232d740cb4",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "4c415fa8ea",
-   "to": "184cb72933",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "5b3c68b0cb",
-   "to": "1ef7a8a1eb",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "9a5d49ead6",
-   "to": "8758529f6b",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "693b268187",
-   "to": "c2d24075bb",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "9f1402f613",
-   "to": "36e6f7ff1b",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "167c87ba84",
-   "to": "0728749b38",
-   "label": "Married"
-  },
-  {
-   "type": "parent",
-   "from": "4c415fa8ea",
-   "to": "693b268187"
-  },
-  {
-   "type": "parent",
-   "from": "184cb72933",
-   "to": "693b268187"
-  },
-  {
-   "type": "parent",
-   "from": "4c415fa8ea",
-   "to": "9f1402f613"
-  },
-  {
-   "type": "parent",
-   "from": "184cb72933",
-   "to": "9f1402f613"
-  },
-  {
-   "type": "parent",
-   "from": "4c415fa8ea",
-   "to": "701e4e89bd"
-  },
-  {
-   "type": "parent",
-   "from": "184cb72933",
-   "to": "701e4e89bd"
-  },
-  {
-   "type": "parent",
-   "from": "4c415fa8ea",
-   "to": "6a9d73dd5d"
-  },
-  {
-   "type": "parent",
-   "from": "184cb72933",
-   "to": "6a9d73dd5d"
-  },
-  {
-   "type": "parent",
-   "from": "4c415fa8ea",
-   "to": "ea06bb8bc8"
-  },
-  {
-   "type": "parent",
-   "from": "184cb72933",
-   "to": "ea06bb8bc8"
-  },
-  {
-   "type": "parent",
-   "from": "4c415fa8ea",
-   "to": "5caa14e82d"
-  },
-  {
-   "type": "parent",
-   "from": "184cb72933",
-   "to": "5caa14e82d"
-  },
-  {
-   "type": "parent",
-   "from": "4c415fa8ea",
-   "to": "8a4eff557b"
-  },
-  {
-   "type": "parent",
-   "from": "184cb72933",
-   "to": "8a4eff557b"
-  },
-  {
-   "type": "parent",
-   "from": "4c415fa8ea",
-   "to": "167c87ba84"
-  },
-  {
-   "type": "parent",
-   "from": "184cb72933",
-   "to": "167c87ba84"
-  },
-  {
-   "type": "partner",
-   "from": "f641b10efe",
-   "to": "727efcb1be",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "12b835156a",
-   "to": "82adc3b60d",
-   "label": "Married"
-  },
-  {
-   "type": "parent",
-   "from": "693b268187",
-   "to": "f641b10efe"
-  },
-  {
-   "type": "parent",
-   "from": "c2d24075bb",
-   "to": "f641b10efe"
-  },
-  {
-   "type": "parent",
-   "from": "693b268187",
-   "to": "12b835156a"
-  },
-  {
-   "type": "parent",
-   "from": "c2d24075bb",
-   "to": "12b835156a"
-  },
-  {
-   "type": "parent",
-   "from": "693b268187",
-   "to": "803d3be719"
-  },
-  {
-   "type": "parent",
-   "from": "c2d24075bb",
-   "to": "803d3be719"
-  },
-  {
-   "type": "parent",
-   "from": "693b268187",
-   "to": "81fa3d1949"
-  },
-  {
-   "type": "parent",
-   "from": "c2d24075bb",
-   "to": "81fa3d1949"
-  },
-  {
-   "type": "parent",
-   "from": "f641b10efe",
-   "to": "1c2c7489a6"
-  },
-  {
-   "type": "parent",
-   "from": "167c87ba84",
-   "to": "82e000a1bf"
-  },
-  {
-   "type": "partner",
-   "from": "b7c5903755",
-   "to": "c200cf3095",
-   "label": "Married"
-  },
-  {
-   "type": "parent",
-   "from": "3c91d6283d",
-   "to": "b7c5903755"
-  },
-  {
-   "type": "parent",
-   "from": "2fc1525544",
-   "to": "b7c5903755"
-  },
-  {
-   "type": "partner",
-   "from": "7c4af30e4a",
-   "to": "a16080f41f",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "b4268b2ea5",
-   "to": "5f98679333",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "98185e833e",
-   "to": "8199c764e7",
-   "label": "Married"
-  },
-  {
-   "type": "parent",
-   "from": "9f1402f613",
-   "to": "7c4af30e4a"
-  },
-  {
-   "type": "parent",
-   "from": "36e6f7ff1b",
-   "to": "7c4af30e4a"
-  },
-  {
-   "type": "parent",
-   "from": "9f1402f613",
-   "to": "b4268b2ea5"
-  },
-  {
-   "type": "parent",
-   "from": "36e6f7ff1b",
-   "to": "b4268b2ea5"
-  },
-  {
-   "type": "parent",
-   "from": "9f1402f613",
-   "to": "cbe6462924"
-  },
-  {
-   "type": "parent",
-   "from": "36e6f7ff1b",
-   "to": "cbe6462924"
-  },
-  {
-   "type": "parent",
-   "from": "9f1402f613",
-   "to": "98185e833e"
-  },
-  {
-   "type": "parent",
-   "from": "36e6f7ff1b",
-   "to": "98185e833e"
-  },
-  {
-   "type": "parent",
-   "from": "2340c0dbfd",
-   "to": "36e6f7ff1b"
-  },
-  {
-   "type": "parent",
-   "from": "8e4c911159",
-   "to": "36e6f7ff1b"
-  },
-  {
-   "type": "partner",
-   "from": "1d24b01a85",
-   "to": "cef1ba1437",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "7c4c9ba820",
-   "to": "aeab9903ed",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "71dd0826e2",
-   "to": "0c512bbc8e",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "7c4af30e4a",
-   "to": "7c4c9ba820"
-  },
-  {
-   "type": "parent",
-   "from": "a16080f41f",
-   "to": "7c4c9ba820"
-  },
-  {
-   "type": "parent",
-   "from": "7c4af30e4a",
-   "to": "1d24b01a85"
-  },
-  {
-   "type": "parent",
-   "from": "a16080f41f",
-   "to": "1d24b01a85"
-  },
-  {
-   "type": "parent",
-   "from": "7c4af30e4a",
-   "to": "2dbf3c8c5c"
-  },
-  {
-   "type": "parent",
-   "from": "a16080f41f",
-   "to": "2dbf3c8c5c"
-  },
-  {
-   "type": "parent",
-   "from": "7c4af30e4a",
-   "to": "71dd0826e2"
-  },
-  {
-   "type": "parent",
-   "from": "a16080f41f",
-   "to": "71dd0826e2"
-  },
-  {
-   "type": "parent",
-   "from": "a0cedda1ab",
-   "to": "a16080f41f"
-  },
-  {
-   "type": "parent",
-   "from": "c87e911bf0",
-   "to": "a16080f41f"
-  },
-  {
-   "type": "partner",
-   "from": "a4d732916f",
-   "to": "4d66301221",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "1d24b01a85",
-   "to": "359359f1c5"
-  },
-  {
-   "type": "parent",
-   "from": "1d24b01a85",
-   "to": "a4d732916f"
-  },
-  {
-   "type": "parent",
-   "from": "1d24b01a85",
-   "to": "edf0a60109",
-   "label": "Step"
-  },
-  {
-   "type": "parent",
-   "from": "1d24b01a85",
-   "to": "6accfee593",
-   "label": "Step"
-  },
-  {
-   "type": "parent",
-   "from": "1d24b01a85",
-   "to": "f47c228e36"
-  },
-  {
-   "type": "parent",
-   "from": "f47c228e36",
-   "to": "56d21fc16c"
-  },
-  {
-   "type": "parent",
-   "from": "f47c228e36",
-   "to": "67ce5e909f"
-  },
-  {
-   "type": "parent",
-   "from": "f47c228e36",
-   "to": "8e68cf04ca"
-  },
-  {
-   "type": "parent",
-   "from": "f47c228e36",
-   "to": "1388e51186"
-  },
-  {
-   "type": "parent",
-   "from": "b4268b2ea5",
-   "to": "781ea0b9dd"
-  },
-  {
-   "type": "parent",
-   "from": "5f98679333",
-   "to": "781ea0b9dd"
-  },
-  {
-   "type": "parent",
-   "from": "b4268b2ea5",
-   "to": "222cc82043"
-  },
-  {
-   "type": "parent",
-   "from": "5f98679333",
-   "to": "222cc82043"
-  },
-  {
-   "type": "partner",
-   "from": "6b8484c354",
-   "to": "1aca213a72",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "5beb604847",
-   "to": "cbec6aa3cc",
-   "label": "Married"
-  },
-  {
-   "type": "parent",
-   "from": "98185e833e",
-   "to": "6b8484c354"
-  },
-  {
-   "type": "parent",
-   "from": "8199c764e7",
-   "to": "6b8484c354"
-  },
-  {
-   "type": "parent",
-   "from": "98185e833e",
-   "to": "5beb604847"
-  },
-  {
-   "type": "parent",
-   "from": "8199c764e7",
-   "to": "5beb604847"
-  },
-  {
-   "type": "parent",
-   "from": "98185e833e",
-   "to": "4334b89833"
-  },
-  {
-   "type": "parent",
-   "from": "8199c764e7",
-   "to": "4334b89833"
-  },
-  {
-   "type": "parent",
-   "from": "2c59081830",
-   "to": "8199c764e7"
-  },
-  {
-   "type": "parent",
-   "from": "fb603a2065",
-   "to": "8199c764e7"
-  },
-  {
-   "type": "parent",
-   "from": "8199c764e7",
-   "to": "754991f39a"
-  },
-  {
-   "type": "parent",
-   "from": "754991f39a",
-   "to": "83ec143cca"
-  },
-  {
-   "type": "parent",
-   "from": "754991f39a",
-   "to": "adb81a87d1"
-  },
-  {
-   "type": "parent",
-   "from": "754991f39a",
-   "to": "d8c450c0af"
-  },
-  {
-   "type": "parent",
-   "from": "754991f39a",
-   "to": "ef20c9412d"
-  },
-  {
-   "type": "parent",
-   "from": "754991f39a",
-   "to": "840239e336"
-  },
-  {
-   "type": "parent",
-   "from": "754991f39a",
-   "to": "ed7f59f0a9"
-  },
-  {
-   "type": "parent",
-   "from": "754991f39a",
-   "to": "054cca336f"
-  },
-  {
-   "type": "parent",
-   "from": "054cca336f",
-   "to": "ceb47834e1"
-  },
-  {
-   "type": "parent",
-   "from": "054cca336f",
-   "to": "dcc5fd0cd1"
-  },
-  {
-   "type": "parent",
-   "from": "054cca336f",
-   "to": "36252c54d9"
-  },
-  {
-   "type": "parent",
-   "from": "054cca336f",
-   "to": "b1258c797a"
-  },
-  {
-   "type": "parent",
-   "from": "054cca336f",
-   "to": "3fbc9ea7e6"
-  },
-  {
-   "type": "partner",
-   "from": "40152ace6f",
-   "to": "3436a86d25",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "e8040cbb6c",
-   "to": "4dda328cde",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "c83698eeac",
-   "to": "5232568baf",
-   "label": "Married"
-  },
-  {
-   "type": "parent",
-   "from": "8a4eff557b",
-   "to": "c83698eeac"
-  },
-  {
-   "type": "parent",
-   "from": "232d740cb4",
-   "to": "c83698eeac"
-  },
-  {
-   "type": "parent",
-   "from": "8a4eff557b",
-   "to": "40152ace6f"
-  },
-  {
-   "type": "parent",
-   "from": "232d740cb4",
-   "to": "40152ace6f"
-  },
-  {
-   "type": "parent",
-   "from": "8a4eff557b",
-   "to": "d0daa6c7db"
-  },
-  {
-   "type": "parent",
-   "from": "232d740cb4",
-   "to": "d0daa6c7db"
-  },
-  {
-   "type": "parent",
-   "from": "8a4eff557b",
-   "to": "e8040cbb6c"
-  },
-  {
-   "type": "parent",
-   "from": "232d740cb4",
-   "to": "e8040cbb6c"
-  },
-  {
-   "type": "partner",
-   "from": "c2f2c3b7c7",
-   "to": "3e3211cfc9",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "3bf03596b9",
-   "to": "a0e1167cc5",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "f8549aa51d",
-   "to": "a6f6dd1923",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "40152ace6f",
-   "to": "c2f2c3b7c7"
-  },
-  {
-   "type": "parent",
-   "from": "3436a86d25",
-   "to": "c2f2c3b7c7"
-  },
-  {
-   "type": "parent",
-   "from": "40152ace6f",
-   "to": "3bf03596b9"
-  },
-  {
-   "type": "parent",
-   "from": "3436a86d25",
-   "to": "3bf03596b9"
-  },
-  {
-   "type": "parent",
-   "from": "40152ace6f",
-   "to": "f8549aa51d"
-  },
-  {
-   "type": "parent",
-   "from": "3436a86d25",
-   "to": "f8549aa51d"
-  },
-  {
-   "type": "partner",
-   "from": "016cdb7e85",
-   "to": "f77b4840a5",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "40152ace6f",
-   "to": "4dbf405ec8"
-  },
-  {
-   "type": "parent",
-   "from": "4dbf405ec8",
-   "to": "5cfbfc4ba3"
-  },
-  {
-   "type": "parent",
-   "from": "4dbf405ec8",
-   "to": "f9e5a90d3f"
-  },
-  {
-   "type": "parent",
-   "from": "4dbf405ec8",
-   "to": "1e2c907dec"
-  },
-  {
-   "type": "parent",
-   "from": "4dbf405ec8",
-   "to": "7513e48ad3"
-  },
-  {
-   "type": "parent",
-   "from": "4dbf405ec8",
-   "to": "016cdb7e85"
-  },
-  {
-   "type": "parent",
-   "from": "4dbf405ec8",
-   "to": "636711c10e"
-  },
-  {
-   "type": "parent",
-   "from": "4dbf405ec8",
-   "to": "8cd06d3cf0"
-  },
-  {
-   "type": "parent",
-   "from": "4dbf405ec8",
-   "to": "a8149cea70"
-  },
-  {
-   "type": "parent",
-   "from": "a8149cea70",
-   "to": "6b6f3a8a90"
-  },
-  {
-   "type": "partner",
-   "from": "7749f7fc72",
-   "to": "9b9e7c1105",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "e8040cbb6c",
-   "to": "7749f7fc72"
-  },
-  {
-   "type": "parent",
-   "from": "e8040cbb6c",
-   "to": "0824f8c857"
-  },
-  {
-   "type": "parent",
-   "from": "e8040cbb6c",
-   "to": "262553b39f"
-  },
-  {
-   "type": "partner",
-   "from": "3a900db115",
-   "to": "bd1db4fd9a",
-   "label": "Married"
-  },
-  {
-   "type": "parent",
-   "from": "3cbd3a7a22",
-   "to": "232d740cb4"
-  },
-  {
-   "type": "parent",
-   "from": "09db194c6c",
-   "to": "232d740cb4"
-  },
-  {
-   "type": "parent",
-   "from": "3cbd3a7a22",
-   "to": "3a900db115"
-  },
-  {
-   "type": "parent",
-   "from": "09db194c6c",
-   "to": "3a900db115"
-  },
-  {
-   "type": "partner",
-   "from": "a4b97389b8",
-   "to": "7d6709a394",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "dde4d7b9a9",
-   "to": "98a18a9ac1",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "3a900db115",
-   "to": "a4b97389b8"
-  },
-  {
-   "type": "parent",
-   "from": "3a900db115",
-   "to": "dde4d7b9a9"
-  },
-  {
-   "type": "parent",
-   "from": "3a900db115",
-   "to": "ac4a1d2dd2"
-  },
-  {
-   "type": "parent",
-   "from": "ac4a1d2dd2",
-   "to": "32699ad9d8"
-  },
-  {
-   "type": "parent",
-   "from": "ac4a1d2dd2",
-   "to": "4d88e92e60"
-  },
-  {
-   "type": "parent",
-   "from": "ac4a1d2dd2",
-   "to": "8cae2a1399"
-  },
-  {
-   "type": "partner",
-   "from": "57e50f5d47",
-   "to": "8d0c4cb25a",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "2dfc39b795",
-   "to": "2d737f162e",
-   "label": "Married"
-  },
-  {
-   "type": "parent",
-   "from": "9a5d49ead6",
-   "to": "a9acf38e5f"
-  },
-  {
-   "type": "parent",
-   "from": "8758529f6b",
-   "to": "a9acf38e5f"
-  },
-  {
-   "type": "parent",
-   "from": "9a5d49ead6",
-   "to": "591db26101"
-  },
-  {
-   "type": "parent",
-   "from": "8758529f6b",
-   "to": "591db26101"
-  },
-  {
-   "type": "parent",
-   "from": "9a5d49ead6",
-   "to": "57e50f5d47"
-  },
-  {
-   "type": "parent",
-   "from": "8758529f6b",
-   "to": "57e50f5d47"
-  },
-  {
-   "type": "parent",
-   "from": "9a5d49ead6",
-   "to": "86181b4225"
-  },
-  {
-   "type": "parent",
-   "from": "8758529f6b",
-   "to": "86181b4225"
-  },
-  {
-   "type": "parent",
-   "from": "9a5d49ead6",
-   "to": "2dfc39b795"
-  },
-  {
-   "type": "parent",
-   "from": "8758529f6b",
-   "to": "2dfc39b795"
-  },
-  {
-   "type": "parent",
-   "from": "9a5d49ead6",
-   "to": "1393fe45a9"
-  },
-  {
-   "type": "parent",
-   "from": "8758529f6b",
-   "to": "1393fe45a9"
-  },
-  {
-   "type": "parent",
-   "from": "9a5d49ead6",
-   "to": "09db194c6c"
-  },
-  {
-   "type": "parent",
-   "from": "8758529f6b",
-   "to": "09db194c6c"
-  },
-  {
-   "type": "partner",
-   "from": "417ada656d",
-   "to": "8c6848031d",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "a28aaf3db9",
-   "to": "5976d5177d",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "b49297bc61",
-   "to": "e3aa866036",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "426147c50b",
-   "to": "7610bb2630",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "09db194c6c",
-   "to": "b49297bc61"
-  },
-  {
-   "type": "parent",
-   "from": "09db194c6c",
-   "to": "426147c50b"
-  },
-  {
-   "type": "parent",
-   "from": "09db194c6c",
-   "to": "417ada656d"
-  },
-  {
-   "type": "parent",
-   "from": "09db194c6c",
-   "to": "a28aaf3db9"
-  },
-  {
-   "type": "parent",
-   "from": "0e7e0d6ab3",
-   "to": "a28aaf3db9"
-  },
-  {
-   "type": "parent",
-   "from": "417ada656d",
-   "to": "115c9bf20d"
-  },
-  {
-   "type": "parent",
-   "from": "8c6848031d",
-   "to": "115c9bf20d"
-  },
-  {
-   "type": "partner",
-   "from": "e75453ac05",
-   "to": "eaa24e2944",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "115c9bf20d",
-   "to": "e75453ac05"
-  },
-  {
-   "type": "parent",
-   "from": "115c9bf20d",
-   "to": "f57bb36e5c"
-  },
-  {
-   "type": "parent",
-   "from": "115c9bf20d",
-   "to": "5d2ebfb68b"
-  },
-  {
-   "type": "parent",
-   "from": "5d2ebfb68b",
-   "to": "250059aa43"
-  },
-  {
-   "type": "parent",
-   "from": "5d2ebfb68b",
-   "to": "5857d82bd5"
-  },
-  {
-   "type": "partner",
-   "from": "b9d33b1d4b",
-   "to": "148adaffca",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "a28aaf3db9",
-   "to": "b9d33b1d4b"
-  },
-  {
-   "type": "parent",
-   "from": "a28aaf3db9",
-   "to": "3913608cc9"
-  },
-  {
-   "type": "partner",
-   "from": "b902cdc33b",
-   "to": "227c93b5e4",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "02ff9bf2ea",
-   "to": "e5e21aee1f",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "a28aaf3db9",
-   "to": "a9821d13b3"
-  },
-  {
-   "type": "parent",
-   "from": "a9821d13b3",
-   "to": "982d42b49e"
-  },
-  {
-   "type": "parent",
-   "from": "a9821d13b3",
-   "to": "b902cdc33b"
-  },
-  {
-   "type": "parent",
-   "from": "a9821d13b3",
-   "to": "02ff9bf2ea"
-  },
-  {
-   "type": "parent",
-   "from": "a9821d13b3",
-   "to": "611bd69aaf"
-  },
-  {
-   "type": "parent",
-   "from": "611bd69aaf",
-   "to": "928f68c8af"
-  },
-  {
-   "type": "parent",
-   "from": "611bd69aaf",
-   "to": "5a54e4b553"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "27ff0d146a"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "27ff0d146a"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "512fd2cd14"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "512fd2cd14"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "d9636ef0a9"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "d9636ef0a9"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "157e5607a9"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "157e5607a9"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "fabdcd4849"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "fabdcd4849"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "c3b2dc26c9"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "c3b2dc26c9"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "62aef9c02c"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "62aef9c02c"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "b833a40c41"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "b833a40c41"
-  },
-  {
-   "type": "parent",
-   "from": "5b3c68b0cb",
-   "to": "f998bcf226"
-  },
-  {
-   "type": "parent",
-   "from": "1ef7a8a1eb",
-   "to": "f998bcf226"
-  },
-  {
-   "type": "parent",
-   "from": "f998bcf226",
-   "to": "388035407e"
-  },
-  {
-   "type": "parent",
-   "from": "81109507f3",
-   "to": "388035407e"
-  },
-  {
-   "type": "parent",
-   "from": "f998bcf226",
-   "to": "fbdfa871ba"
-  },
-  {
-   "type": "parent",
-   "from": "81109507f3",
-   "to": "fbdfa871ba"
-  },
-  {
-   "type": "parent",
-   "from": "f998bcf226",
-   "to": "7daf1e2cf3"
-  },
-  {
-   "type": "parent",
-   "from": "81109507f3",
-   "to": "7daf1e2cf3"
-  },
-  {
-   "type": "parent",
-   "from": "f998bcf226",
-   "to": "9f2786b11a"
-  },
-  {
-   "type": "parent",
-   "from": "81109507f3",
-   "to": "9f2786b11a"
-  },
-  {
-   "type": "parent",
-   "from": "f998bcf226",
-   "to": "ecebf27e08"
-  },
-  {
-   "type": "parent",
-   "from": "81109507f3",
-   "to": "ecebf27e08"
-  },
-  {
-   "type": "parent",
-   "from": "f998bcf226",
-   "to": "4928722894"
-  },
-  {
-   "type": "parent",
-   "from": "81109507f3",
-   "to": "4928722894"
-  },
-  {
-   "type": "parent",
-   "from": "f998bcf226",
-   "to": "5744fec2f0"
-  },
-  {
-   "type": "parent",
-   "from": "81109507f3",
-   "to": "5744fec2f0"
-  },
-  {
-   "type": "partner",
-   "from": "f998bcf226",
-   "to": "81109507f3",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "e70ad75202",
-   "to": "193e81de84",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "5744fec2f0",
-   "to": "e70ad75202"
-  },
-  {
-   "type": "partner",
-   "from": "389fd9282a",
-   "to": "627fbfa415",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "5b523e340b",
-   "to": "f84b9f1ae7",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "d1d37ee7bc",
-   "to": "89254d8d28",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "5744fec2f0",
-   "to": "647dd56700"
-  },
-  {
-   "type": "parent",
-   "from": "647dd56700",
-   "to": "389fd9282a"
-  },
-  {
-   "type": "parent",
-   "from": "647dd56700",
-   "to": "5b523e340b"
-  },
-  {
-   "type": "parent",
-   "from": "647dd56700",
-   "to": "d1d37ee7bc"
-  },
-  {
-   "type": "parent",
-   "from": "647dd56700",
-   "to": "92e506d93b"
-  },
-  {
-   "type": "parent",
-   "from": "92e506d93b",
-   "to": "a73a206c81"
-  },
-  {
-   "type": "parent",
-   "from": "92e506d93b",
-   "to": "f068b36859"
-  },
-  {
-   "type": "parent",
-   "from": "92e506d93b",
-   "to": "031d61bccc"
-  },
-  {
-   "type": "parent",
-   "from": "92e506d93b",
-   "to": "1d01b057bd"
-  },
-  {
-   "type": "parent",
-   "from": "92e506d93b",
-   "to": "ff2a89d667"
-  },
-  {
-   "type": "parent",
-   "from": "92e506d93b",
-   "to": "d3885d4719"
-  },
-  {
-   "type": "parent",
-   "from": "92e506d93b",
-   "to": "c37cd9a66c"
-  },
-  {
-   "type": "parent",
-   "from": "92e506d93b",
-   "to": "fc2ce3fecd"
-  },
-  {
-   "type": "partner",
-   "from": "57861dd00d",
-   "to": "ff005e6bff",
-   "label": "Married"
-  },
-  {
-   "type": "partner",
-   "from": "95e01eb78d",
-   "to": "4b07a691b9",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "6f5bd7b959",
-   "to": "f58e476305",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "bf60ab30bf",
-   "to": "f4d376f350",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "fd7a88dd63",
-   "to": "cd2ef991b2",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "89ff1c5cc3",
-   "to": "cc3e048044",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "57861dd00d",
-   "to": "193e81de84"
-  },
-  {
-   "type": "parent",
-   "from": "57861dd00d",
-   "to": "95e01eb78d"
-  },
-  {
-   "type": "parent",
-   "from": "57861dd00d",
-   "to": "6f5bd7b959"
-  },
-  {
-   "type": "parent",
-   "from": "57861dd00d",
-   "to": "3b6512e5ed"
-  },
-  {
-   "type": "parent",
-   "from": "57861dd00d",
-   "to": "bf60ab30bf"
-  },
-  {
-   "type": "parent",
-   "from": "57861dd00d",
-   "to": "fd7a88dd63"
-  },
-  {
-   "type": "parent",
-   "from": "57861dd00d",
-   "to": "89ff1c5cc3"
-  },
-  {
-   "type": "partner",
-   "from": "543044abae",
-   "to": "6b7f501b03",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "74712ae046",
-   "to": "ffdd00225e",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "a302c56c02",
-   "to": "879c2265d4",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "7c8454da81",
-   "to": "fbfe3d1bfc",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "9bcc6667bb",
-   "to": "51677bb90e",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "57861dd00d",
-   "to": "b9d5064b5a"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "543044abae"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "a35a458308"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "74712ae046"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "a302c56c02"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "7c8454da81"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "2de3751809"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "633d1667c4"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "9bcc6667bb"
-  },
-  {
-   "type": "parent",
-   "from": "b9d5064b5a",
-   "to": "113a123802"
-  },
-  {
-   "type": "partner",
-   "from": "7026de2485",
-   "to": "378ecfa46d",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "7026de2485",
-   "to": "57861dd00d"
-  },
-  {
-   "type": "parent",
-   "from": "378ecfa46d",
-   "to": "57861dd00d"
-  },
-  {
-   "type": "partner",
-   "from": "0c44478122",
-   "to": "98e54fc83f",
-   "label": "Named together"
-  },
-  {
-   "type": "partner",
-   "from": "e6a43d875c",
-   "to": "691049c6ae",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "0539a8bb66",
-   "to": "75d40734f3"
-  },
-  {
-   "type": "parent",
-   "from": "0539a8bb66",
-   "to": "e6a43d875c"
-  },
-  {
-   "type": "parent",
-   "from": "0539a8bb66",
-   "to": "0c44478122"
-  },
-  {
-   "type": "parent",
-   "from": "0dcdbc23eb",
-   "to": "75d40734f3"
-  },
-  {
-   "type": "partner",
-   "from": "53cdb6c949",
-   "to": "5e905b57f0",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "53cdb6c949",
-   "to": "0539a8bb66"
-  },
-  {
-   "type": "parent",
-   "from": "5e905b57f0",
-   "to": "0539a8bb66"
-  },
-  {
-   "type": "partner",
-   "from": "6d53af2758",
-   "to": "e019eab8b0",
-   "label": "Named together"
-  },
-  {
-   "type": "parent",
-   "from": "0539a8bb66",
-   "to": "10d71c4a6d"
-  },
-  {
-   "type": "parent",
-   "from": "10d71c4a6d",
-   "to": "b658fe43d8"
-  },
-  {
-   "type": "partner",
-   "from": "366e4113a4",
-   "to": "0c44478122",
-   "label": "Possibly married, 2007"
-  },
-  {
-   "type": "parent",
-   "from": "3c91d6283d",
-   "to": "0728749b38",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "2fc1525544",
-   "to": "0728749b38",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "3c91d6283d",
-   "to": "187548ea63",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "2fc1525544",
-   "to": "187548ea63",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "417ada656d",
-   "to": "1175978f9a",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "8c6848031d",
-   "to": "1175978f9a",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "417ada656d",
-   "to": "6b745e2458",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "8c6848031d",
-   "to": "6b745e2458",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "417ada656d",
-   "to": "eb735ed6e5",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "8c6848031d",
-   "to": "eb735ed6e5",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "231dc141b4",
-   "to": "1ef7a8a1eb"
-  },
-  {
-   "type": "parent",
-   "from": "231dc141b4",
-   "to": "3cae4c25a5"
-  },
-  {
-   "type": "parent",
-   "from": "231dc141b4",
-   "to": "312a856a8f"
-  },
-  {
-   "type": "parent",
-   "from": "231dc141b4",
-   "to": "007bcb4b19"
-  },
-  {
-   "type": "parent",
-   "from": "231dc141b4",
-   "to": "3c4808cd57"
-  },
-  {
-   "type": "parent",
-   "from": "7026de2485",
-   "to": "10c544b974",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "378ecfa46d",
-   "to": "10c544b974",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "7026de2485",
-   "to": "ce3fa6b278",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "378ecfa46d",
-   "to": "ce3fa6b278",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "7026de2485",
-   "to": "2de1ed0c16",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "378ecfa46d",
-   "to": "2de1ed0c16",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "7026de2485",
-   "to": "2083c81e72",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "378ecfa46d",
-   "to": "2083c81e72",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "7026de2485",
-   "to": "940f30ef9b",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "378ecfa46d",
-   "to": "940f30ef9b",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "53cdb6c949",
-   "to": "6d53af2758",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "5e905b57f0",
-   "to": "6d53af2758",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "53cdb6c949",
-   "to": "fc34146463",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "5e905b57f0",
-   "to": "fc34146463",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "53cdb6c949",
-   "to": "faace54c11",
-   "assumed": true
-  },
-  {
-   "type": "parent",
-   "from": "5e905b57f0",
-   "to": "faace54c11",
-   "assumed": true
-  }
- ]
+    "nodes": [
+        {
+            "collapsed": false,
+            "id": "30d6e03c7c",
+            "info": "Start here and read outward. Along the main lines each step goes back one generation, from child to parents. Groups such as \"Patrick's siblings\" hold the wider family, and below those the branches run forward from parent to child.\n\n& married pair   / named together   c. approximate year\n\nBlue: Brian's family. Green: Valerie's family. Brown: Mauger connection. Grey: spouses, partners and unnamed ancestors.\n\nParents as supplied by the family.",
+            "name": "Merrick Jakelski",
+            "color": "#e0a83a"
+        },
+        {
+            "collapsed": false,
+            "id": "cc8f4cdbc9",
+            "info": "Merrick's father, son of Patrick Jakelski, according to the family. His mother is not established. A 2007 marriage entry pairs Brian Patrick Jakelski with Margaret Adlyn Mauger.\n\nSources\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
+            "name": "Brian P. Jakelski",
+            "parent": "30d6e03c7c",
+            "color": "#5b8def"
+        },
+        {
+            "collapsed": false,
+            "id": "950011c5ea",
+            "info": "Brian's father, Merrick's grandfather. Son of Julius and Marie, aged 3 in the 1950 census. Married Deborah Pugh in 1968.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1\n[13] 1950 census • Julius and Patrick: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186011%2F43290879-Indiana-186011-0038.jpg/full/full/0/default.jpg",
+            "name": "Patrick Jakelski",
+            "parent": "cc8f4cdbc9"
+        },
+        {
+            "collapsed": false,
+            "id": "1998bc86f1",
+            "info": "Patrick's father, Merrick's great-grandfather.\n\nBorn November 10, 1910 in Michigan City, Indiana. Died December 25, 1995.\nMarried Marie Theresa Bankowski on September 7, 1935.\nWorked for Weil-McLain.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[13] 1950 census • Julius and Patrick: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186011%2F43290879-Indiana-186011-0038.jpg/full/full/0/default.jpg\n[16] 1920 Soundex • Julius and Edward: https://archive.org/details/soundex1920in101/page/n2605/mode/1up\n[17] Julius Harold Jakelski • 1940: https://catalog.archives.gov/id/704450256?objectId=704454527\n[30] Michigan City obituary index: https://www.mclib.org/explore-topics/genealogy/\n[187] Julius’s mother • 1995: https://www.wikitree.com/wiki/Kruszka-64#Sources",
+            "name": "Julius Harold Jakelski",
+            "parent": "950011c5ea"
+        },
+        {
+            "collapsed": false,
+            "id": "2447149c5b",
+            "info": "Julius's father, Merrick's great-great-grandfather and the earliest Jakelski identified.\n\nBorn about 1871 in West Prussia. A family profile gives March 2, 1871, not confirmed. His village is unknown.\nReported crossing from Hamburg to New York on November 15, 1893.\nMarried Mary Kruszka about 1895.\nWorked in a Michigan City chair factory. Naturalized in 1922.\nDied early 1950. A family profile gives March 5; a newspaper notice ran March 6.\n\nThe surname also appears as Jakielski, Jagielski, Jackelski and Jachalski.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[20] 1900 census • Fabian and Mary: https://archive.org/details/12thcensusofpopu384unit/page/n455/mode/1up\n[22] 1910 census • 521 Center: https://archive.org/details/13thcensus1910po363unit/page/n632/mode/1up\n[23] 1918 declaration • abstract: https://archive.org/details/naturalizationre00lapo/page/n68/mode/1up\n[24] 1922 certificate receipt • index: https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00259&WORK_RECORD_ID=307\n[30] Michigan City obituary index: https://www.mclib.org/explore-topics/genealogy/\n[189] Fabian’s reported dates: https://www.wikitree.com/wiki/Jakelski-1#Sources",
+            "name": "Fabian Jakelski",
+            "parent": "1998bc86f1"
+        },
+        {
+            "collapsed": false,
+            "id": "0f1b6deb4f",
+            "info": "All four of Fabian's and Mary's parents were born in German Poland, according to the 1900 census. No record found gives their names.\n\nSources\n[20] 1900 census • Fabian and Mary: https://archive.org/details/12thcensusofpopu384unit/page/n455/mode/1up",
+            "name": "Fabian's parents (unnamed)",
+            "parent": "2447149c5b",
+            "color": "#8f96a3"
+        },
+        {
+            "collapsed": false,
+            "id": "c2bdb0eb2e",
+            "info": "Julius's mother. Born November 1875 in Indiana. Her daughter Anna's death entry spells the name Kruska. Her reported death on March 5, 1953 still needs checking against notices published March 12 and 13.\n\nSources\n[20] 1900 census • Fabian and Mary: https://archive.org/details/12thcensusofpopu384unit/page/n455/mode/1up\n[30] Michigan City obituary index: https://www.mclib.org/explore-topics/genealogy/\n[187] Julius’s mother • 1995: https://www.wikitree.com/wiki/Kruszka-64#Sources\n[188] Anna’s parents • 1981: https://www.wikitree.com/wiki/Jakielski-1#Sources",
+            "name": "Mary Kruszka",
+            "parent": "1998bc86f1"
+        },
+        {
+            "collapsed": false,
+            "id": "711376514c",
+            "info": "All four of Fabian's and Mary's parents were born in German Poland, according to the 1900 census. No record found gives their names.\n\nSources\n[20] 1900 census • Fabian and Mary: https://archive.org/details/12thcensusofpopu384unit/page/n455/mode/1up",
+            "name": "Mary Kruszka's parents (unnamed)",
+            "parent": "c2bdb0eb2e",
+            "color": "#8f96a3"
+        },
+        {
+            "collapsed": false,
+            "id": "8a61ed2432",
+            "info": "Fabian and Mary's other known children. With Julius there were eight.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[16] 1920 Soundex • Julius and Edward: https://archive.org/details/soundex1920in101/page/n2605/mode/1up\n[20] 1900 census • Fabian and Mary: https://archive.org/details/12thcensusofpopu384unit/page/n455/mode/1up\n[21] 1900 census • three daughters: https://archive.org/details/12thcensusofpopu384unit/page/n456/mode/1up\n[22] 1910 census • 521 Center: https://archive.org/details/13thcensus1910po363unit/page/n632/mode/1up",
+            "name": "Julius's siblings",
+            "parent": "1998bc86f1",
+            "color": "#7fa3c7"
+        },
+        {
+            "collapsed": false,
+            "id": "46b26abb9c",
+            "info": "Fabian and Mary's daughter, born November 1896. In 1913 she worked at the Reliance shirt factory. The 1920 census lists Zygmunt, 25, as Fabian's son-in-law. The family later lived in Chicago.\n\nSources\n[21] 1900 census • three daughters: https://archive.org/details/12thcensusofpopu384unit/page/n456/mode/1up\n[28] 1913 directory • Jachalski: https://archive.org/details/smithsdirectoryo00gary/page/n242/mode/1up\n[74] Martha • daughter, line 9: https://archive.org/details/soundex1920in178/page/n2291/mode/1up\n[75] Zygmunt • son-in-law, line 10: https://archive.org/details/soundex1920in178/page/n2742/mode/1up\n[78] 1940 • Martha and four sons: https://nara-1940-census.s3.amazonaws.com/population-schedules/il/cook-county/ed/103-636/m-t0627-00941-00086.jpg\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
+            "name": "Martha Jakelski & Zygmunt Skibinski",
+            "parent": "8a61ed2432"
+        },
+        {
+            "collapsed": false,
+            "id": "f7f38aabc5",
+            "info": "Son of Martha and Zygmunt. Two months old in the 1920 census; born in Michigan City.\n\nSources\n[76] Edward • grandchild, line 11: https://archive.org/details/soundex1920in178/page/n1617/mode/1up\n[79] Edward Henry • registration: https://catalog.archives.gov/id/699138905?objectId=699139077\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
+            "name": "Edward Henry Skibinski & Esther M. Skibinski",
+            "parent": "46b26abb9c"
+        },
+        {
+            "collapsed": false,
+            "id": "b492d8201e",
+            "info": "Son of Edward Henry and Esther, listed in the 1950 census.\n\nSources\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
+            "name": "James E. Skibinski",
+            "parent": "f7f38aabc5"
+        },
+        {
+            "collapsed": false,
+            "id": "713690741c",
+            "info": "Son of Martha and Zygmunt, born October 23, 1923. Also recorded as Harold.\n\nSources\n[80] Jerome Frank • registration: https://catalog.archives.gov/id/699138905?objectId=699139112\n[81] Harold and Jerome • cross-reference: https://catalog.archives.gov/id/699138905?objectId=699139099\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
+            "name": "Jerome Frank Skibinski & Alice H. Skibinski",
+            "parent": "46b26abb9c"
+        },
+        {
+            "collapsed": false,
+            "id": "8a57e1bf49",
+            "info": "Son of Martha and Zygmunt. Born c. 1931.\n\nSources\n[78] 1940 • Martha and four sons: https://nara-1940-census.s3.amazonaws.com/population-schedules/il/cook-county/ed/103-636/m-t0627-00941-00086.jpg\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
+            "name": "Eugene Skibinski",
+            "parent": "46b26abb9c"
+        },
+        {
+            "collapsed": false,
+            "id": "ab9f489bb4",
+            "info": "Son of Martha and Zygmunt. Born c. 1933.\n\nSources\n[78] 1940 • Martha and four sons: https://nara-1940-census.s3.amazonaws.com/population-schedules/il/cook-county/ed/103-636/m-t0627-00941-00086.jpg\n[82] 1950 • three Skibinski households: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Illinois%2F43290879-Illinois-152358%2F43290879-Illinois-152358-0031.jpg/full/full/0/default.jpg",
+            "name": "John Skibinski",
+            "parent": "46b26abb9c"
+        },
+        {
+            "collapsed": false,
+            "id": "59cead8b05",
+            "info": "Anna was Fabian and Mary's daughter, born about 1898 (July 3; records differ on the year), died April 7, 1981. John was born June 29, 1901 (or 1900) in \"Lamber\", Austria. A family profile gives their marriage as November 16, 1919. They lived at 115 Union Street, Michigan City.\n\nSources\n[21] 1900 census • three daughters: https://archive.org/details/12thcensusofpopu384unit/page/n456/mode/1up\n[188] Anna’s parents • 1981: https://www.wikitree.com/wiki/Jakielski-1#Sources\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/\n[191] John’s contact was Fabian • 1942: https://catalog.archives.gov/id/705414704?objectId=705420116\n[193] John and Anna • 1940: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/laporte-county/ed/46-24/m-t0627-01069-00734.jpg\n[194] John and Anna • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186015%2F43290879-Indiana-186015-0002.jpg/full/full/0/default.jpg",
+            "name": "Anna Marie Jakelski & John Joseph Wildhart",
+            "parent": "8a61ed2432"
+        },
+        {
+            "collapsed": false,
+            "id": "54077d8695",
+            "info": "Joseph was Anna and John's son. The couple married in South Bend on December 27, 1941.\n\nSources\n[193] John and Anna • 1940: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/laporte-county/ed/46-24/m-t0627-01069-00734.jpg\n[196] Joseph James Wildhart • draft: https://catalog.archives.gov/id/705414704?objectId=705420124\n[200] Joseph and Lois • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186044%2F43290879-Indiana-186044-0015.jpg/full/full/0/default.jpg\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
+            "name": "Joseph James Wildhart & Lois L. Hoffman",
+            "parent": "59cead8b05"
+        },
+        {
+            "collapsed": false,
+            "id": "93608bea83",
+            "info": "Son of Joseph and Lois.\n\nSources\n[200] Joseph and Lois • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186044%2F43290879-Indiana-186044-0015.jpg/full/full/0/default.jpg\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
+            "name": "Dennis Wildhart & Sheila Ritchie",
+            "parent": "54077d8695"
+        },
+        {
+            "collapsed": false,
+            "id": "bf8ab168ff",
+            "info": "Son of Joseph and Lois. His notice names two daughters, two stepsons and four grandchildren.\n\nSources\n[200] Joseph and Lois • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186044%2F43290879-Indiana-186044-0015.jpg/full/full/0/default.jpg\n[202] Randal Joseph Wildhart • 2024: https://www.echovita.com/us/obituaries/in/la-porte/randal-wildhart-18312941",
+            "name": "Randal Joseph Wildhart / Bozena",
+            "parent": "54077d8695"
+        },
+        {
+            "collapsed": false,
+            "id": "0c01a4e95d",
+            "info": "Randal's daughter.\n\nSources\n[202] Randal Joseph Wildhart • 2024: https://www.echovita.com/us/obituaries/in/la-porte/randal-wildhart-18312941",
+            "name": "Kelly Usmen",
+            "parent": "bf8ab168ff"
+        },
+        {
+            "collapsed": false,
+            "id": "97739d9955",
+            "info": "Karie is Randal's daughter.\n\nSources\n[202] Randal Joseph Wildhart • 2024: https://www.echovita.com/us/obituaries/in/la-porte/randal-wildhart-18312941",
+            "name": "Karie Venice / James Venice",
+            "parent": "bf8ab168ff"
+        },
+        {
+            "collapsed": false,
+            "id": "fee6d331d8",
+            "info": "Sources\n[202] Randal Joseph Wildhart • 2024: https://www.echovita.com/us/obituaries/in/la-porte/randal-wildhart-18312941",
+            "name": "Randal's stepsons",
+            "parent": "bf8ab168ff"
+        },
+        {
+            "collapsed": false,
+            "id": "cdd88ac3a2",
+            "info": "",
+            "name": "Martin Slusarczyk",
+            "parent": "fee6d331d8"
+        },
+        {
+            "collapsed": false,
+            "id": "17a2df8f62",
+            "info": "",
+            "name": "Luke Slusarczyk",
+            "parent": "fee6d331d8"
+        },
+        {
+            "collapsed": false,
+            "id": "0b24d0f854",
+            "info": "Randal's notice does not identify their parents.\n\nSources\n[202] Randal Joseph Wildhart • 2024: https://www.echovita.com/us/obituaries/in/la-porte/randal-wildhart-18312941",
+            "name": "Randal's grandchildren",
+            "parent": "bf8ab168ff"
+        },
+        {
+            "collapsed": false,
+            "id": "ba8d9e5e3a",
+            "info": "",
+            "name": "Ian Wright",
+            "parent": "0b24d0f854"
+        },
+        {
+            "collapsed": false,
+            "id": "c45cd0abab",
+            "info": "Randal's grandchild. Listed separately from the James Venice named with Karie.",
+            "name": "James Venice",
+            "parent": "0b24d0f854"
+        },
+        {
+            "collapsed": false,
+            "id": "09ee2d863d",
+            "info": "",
+            "name": "Zaane Usmen",
+            "parent": "0b24d0f854"
+        },
+        {
+            "collapsed": false,
+            "id": "a5ad9f4d65",
+            "info": "",
+            "name": "Marika Slusarczyk",
+            "parent": "0b24d0f854"
+        },
+        {
+            "collapsed": false,
+            "id": "18afd0eb0d",
+            "info": "Son of Joseph and Lois. Aged 1 in the 1950 census.\n\nSources\n[200] Joseph and Lois • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186044%2F43290879-Indiana-186044-0015.jpg/full/full/0/default.jpg\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
+            "name": "Michael Wildhart",
+            "parent": "54077d8695"
+        },
+        {
+            "collapsed": false,
+            "id": "c97aa2a63d",
+            "info": "Son of Joseph and Lois, named in Lois's obituary.\n\nSources\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
+            "name": "James Wildhart / Sharon",
+            "parent": "54077d8695"
+        },
+        {
+            "collapsed": false,
+            "id": "e3f6211d19",
+            "info": "Sources\n[201] Lois L. Wildhart • 2021: https://hometownnewsnow.com/obituaries/551320",
+            "name": "Lois Hoffman's parents",
+            "parent": "54077d8695"
+        },
+        {
+            "collapsed": false,
+            "id": "27e3fd097d",
+            "info": "",
+            "name": "Otto Hoffman",
+            "parent": "e3f6211d19"
+        },
+        {
+            "collapsed": false,
+            "id": "c63ba939d2",
+            "info": "",
+            "name": "Emilia Batzel",
+            "parent": "e3f6211d19"
+        },
+        {
+            "collapsed": false,
+            "id": "16e6749159",
+            "info": "Harry was Anna and John's son, born May 27, 1923, died April 24, 1984. The couple married April 27, 1946.\n\nSources\n[195] Harry Howard Wildhart • draft: https://catalog.archives.gov/id/705414704?objectId=705420120\n[198] Harry’s parents • 1984: https://www.wikitree.com/wiki/Wildhart-3#Sources\n[203] Harry and Luella • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186031%2F43290879-Indiana-186031-0011.jpg/full/full/0/default.jpg\n[204] Wildhart and McGary • 1946: https://sbags.org/maps-and-databases/marriage-databases-index/",
+            "name": "Harry Howard Wildhart & Luella June McGary",
+            "parent": "59cead8b05"
+        },
+        {
+            "collapsed": false,
+            "id": "a1fde76e31",
+            "info": "Daughter of Harry and Luella. Aged 3 in the 1950 census.\n\nSources\n[203] Harry and Luella • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186031%2F43290879-Indiana-186031-0011.jpg/full/full/0/default.jpg",
+            "name": "Sandra J. Wildhart",
+            "parent": "16e6749159"
+        },
+        {
+            "collapsed": false,
+            "id": "16589952d1",
+            "info": "Son of Harry and Luella.\n\nSources\n[203] Harry and Luella • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186031%2F43290879-Indiana-186031-0011.jpg/full/full/0/default.jpg\n[205] Harry H. Wildhart Jr. • 1948–1970: https://www.ancientfaces.com/person/harry-howard-wildhart-birth-1948-death-1970/37438575",
+            "name": "Harry Howard Wildhart (1948–1970)",
+            "parent": "16e6749159"
+        },
+        {
+            "collapsed": false,
+            "id": "250b3ae4fd",
+            "info": "Daughter of Anna and John. Born c. 1925.\n\nSources\n[193] John and Anna • 1940: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/laporte-county/ed/46-24/m-t0627-01069-00734.jpg\n[194] John and Anna • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186015%2F43290879-Indiana-186015-0002.jpg/full/full/0/default.jpg",
+            "name": "Alice J. Wildhart",
+            "parent": "59cead8b05"
+        },
+        {
+            "collapsed": false,
+            "id": "98d65737ec",
+            "info": "John was Anna and John's son. The couple married October 3, 1953 at St. Patrick's in Chesterton.\n\nSources\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/\n[194] John and Anna • 1950: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186015%2F43290879-Indiana-186015-0002.jpg/full/full/0/default.jpg\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
+            "name": "John M. Wildhart & Janice G. Nelson",
+            "parent": "59cead8b05"
+        },
+        {
+            "collapsed": false,
+            "id": "89fa32bc23",
+            "info": "Daughter of John M. and Janice.\n\nSources\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
+            "name": "Becky Wildhart & John Tiedeman",
+            "parent": "98d65737ec"
+        },
+        {
+            "collapsed": false,
+            "id": "26dd7a4c45",
+            "info": "Daughter of John M. and Janice.\n\nSources\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
+            "name": "Mary Wildhart & Tom Bryant",
+            "parent": "98d65737ec"
+        },
+        {
+            "collapsed": false,
+            "id": "82094a4280",
+            "info": "Daughter of John M. and Janice.\n\nSources\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
+            "name": "Elizabeth Wildhart",
+            "parent": "98d65737ec"
+        },
+        {
+            "collapsed": false,
+            "id": "debc27c0ca",
+            "info": "Janice's notice gives first names only. The parents remain unassigned.\n\nSources\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
+            "name": "Janice's grandchildren",
+            "parent": "98d65737ec"
+        },
+        {
+            "collapsed": false,
+            "id": "51f7dd12a9",
+            "info": "",
+            "name": "Jonathon",
+            "parent": "debc27c0ca"
+        },
+        {
+            "collapsed": false,
+            "id": "d0962c2598",
+            "info": "",
+            "name": "Kathryn",
+            "parent": "debc27c0ca"
+        },
+        {
+            "collapsed": false,
+            "id": "a50747c2fa",
+            "info": "",
+            "name": "Abbey",
+            "parent": "debc27c0ca"
+        },
+        {
+            "collapsed": false,
+            "id": "1c8cc283bb",
+            "info": "",
+            "name": "Clare",
+            "parent": "debc27c0ca"
+        },
+        {
+            "collapsed": false,
+            "id": "d3f969fe13",
+            "info": "",
+            "name": "Meredith",
+            "parent": "debc27c0ca"
+        },
+        {
+            "collapsed": false,
+            "id": "7d7f71d466",
+            "info": "",
+            "name": "Ian",
+            "parent": "debc27c0ca"
+        },
+        {
+            "collapsed": false,
+            "id": "ee00182ca9",
+            "info": "Janice's notice gives first names only. The parents remain unassigned.\n\nSources\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
+            "name": "Janice's great-grandchildren",
+            "parent": "98d65737ec"
+        },
+        {
+            "collapsed": false,
+            "id": "b5eca6e22b",
+            "info": "",
+            "name": "Andrew",
+            "parent": "ee00182ca9"
+        },
+        {
+            "collapsed": false,
+            "id": "245f3df8af",
+            "info": "",
+            "name": "Charlotte",
+            "parent": "ee00182ca9"
+        },
+        {
+            "collapsed": false,
+            "id": "1551de8f11",
+            "info": "",
+            "name": "Robert",
+            "parent": "ee00182ca9"
+        },
+        {
+            "collapsed": false,
+            "id": "0db5def71f",
+            "info": "",
+            "name": "Emily",
+            "parent": "ee00182ca9"
+        },
+        {
+            "collapsed": false,
+            "id": "02cc0dc180",
+            "info": "",
+            "name": "Julia",
+            "parent": "ee00182ca9"
+        },
+        {
+            "collapsed": false,
+            "id": "9d9c45a9fd",
+            "info": "Sources\n[206] Janice G. Wildhart • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/janice-wildhart-obituary?id=36993987",
+            "name": "Janice Nelson's parents",
+            "parent": "98d65737ec"
+        },
+        {
+            "collapsed": false,
+            "id": "f19a3d5ae7",
+            "info": "",
+            "name": "Clarence Emil Nelson",
+            "parent": "9d9c45a9fd"
+        },
+        {
+            "collapsed": false,
+            "id": "9fff7a4570",
+            "info": "",
+            "name": "Dorothy DuMont",
+            "parent": "9d9c45a9fd"
+        },
+        {
+            "collapsed": false,
+            "id": "a748b7d315",
+            "info": "From a transcription of John's 1979 death record.\n\nSources\n[197] John Sr.’s parents • 1979: https://www.wikitree.com/wiki/Wildhart-4#Sources",
+            "name": "John Wildhart's parents",
+            "parent": "59cead8b05"
+        },
+        {
+            "collapsed": false,
+            "id": "a53cb884b8",
+            "info": "",
+            "name": "Michael Wildhart",
+            "parent": "a748b7d315"
+        },
+        {
+            "collapsed": false,
+            "id": "41e2597939",
+            "info": "Also recorded as Johanna Prociow.",
+            "name": "Anna Prociou",
+            "parent": "a748b7d315"
+        },
+        {
+            "collapsed": false,
+            "id": "aa1db1bffb",
+            "info": "Born 1900. Traced from 1900 to 1920.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[21] 1900 census • three daughters: https://archive.org/details/12thcensusofpopu384unit/page/n456/mode/1up",
+            "name": "Helen Jakelski",
+            "parent": "8a61ed2432"
+        },
+        {
+            "collapsed": false,
+            "id": "5de7edebcd",
+            "info": "Born c. 1903. Called Netta in the 1922 certificate index. She may be Arnetta Janiak of South Bend, but no document has settled it.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[24] 1922 certificate receipt • index: https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00259&WORK_RECORD_ID=307\n[208] The name Arnetta V. “Nettie”: https://www.ancestry.com/search/categories/42?name=_Jakelski",
+            "name": "Nettie Jakelski",
+            "parent": "8a61ed2432"
+        },
+        {
+            "collapsed": false,
+            "id": "4354096482",
+            "info": "1906–1961.\n\nSources\n[18] Stanley Leo Jakelski • 1940: https://catalog.archives.gov/id/704450256?objectId=704454533\n[31] Stanley Leo Jakelski • 1961: https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00204&WORK_RECORD_ID=3403",
+            "name": "Stanley Leo Jakelski",
+            "parent": "8a61ed2432"
+        },
+        {
+            "collapsed": false,
+            "id": "ecc5322f2e",
+            "info": "Born c. 1908. Walter John Jakielski of Joliet, Illinois (born June 26, 1908 in Michigan City) is a strong candidate for the same man. The families are kept separate until a record names his parents.\n\nSources\n[15] 1920 Soundex • Fabian and Mary: https://archive.org/details/soundex1920in101/page/n2604/mode/1up\n[43] Walter John Jakielski • draft card: https://catalog.archives.gov/id/696930837?objectId=696931046",
+            "name": "Walter Jakelski",
+            "parent": "8a61ed2432"
+        },
+        {
+            "collapsed": false,
+            "id": "80db46f5f5",
+            "info": "Edward was Fabian and Mary's youngest child, born September 1912. A newspaper notice for him ran August 7, 1980.\n\nSources\n[16] 1920 Soundex • Julius and Edward: https://archive.org/details/soundex1920in101/page/n2605/mode/1up\n[19] Edward Frank Jakelski • 1940: https://catalog.archives.gov/id/704450256?objectId=704454521\n[30] Michigan City obituary index: https://www.mclib.org/explore-topics/genealogy/\n[39] 1950 census • Edward and Margaret: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186025%2F43290879-Indiana-186025-0008.jpg/full/full/0/default.jpg\n[190] Jakelski and Wildhart entries: https://sbags.org/maps-and-databases/michiana-genealogical-index/",
+            "name": "Edward Frank Jakelski & Margaret Pearl Peo",
+            "parent": "8a61ed2432"
+        },
+        {
+            "collapsed": false,
+            "id": "70cac18c80",
+            "info": "Edward's daughter, listed in the 1950 census.\n\nSources\n[39] 1950 census • Edward and Margaret: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-186025%2F43290879-Indiana-186025-0008.jpg/full/full/0/default.jpg",
+            "name": "Barbara Jakelski",
+            "parent": "80db46f5f5"
+        },
+        {
+            "collapsed": false,
+            "id": "6237db5d1f",
+            "info": "Sources\n[207] Carl W. Peo • 2015: https://www.otthaverstock.com/obituary/Carl-Peo/services",
+            "name": "Margaret Peo's brother",
+            "parent": "80db46f5f5"
+        },
+        {
+            "collapsed": false,
+            "id": "48ba997406",
+            "info": "Carl's 2015 obituary names Margaret Jakelski as his sister.\n\nSources\n[207] Carl W. Peo • 2015: https://www.otthaverstock.com/obituary/Carl-Peo/services",
+            "name": "Carl W. Peo & Marian H. Peters",
+            "parent": "6237db5d1f"
+        },
+        {
+            "collapsed": false,
+            "id": "fa5eab2758",
+            "info": "Sources\n[207] Carl W. Peo • 2015: https://www.otthaverstock.com/obituary/Carl-Peo/services",
+            "name": "Carl Peo's brother",
+            "parent": "48ba997406"
+        },
+        {
+            "collapsed": false,
+            "id": "998f6311c6",
+            "info": "",
+            "name": "Clarence Peo",
+            "parent": "fa5eab2758"
+        },
+        {
+            "collapsed": false,
+            "id": "09db9f2e34",
+            "info": "Sources\n[207] Carl W. Peo • 2015: https://www.otthaverstock.com/obituary/Carl-Peo/services",
+            "name": "Carl Peo's parents",
+            "parent": "48ba997406"
+        },
+        {
+            "collapsed": false,
+            "id": "d39f1e9bb8",
+            "info": "",
+            "name": "Edward Peo",
+            "parent": "09db9f2e34"
+        },
+        {
+            "collapsed": false,
+            "id": "523f11a9ce",
+            "info": "",
+            "name": "Mary Niesopodziany",
+            "parent": "09db9f2e34"
+        },
+        {
+            "collapsed": false,
+            "id": "8fc01ab7be",
+            "info": "Patrick's mother, Merrick's great-grandmother. 1916–2015. Married Julius Jakelski on September 7, 1935.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services",
+            "name": "Marie Theresa Bankowski",
+            "parent": "950011c5ea"
+        },
+        {
+            "collapsed": false,
+            "id": "f9bdeef7d2",
+            "info": "Marie's father. A Vincent \"Bankonski\", 32, filed a declaration in Michigan City in 1919 and may be the same man.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176\n[109] Vincent Bankonski • declaration: https://archive.org/details/naturalizationre00lapo/page/n62/mode/1up",
+            "name": "Vincent Bankowski",
+            "parent": "8fc01ab7be"
+        },
+        {
+            "collapsed": false,
+            "id": "90eb117d97",
+            "info": "Marie's mother, 1898–1973. Born in Illinois in May 1898. She also used the names Bankowski and Kuskowski. Six children.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[4] Helen Kuskowski • 1898–1973: https://www.ancestry.se/search/collections/60525/records/107041269?pid=&queryId=c1be56fc-215c-47cf-902b-ad8b6f85ebff&tid=\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up",
+            "name": "Helen Zawacki",
+            "parent": "8fc01ab7be"
+        },
+        {
+            "collapsed": false,
+            "id": "4362281f26",
+            "info": "Helen's father. Born 1861 in Poland. The family lived at 2202 Buffalo Street, Michigan City.\n\nFrank Zawacki's own parents are unnamed. The 1900 census gives Poland as their birthplace, and the 1910 census specifies the Russian partition.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[62] 1910 census • Zawacki family: https://archive.org/details/13thcensus1910po363unit/page/n870/mode/1up\n[92] Frank Zawacki • burial index: https://peoplelegacy.com/frank_zawacki-4F7s3%2E",
+            "name": "Frank Zawacki",
+            "parent": "90eb117d97"
+        },
+        {
+            "collapsed": false,
+            "id": "7f72dc3cb8",
+            "info": "Helen's mother. Born 1861 in Poland. Her birth surname is not given.\n\nMary Zawacki's own parents are unnamed. The 1900 census gives Poland as their birthplace, and the 1910 census specifies the Russian partition.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[62] 1910 census • Zawacki family: https://archive.org/details/13thcensus1910po363unit/page/n870/mode/1up\n[93] Mary Zawacki • burial index: https://peoplelegacy.com/mary_zawacki-2K7s3%2E",
+            "name": "Mary Zawacki",
+            "parent": "90eb117d97"
+        },
+        {
+            "collapsed": false,
+            "id": "ee72ed1e1f",
+            "info": "Frank and Mary Zawacki's other children.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[33] 1920 Soundex • Zawacki family: https://archive.org/details/soundex1920in229/page/n2831/mode/1up",
+            "name": "Helen Zawacki's siblings",
+            "parent": "90eb117d97",
+            "color": "#7fa3c7"
+        },
+        {
+            "collapsed": false,
+            "id": "5dfd7f595e",
+            "info": "Born 1886. The city directories suggest he also went by Fred.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[56] Ignatz F. Zawacki • 1942: https://catalog.archives.gov/id/380788272?objectId=380789148",
+            "name": "Ignatz F. Zawacki",
+            "parent": "ee72ed1e1f"
+        },
+        {
+            "collapsed": false,
+            "id": "e81cc70645",
+            "info": "Born December 1888 in Poland.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[84] 1902 • Leo at 2202 Buffalo: https://archive.org/details/polklaporteindia00polk/page/n373/mode/1up",
+            "name": "Leo Zawacki",
+            "parent": "ee72ed1e1f"
+        },
+        {
+            "collapsed": false,
+            "id": "58871da9fc",
+            "info": "John 1891–1959. Helen T. 1891–1972.\n\nSources\n[57] John A. Zawacki • 1942: https://catalog.archives.gov/id/380788272?objectId=380789150\n[94] John A. Zawacki • 1891–1959: https://peoplelegacy.com/john_a_zawacki-2S7o211\n[95] Helen T. Zawacki • 1891–1972: https://peoplelegacy.com/helen_t_zawacki-3H7o211",
+            "name": "John A. Zawacki & Helen T. Zawacki",
+            "parent": "ee72ed1e1f"
+        },
+        {
+            "collapsed": false,
+            "id": "53868a1eb7",
+            "info": "Stephen John Zawacki. His draft records give Chicago as his birthplace.\n\nSources\n[32] 1900 census • Zawacki family: https://archive.org/details/12thcensusofpopu384unit/page/n582/mode/1up\n[59] Stephen John Zawacki • 1942: https://catalog.archives.gov/id/380788272?objectId=380789154\n[106] Stephen John Zawacki • WWI: https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00306&WORK_RECORD_ID=134930",
+            "name": "Stephen Zawacki",
+            "parent": "ee72ed1e1f"
+        },
+        {
+            "collapsed": false,
+            "id": "22e09105a2",
+            "info": "Stanley 1897–1959. Helen L. 1902–1997.\n\nSources\n[58] Stanley Alexander Zawacki • 1942: https://catalog.archives.gov/id/380788272?objectId=380789152\n[96] Stanley A. Zawacki • 1897–1959: https://peoplelegacy.com/stanley_a_zawacki-3k7o211\n[97] Helen L. Zawacki • 1902–1997: https://peoplelegacy.com/helen_l_zawacki-7x6o211",
+            "name": "Stanley Alexander Zawacki & Helen L. Zawacki",
+            "parent": "ee72ed1e1f"
+        },
+        {
+            "collapsed": false,
+            "id": "19eed7b9fc",
+            "info": "Living with Frank and Mary in 1920.\n\nSources\n[33] 1920 Soundex • Zawacki family: https://archive.org/details/soundex1920in229/page/n2831/mode/1up",
+            "name": "Theresa Zawacki",
+            "parent": "ee72ed1e1f"
+        },
+        {
+            "collapsed": false,
+            "id": "6c5eb8c029",
+            "info": "William Kuskowski is named as Gloria's father. The other three are linked to Helen only.\n\nSources\n[4] Helen Kuskowski • 1898–1973: https://www.ancestry.se/search/collections/60525/records/107041269?pid=&queryId=c1be56fc-215c-47cf-902b-ad8b6f85ebff&tid=\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
+            "name": "Helen Zawacki's other daughters",
+            "parent": "90eb117d97",
+            "color": "#7fa3c7"
+        },
+        {
+            "collapsed": false,
+            "id": "6fde1e5d15",
+            "info": "1925–1989. The marriage comes from an Ancestry member tree and is provisional.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[9] Leona Bankowski • 1925–1989: https://www.ancestry.com/genealogy/records/leona-marian-bankowski-24-10ykc60",
+            "name": "Leona Bankowski / Roman S. Sobecki",
+            "parent": "6c5eb8c029"
+        },
+        {
+            "collapsed": false,
+            "id": "8eeed46a79",
+            "info": "Named as a sister in Matthew Bankowski's obituary.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
+            "name": "Adeline Williams / Dan Williams",
+            "parent": "6c5eb8c029"
+        },
+        {
+            "collapsed": false,
+            "id": "2a6bd0b0d9",
+            "info": "Helen Zawacki's daughter. Jerome was known as \"Lefty\". They were the parents of Lori Mitchell.\n\nSources\n[4] Helen Kuskowski • 1898–1973: https://www.ancestry.se/search/collections/60525/records/107041269?pid=&queryId=c1be56fc-215c-47cf-902b-ad8b6f85ebff&tid=\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
+            "name": "Lorraine Ann Kuskowski / Jerome Jarka",
+            "parent": "6c5eb8c029"
+        },
+        {
+            "collapsed": false,
+            "id": "55303afb7e",
+            "info": "1961–2022. Daughter of Lorraine and Jerome.\n\nSources\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
+            "name": "Lori Mitchell",
+            "parent": "2a6bd0b0d9"
+        },
+        {
+            "collapsed": false,
+            "id": "e40d88a183",
+            "info": "Lori's daughter.\n\nSources\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
+            "name": "Bethany Flores / Felix Flores",
+            "parent": "55303afb7e"
+        },
+        {
+            "collapsed": false,
+            "id": "91622297a0",
+            "info": "Lori's daughter.\n\nSources\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
+            "name": "Jessica Jarka",
+            "parent": "55303afb7e"
+        },
+        {
+            "collapsed": false,
+            "id": "92d903d1da",
+            "info": "Sources\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
+            "name": "Lori's grandchildren",
+            "parent": "55303afb7e"
+        },
+        {
+            "collapsed": false,
+            "id": "dd2d0d5680",
+            "info": "",
+            "name": "Kensley",
+            "parent": "92d903d1da"
+        },
+        {
+            "collapsed": false,
+            "id": "341de0b1d9",
+            "info": "",
+            "name": "Bella",
+            "parent": "92d903d1da"
+        },
+        {
+            "collapsed": false,
+            "id": "1fb803011a",
+            "info": "Sources\n[8] Lori Mitchell • 2022: https://www.legacy.com/us/obituaries/lpheralddispatch/name/lori-mitchell-obituary?id=38374203",
+            "name": "Lori Mitchell's siblings",
+            "parent": "2a6bd0b0d9"
+        },
+        {
+            "collapsed": false,
+            "id": "4dccf6d750",
+            "info": "",
+            "name": "Charmian Kalk",
+            "parent": "1fb803011a"
+        },
+        {
+            "collapsed": false,
+            "id": "a59d89a566",
+            "info": "",
+            "name": "Melony Jarka",
+            "parent": "1fb803011a"
+        },
+        {
+            "collapsed": false,
+            "id": "af02e226e6",
+            "info": "",
+            "name": "Kerry Jarka",
+            "parent": "1fb803011a"
+        },
+        {
+            "collapsed": false,
+            "id": "3cd60aa620",
+            "info": "Gloria Wilson, 1934–2016. Daughter of Helen Zawacki and William Kuskowski.\n\nSources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
+            "name": "Gloria Kuskowski & Jack Wilson",
+            "parent": "6c5eb8c029"
+        },
+        {
+            "collapsed": false,
+            "id": "2a5e8bbc82",
+            "info": "Gloria's son.\n\nSources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
+            "name": "Bruce Wilson / Cindy",
+            "parent": "3cd60aa620"
+        },
+        {
+            "collapsed": false,
+            "id": "0b7bd7d159",
+            "info": "Gloria's son.\n\nSources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
+            "name": "Steven Wilson",
+            "parent": "3cd60aa620"
+        },
+        {
+            "collapsed": false,
+            "id": "ded31dd71d",
+            "info": "Sources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
+            "name": "Gloria's grandchildren",
+            "parent": "3cd60aa620"
+        },
+        {
+            "collapsed": false,
+            "id": "f38a65e5d1",
+            "info": "Gloria's grandchild, who shares a name with her husband.",
+            "name": "Jack Wilson",
+            "parent": "ded31dd71d"
+        },
+        {
+            "collapsed": false,
+            "id": "f6fa9a52ac",
+            "info": "",
+            "name": "Chelsey Manion / Michael Manion",
+            "parent": "ded31dd71d"
+        },
+        {
+            "collapsed": false,
+            "id": "c3121167bc",
+            "info": "",
+            "name": "Ethan Rebac / Adrienne",
+            "parent": "ded31dd71d"
+        },
+        {
+            "collapsed": false,
+            "id": "598d78dd65",
+            "info": "Sources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
+            "name": "Gloria's great-grandchildren",
+            "parent": "3cd60aa620"
+        },
+        {
+            "collapsed": false,
+            "id": "bfd9880e1f",
+            "info": "",
+            "name": "Milly Manion",
+            "parent": "598d78dd65"
+        },
+        {
+            "collapsed": false,
+            "id": "784cc9730f",
+            "info": "",
+            "name": "Piper Rebac",
+            "parent": "598d78dd65"
+        },
+        {
+            "collapsed": false,
+            "id": "873d2741f2",
+            "info": "Named as Gloria's father in her obituary.\n\nSources\n[7] Gloria Wilson • 2016: https://www.otthaverstock.com/obituary/Gloria-Wilson",
+            "name": "William Kuskowski (Gloria's father)",
+            "parent": "3cd60aa620"
+        },
+        {
+            "collapsed": false,
+            "id": "098ab7e4d7",
+            "info": "The other child of Vincent and Helen.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
+            "name": "Marie's brother",
+            "parent": "8fc01ab7be",
+            "color": "#7fa3c7"
+        },
+        {
+            "collapsed": false,
+            "id": "e31391b258",
+            "info": "Matthew 1919–2003.\n\nSources\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
+            "name": "Matthew F. Bankowski & Martha Pizarek",
+            "parent": "098ab7e4d7"
+        },
+        {
+            "collapsed": false,
+            "id": "8cc2aa406a",
+            "info": "Matthew F.'s son.\n\nSources\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
+            "name": "Michael Bankowski / Lou Ann",
+            "parent": "e31391b258"
+        },
+        {
+            "collapsed": false,
+            "id": "c57719d7c7",
+            "info": "Matthew F.'s son.\n\nSources\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
+            "name": "Matthew Bankowski / Denise",
+            "parent": "e31391b258"
+        },
+        {
+            "collapsed": false,
+            "id": "efdb302426",
+            "info": "Sources\n[6] Matthew F. Bankowski • 2003: https://www.genealogybuff.com/in/state/webbbs_config.pl/noframes/read/176",
+            "name": "Matthew F.'s grandchildren",
+            "parent": "e31391b258"
+        },
+        {
+            "collapsed": false,
+            "id": "ac6b2ee22d",
+            "info": "",
+            "name": "Heather Bankowski",
+            "parent": "efdb302426"
+        },
+        {
+            "collapsed": false,
+            "id": "74b38b95fc",
+            "info": "",
+            "name": "Tom Bankowski",
+            "parent": "efdb302426"
+        },
+        {
+            "collapsed": false,
+            "id": "318f30e3a5",
+            "info": "",
+            "name": "Katie Bankowski",
+            "parent": "efdb302426"
+        },
+        {
+            "collapsed": false,
+            "id": "40f6ab9682",
+            "info": "Julius and Marie's other children.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
+            "name": "Patrick's siblings",
+            "parent": "950011c5ea",
+            "color": "#7fa3c7"
+        },
+        {
+            "collapsed": false,
+            "id": "0a603d3d49",
+            "info": "Married 1962. Jerome died before Nancy (2023).\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
+            "name": "Jerome J. Jakelski & Mary E. Ewing",
+            "parent": "40f6ab9682"
+        },
+        {
+            "collapsed": false,
+            "id": "1dfec4305f",
+            "info": "Nancy 1939–2023. Married in Michigan City on September 1, 1962.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1\n[98] Nancy Marie Jakelski Borth: https://peoplelegacy.com/nancy_marie_jakelski_borth-5s5P4T1\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
+            "name": "Nancy Marie Jakelski & Richard E. Borth",
+            "parent": "40f6ab9682"
+        },
+        {
+            "collapsed": false,
+            "id": "d0bbd886c1",
+            "info": "Son of Nancy and Richard.\n\nSources\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
+            "name": "Phil Borth / Kellie",
+            "parent": "1dfec4305f"
+        },
+        {
+            "collapsed": false,
+            "id": "f3cfac871b",
+            "info": "Son of Nancy and Richard.\n\nSources\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
+            "name": "Tim Borth / Linda Piazza",
+            "parent": "1dfec4305f"
+        },
+        {
+            "collapsed": false,
+            "id": "7e6d770d87",
+            "info": "Son of Nancy and Richard.\n\nSources\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
+            "name": "Greg Borth / Jill",
+            "parent": "1dfec4305f"
+        },
+        {
+            "collapsed": false,
+            "id": "4b75d19ea0",
+            "info": "Her obituary does not identify each child's parents.\n\nSources\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
+            "name": "Nancy's grandchildren",
+            "parent": "1dfec4305f"
+        },
+        {
+            "collapsed": false,
+            "id": "5d883f3de6",
+            "info": "",
+            "name": "Max Borth",
+            "parent": "4b75d19ea0"
+        },
+        {
+            "collapsed": false,
+            "id": "f19a9149d4",
+            "info": "",
+            "name": "Luke Borth",
+            "parent": "4b75d19ea0"
+        },
+        {
+            "collapsed": false,
+            "id": "a966ab586a",
+            "info": "",
+            "name": "Mollie Borth",
+            "parent": "4b75d19ea0"
+        },
+        {
+            "collapsed": false,
+            "id": "25ba20c5ee",
+            "info": "",
+            "name": "Zach Borth",
+            "parent": "4b75d19ea0"
+        },
+        {
+            "collapsed": false,
+            "id": "d787b807d3",
+            "info": "",
+            "name": "Alyssa Kussow / Jimmy Kussow",
+            "parent": "4b75d19ea0"
+        },
+        {
+            "collapsed": false,
+            "id": "4efa8553bb",
+            "info": "",
+            "name": "Austin Borth",
+            "parent": "4b75d19ea0"
+        },
+        {
+            "collapsed": false,
+            "id": "fce98110e7",
+            "info": "",
+            "name": "Evan Borth",
+            "parent": "4b75d19ea0"
+        },
+        {
+            "collapsed": false,
+            "id": "24edaed761",
+            "info": "Sources\n[99] Nancy Borth • family notice: https://angelcrestinc.com/obituaries/nancy-marie-borth/",
+            "name": "Nancy's great-granddaughter",
+            "parent": "1dfec4305f"
+        },
+        {
+            "collapsed": false,
+            "id": "cef37e18de",
+            "info": "",
+            "name": "Sadie",
+            "parent": "24edaed761"
+        },
+        {
+            "collapsed": false,
+            "id": "ab7ed6d2f9",
+            "info": "Richard 1950–2026. Married 1974.\n\nSources\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
+            "name": "Richard Joseph Jakelski & Mary Alice Hall",
+            "parent": "40f6ab9682"
+        },
+        {
+            "collapsed": false,
+            "id": "61c14a9620",
+            "info": "Richard Joseph's child.\n\nSources\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982",
+            "name": "Lisa Jakelski / Steven Yi",
+            "parent": "ab7ed6d2f9"
+        },
+        {
+            "collapsed": false,
+            "id": "c09c21bc49",
+            "info": "Richard Joseph's child.\n\nSources\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982",
+            "name": "Sarah Jakelski",
+            "parent": "ab7ed6d2f9"
+        },
+        {
+            "collapsed": false,
+            "id": "22d3b06642",
+            "info": "Richard Joseph's child.\n\nSources\n[3] Richard Joseph Jakelski • 2026: https://www.dignitymemorial.com/obituaries/snellville-ga/richard-jakelski-13105982",
+            "name": "Richard Jakelski",
+            "parent": "ab7ed6d2f9"
+        },
+        {
+            "collapsed": false,
+            "id": "7c33c45d89",
+            "info": "Married Patrick in 1968. The evidence doesn't establish who Brian's mother was.\n\nSources\n[2] Marie Theresa Jakelski • 2015: https://www.otthaverstock.com/obituary/Marie-Jakelski/services\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
+            "name": "Deborah Pugh (Patrick's wife)",
+            "parent": "950011c5ea",
+            "color": "#8f96a3"
+        },
+        {
+            "collapsed": false,
+            "id": "486da3997b",
+            "info": "Merrick's mother, also known as Valerie Jakelski. Daughter of Ruth Becker. Her father is not established.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
+            "name": "Valerie J. Becker",
+            "parent": "30d6e03c7c",
+            "color": "#2fae8c"
+        },
+        {
+            "collapsed": false,
+            "id": "5ba65e0c6a",
+            "info": "Valerie's mother, Merrick's grandmother. Born Ruth Christiansen on August 22, 1926 in Hammond, Indiana. Died 2022. Telephone operator in 1950.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[115] 1940 census • Ruth and siblings: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/lake-county/ed/45-111/m-t0627-01068-00012.jpg\n[116] 1950 census • Ruth’s work: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-173914%2F43290879-Indiana-173914-0002.jpg/full/full/0/default.jpg",
+            "name": "Ruth Becker",
+            "parent": "486da3997b"
+        },
+        {
+            "collapsed": false,
+            "id": "21049a7a79",
+            "info": "Ruth's father, Merrick's great-grandfather. Born June 29, 1895 or 1896 in Washburn, Wisconsin. Worked for DuPont in East Chicago and lived on 165th Street in Hammond.\n\nSources\n[115] 1940 census • Ruth and siblings: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/lake-county/ed/45-111/m-t0627-01068-00012.jpg\n[116] 1950 census • Ruth’s work: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-173914%2F43290879-Indiana-173914-0002.jpg/full/full/0/default.jpg\n[117] Helmer Christiansen • 1942: https://catalog.archives.gov/id/380135468?objectId=380135545\n[122] Bayfield County • birth index: https://wigenwebsites.org/bayfield/births/births-caddotte.html\n[123] 1900 census • nine children: https://archive.org/details/12thcensusofpopu1778unit/page/n236/mode/1up",
+            "name": "Helmer Christiansen",
+            "parent": "5ba65e0c6a"
+        },
+        {
+            "collapsed": false,
+            "id": "9f9c19a138",
+            "info": "Helmer's father. Born about 1860 in Norway. Blacksmith at the DuPont powder works in Washburn, Wisconsin. Died at 55; the newspaper's wording points to January 29, 1916.\n\nSources\n[124] 1910 census • Fred and Carrie: https://archive.org/details/13thcensus1910po1700unit/page/n546/mode/1up\n[126] Silver anniversary • 1908: https://www.loc.gov/resource/sn85040437/1908-07-23/ed-1/?sp=4\n[128] Fred Christiansen • 1916: https://www.loc.gov/resource/sn85040437/1916-02-03/ed-1/?sp=5\n[129] Fred’s funeral • 1916: https://www.loc.gov/resource/sn85040437/1916-02-10/ed-1/?sp=1",
+            "name": "Fred Christiansen",
+            "parent": "21049a7a79"
+        },
+        {
+            "collapsed": false,
+            "id": "83703b85ac",
+            "info": "Helmer's mother. Born in Norway; her obituary gives June 18, 1860. Came to America in 1883, married Fred that year in Cumberland, Wisconsin, and moved to Washburn in 1886. Died December 6, 1913.\n\nUnconfirmed: she may be Karen Hansdatter, born June 17, 1860 in Jevnaker, daughter of Hans Hansen and Kari Christoffersdatter. That family is not in this tree.\n\nSources\n[123] 1900 census • nine children: https://archive.org/details/12thcensusofpopu1778unit/page/n236/mode/1up\n[126] Silver anniversary • 1908: https://www.loc.gov/resource/sn85040437/1908-07-23/ed-1/?sp=4\n[127] Carrie Hanson Christianson • 1913: https://www.loc.gov/resource/sn85040437/1913-12-11/ed-1/?sp=5\n[133] Karen Hansen • passenger list: https://media.digitalarkivet.no/em20110222650399\n[135] Hadeland Lag • family 294: https://hadelandlag.org/history/Brua/pdf/EmSearch-2009.pdf#page=1",
+            "name": "Carrie Hanson",
+            "parent": "21049a7a79"
+        },
+        {
+            "collapsed": false,
+            "id": "e3e487438a",
+            "info": "Named in Carrie's 1913 obituary.\n\nSources\n[127] Carrie Hanson Christianson • 1913: https://www.loc.gov/resource/sn85040437/1913-12-11/ed-1/?sp=5",
+            "name": "Carrie Hanson's siblings",
+            "parent": "83703b85ac",
+            "color": "#7dbba5"
+        },
+        {
+            "collapsed": false,
+            "id": "088a218781",
+            "info": "Living in Bisbee, Arizona in 1913.",
+            "name": "Bertha Hovind",
+            "parent": "e3e487438a"
+        },
+        {
+            "collapsed": false,
+            "id": "af0babaec8",
+            "info": "Living in Norway in 1913.",
+            "name": "Marie Olson",
+            "parent": "e3e487438a"
+        },
+        {
+            "collapsed": false,
+            "id": "5a4a3abbf9",
+            "info": "Living in Borup, Minnesota in 1913.",
+            "name": "E. A. Hanson",
+            "parent": "e3e487438a"
+        },
+        {
+            "collapsed": false,
+            "id": "e82fe425ca",
+            "info": "Living in Borup, Minnesota in 1913.",
+            "name": "Julius Hanson",
+            "parent": "e3e487438a"
+        },
+        {
+            "collapsed": false,
+            "id": "ddee44723a",
+            "info": "Fred and Carrie's other children. With Helmer there were nine.\n\nSources\n[123] 1900 census • nine children: https://archive.org/details/12thcensusofpopu1778unit/page/n236/mode/1up\n[124] 1910 census • Fred and Carrie: https://archive.org/details/13thcensus1910po1700unit/page/n546/mode/1up\n[127] Carrie Hanson Christianson • 1913: https://www.loc.gov/resource/sn85040437/1913-12-11/ed-1/?sp=5\n[128] Fred Christiansen • 1916: https://www.loc.gov/resource/sn85040437/1916-02-03/ed-1/?sp=5",
+            "name": "Helmer's siblings",
+            "parent": "21049a7a79",
+            "color": "#7dbba5"
+        },
+        {
+            "collapsed": false,
+            "id": "e130fe1157",
+            "info": "Born 1884. Taught school in 1910.",
+            "name": "Anna Christiansen",
+            "parent": "ddee44723a"
+        },
+        {
+            "collapsed": false,
+            "id": "3a8f207148",
+            "info": "Born 1886.",
+            "name": "Louis Christiansen",
+            "parent": "ddee44723a"
+        },
+        {
+            "collapsed": false,
+            "id": "2dc0a8c22b",
+            "info": "Born 1888. Living in San Francisco in 1916.",
+            "name": "Emma Christiansen",
+            "parent": "ddee44723a"
+        },
+        {
+            "collapsed": false,
+            "id": "f563006df2",
+            "info": "Born 1890.",
+            "name": "Melius Christiansen",
+            "parent": "ddee44723a"
+        },
+        {
+            "collapsed": false,
+            "id": "4951b455fa",
+            "info": "Born 1892.",
+            "name": "Frank Christiansen",
+            "parent": "ddee44723a"
+        },
+        {
+            "collapsed": false,
+            "id": "07db2a8082",
+            "info": "Born 1894.",
+            "name": "Fred Christiansen",
+            "parent": "ddee44723a"
+        },
+        {
+            "collapsed": false,
+            "id": "00e10cb029",
+            "info": "Born 1898.",
+            "name": "Melvin Christiansen",
+            "parent": "ddee44723a"
+        },
+        {
+            "collapsed": false,
+            "id": "c365607bfd",
+            "info": "Born 1900. Called Monroe in his father's death notice.",
+            "name": "Morris Christiansen",
+            "parent": "ddee44723a"
+        },
+        {
+            "collapsed": false,
+            "id": "8a5582c96a",
+            "info": "Ruth's mother, Merrick's great-grandmother. Born about 1900 in Wisconsin.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[115] 1940 census • Ruth and siblings: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/lake-county/ed/45-111/m-t0627-01068-00012.jpg\n[116] 1950 census • Ruth’s work: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-173914%2F43290879-Indiana-173914-0002.jpg/full/full/0/default.jpg",
+            "name": "Lillian Pernier",
+            "parent": "5ba65e0c6a"
+        },
+        {
+            "collapsed": false,
+            "id": "7725c2af62",
+            "info": "Both born in the United States, according to the 1950 census.\n\nSources\n[116] 1950 census • Ruth’s work: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-173914%2F43290879-Indiana-173914-0002.jpg/full/full/0/default.jpg",
+            "name": "Lillian's parents (unnamed)",
+            "parent": "8a5582c96a",
+            "color": "#8f96a3"
+        },
+        {
+            "collapsed": false,
+            "id": "8ff82c99e3",
+            "info": "Helmer and Lillian's other children. Ruth's obituary counts five sisters and two brothers. One sister's name remains unknown.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[115] 1940 census • Ruth and siblings: https://nara-1940-census.s3.amazonaws.com/population-schedules/in/lake-county/ed/45-111/m-t0627-01068-00012.jpg\n[116] 1950 census • Ruth’s work: https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-173914%2F43290879-Indiana-173914-0002.jpg/full/full/0/default.jpg",
+            "name": "Ruth's siblings",
+            "parent": "5ba65e0c6a",
+            "color": "#7dbba5"
+        },
+        {
+            "collapsed": false,
+            "id": "e843057a51",
+            "info": "Born c. 1923 in Wisconsin.",
+            "name": "Betty Christiansen",
+            "parent": "8ff82c99e3"
+        },
+        {
+            "collapsed": false,
+            "id": "74b31d3524",
+            "info": "Born January 28, 1924. His draft registration says South Chicago, Illinois.\n\nSources\n[118] Elmer Christianson • registration: https://catalog.archives.gov/id/703774604?objectId=703774652",
+            "name": "Elmer Christiansen",
+            "parent": "8ff82c99e3"
+        },
+        {
+            "collapsed": false,
+            "id": "1b4b4befaf",
+            "info": "Born c. 1929.",
+            "name": "Dorothy Christiansen",
+            "parent": "8ff82c99e3"
+        },
+        {
+            "collapsed": false,
+            "id": "8b7699398c",
+            "info": "Born c. 1931.",
+            "name": "Robert Christiansen",
+            "parent": "8ff82c99e3"
+        },
+        {
+            "collapsed": false,
+            "id": "2730b0504c",
+            "info": "Born c. 1933.",
+            "name": "Jean Christiansen",
+            "parent": "8ff82c99e3"
+        },
+        {
+            "collapsed": false,
+            "id": "842484c280",
+            "info": "Born c. 1937.",
+            "name": "Patricia Christiansen",
+            "parent": "8ff82c99e3"
+        },
+        {
+            "collapsed": false,
+            "id": "c91e09d7df",
+            "info": "Besides Merrick. Likely Merrick's cousins through Cheryl Davis. Mary Lucille Davis's notice calls them her step-grandchildren.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
+            "name": "Ruth's other grandchildren",
+            "parent": "5ba65e0c6a",
+            "color": "#7dbba5"
+        },
+        {
+            "collapsed": false,
+            "id": "206ecd50bb",
+            "info": "",
+            "name": "Jennifer Soper / James Soper",
+            "parent": "c91e09d7df"
+        },
+        {
+            "collapsed": false,
+            "id": "02009cc002",
+            "info": "The Davis notice spells the surname Steven.",
+            "name": "Alyssa Stephen / Rob Stephen",
+            "parent": "c91e09d7df"
+        },
+        {
+            "collapsed": false,
+            "id": "4d84d9efa4",
+            "info": "",
+            "name": "Kathleen Lynn / John Lynn",
+            "parent": "c91e09d7df"
+        },
+        {
+            "collapsed": false,
+            "id": "e89b66732b",
+            "info": "Ruth's notice does not assign them to individual parents.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294",
+            "name": "Ruth's great-grandchildren",
+            "parent": "5ba65e0c6a",
+            "color": "#7dbba5"
+        },
+        {
+            "collapsed": false,
+            "id": "ea650541cc",
+            "info": "",
+            "name": "Joshua McCarty",
+            "parent": "e89b66732b"
+        },
+        {
+            "collapsed": false,
+            "id": "611dbc35dd",
+            "info": "",
+            "name": "Zachary Flores",
+            "parent": "e89b66732b"
+        },
+        {
+            "collapsed": false,
+            "id": "19e373158e",
+            "info": "",
+            "name": "Jeffery Soper",
+            "parent": "e89b66732b"
+        },
+        {
+            "collapsed": false,
+            "id": "b94c0e7df3",
+            "info": "",
+            "name": "Isabel Flores",
+            "parent": "e89b66732b"
+        },
+        {
+            "collapsed": false,
+            "id": "8c0dc0d848",
+            "info": "",
+            "name": "Lily Farmer",
+            "parent": "e89b66732b"
+        },
+        {
+            "collapsed": false,
+            "id": "62897712e6",
+            "info": "",
+            "name": "Justin Soper",
+            "parent": "e89b66732b"
+        },
+        {
+            "collapsed": false,
+            "id": "fc9e1b872f",
+            "info": "",
+            "name": "Cassidy Farmer",
+            "parent": "e89b66732b"
+        },
+        {
+            "collapsed": false,
+            "id": "f5e98229ca",
+            "info": "",
+            "name": "Chevelle Stephen",
+            "parent": "e89b66732b"
+        },
+        {
+            "collapsed": false,
+            "id": "45a64fe521",
+            "info": "The evidence doesn't establish who Valerie's father was.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294",
+            "name": "Ralph G. Becker (Ruth's husband)",
+            "parent": "5ba65e0c6a",
+            "color": "#8f96a3"
+        },
+        {
+            "collapsed": false,
+            "id": "e7013119da",
+            "info": "Sources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294",
+            "name": "Valerie's sister",
+            "parent": "486da3997b",
+            "color": "#7dbba5"
+        },
+        {
+            "collapsed": false,
+            "id": "b00caf2c19",
+            "info": "Cheryl is Ruth Becker's daughter. Joseph is known as Joe.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
+            "name": "Cheryl Davis / Joseph Davis",
+            "parent": "e7013119da"
+        },
+        {
+            "collapsed": false,
+            "id": "49d5bc40ab",
+            "info": "Sources\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
+            "name": "Joseph Davis's mother",
+            "parent": "b00caf2c19"
+        },
+        {
+            "collapsed": false,
+            "id": "0f78ce47d1",
+            "info": "Joseph Davis's mother and her husband. Her 2018 notice also lists Jennifer Soper, Alyssa Stephen and Kathleen Lynn as step-grandchildren. They appear here among Ruth Becker's grandchildren.\n\nSources\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
+            "name": "Mary Lucille Beckman & Jerome F. Davis",
+            "parent": "49d5bc40ab"
+        },
+        {
+            "collapsed": false,
+            "id": "78c5c546a1",
+            "info": "Mary Lucille's other children.\n\nSources\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
+            "name": "Joseph Davis's siblings",
+            "parent": "0f78ce47d1"
+        },
+        {
+            "collapsed": false,
+            "id": "7fd87299e4",
+            "info": "",
+            "name": "Loretta Davis McKinstry / Wayne McKinstry",
+            "parent": "78c5c546a1"
+        },
+        {
+            "collapsed": false,
+            "id": "2f2e996041",
+            "info": "",
+            "name": "Julie Olthoff / Ron Olthoff",
+            "parent": "78c5c546a1"
+        },
+        {
+            "collapsed": false,
+            "id": "02cf120e75",
+            "info": "",
+            "name": "Audrey Worthington",
+            "parent": "78c5c546a1"
+        },
+        {
+            "collapsed": false,
+            "id": "7db24bfc71",
+            "info": "",
+            "name": "Philip Davis / Lorna",
+            "parent": "78c5c546a1"
+        },
+        {
+            "collapsed": false,
+            "id": "cae1a6d3a8",
+            "info": "",
+            "name": "Teresa McGinley / Frank McGinley",
+            "parent": "78c5c546a1"
+        },
+        {
+            "collapsed": false,
+            "id": "3f4cf3a840",
+            "info": "",
+            "name": "Pauline Dravet / Jim Dravet",
+            "parent": "78c5c546a1"
+        },
+        {
+            "collapsed": false,
+            "id": "84f78f0346",
+            "info": "Listed without assigning parents.\n\nSources\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
+            "name": "Mary Lucille's grandchildren",
+            "parent": "0f78ce47d1"
+        },
+        {
+            "collapsed": false,
+            "id": "41919288c6",
+            "info": "",
+            "name": "Gregory Mikels / Demi",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "dd0839b392",
+            "info": "",
+            "name": "Alan Worthington",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "3527dc9f7a",
+            "info": "",
+            "name": "Colleen Scholes / Brandon Scholes",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "1c751643ae",
+            "info": "",
+            "name": "Carla Edmiston / Jesse Edmiston",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "c60cb91f61",
+            "info": "",
+            "name": "Sarah Davis Reitinger / Jon Reitinger",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "42aaf34384",
+            "info": "",
+            "name": "Michael Davis",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "2a70a289b6",
+            "info": "",
+            "name": "Kathleen Davis",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "93aadafa30",
+            "info": "",
+            "name": "Eric McGinley / Karrigan",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "597eff674e",
+            "info": "",
+            "name": "Justine McGinley",
+            "parent": "84f78f0346"
+        },
+        {
+            "collapsed": false,
+            "id": "4e7f245dac",
+            "info": "Sources\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
+            "name": "Mary Lucille Beckman's siblings",
+            "parent": "0f78ce47d1"
+        },
+        {
+            "collapsed": false,
+            "id": "98d9bd32a9",
+            "info": "",
+            "name": "James P. Beckman",
+            "parent": "4e7f245dac"
+        },
+        {
+            "collapsed": false,
+            "id": "492fb01a9f",
+            "info": "",
+            "name": "Dorothy Pictor",
+            "parent": "4e7f245dac"
+        },
+        {
+            "collapsed": false,
+            "id": "f214a9260e",
+            "info": "",
+            "name": "Catherine Ochs",
+            "parent": "4e7f245dac"
+        },
+        {
+            "collapsed": false,
+            "id": "779386e9ca",
+            "info": "",
+            "name": "Carolyn Anello",
+            "parent": "4e7f245dac"
+        },
+        {
+            "collapsed": false,
+            "id": "7a5c1c1d68",
+            "info": "",
+            "name": "John Beckman",
+            "parent": "4e7f245dac"
+        },
+        {
+            "collapsed": false,
+            "id": "115fe565ae",
+            "info": "Sources\n[5] Mary Lucille Davis • 2018: https://www.whitelovefuneralhome.com/obituary/MaryLu-Davis",
+            "name": "Mary Lucille Beckman's parents",
+            "parent": "0f78ce47d1"
+        },
+        {
+            "collapsed": false,
+            "id": "1270d23769",
+            "info": "",
+            "name": "Edward Beckman / Sabena Berg",
+            "parent": "115fe565ae"
+        },
+        {
+            "collapsed": false,
+            "id": "b3c1ce1014",
+            "info": "Listed as Valerie's partner in Ruth's 2022 notice.\n\nSources\n[1] Ruth Becker • 2022: https://www.dignitymemorial.com/obituaries/crown-point-in/ruth-becker-10843294",
+            "name": "Ken Bruce (Valerie's partner)",
+            "parent": "486da3997b",
+            "color": "#8f96a3"
+        },
+        {
+            "collapsed": false,
+            "id": "a779eecd72",
+            "info": "Elmer B. Mauger's obituary names Merrick and Alora Jakelski as his grandchildren, and Christopher Mauger's notice calls them his nephew and niece. Neither notice names their parents. A 2007 marriage entry for Brian Patrick Jakelski and Margaret Adlyn Mauger suggests a connection through marriage.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
+            "name": "Mauger connection",
+            "parent": "30d6e03c7c",
+            "color": "#c0855a"
+        },
+        {
+            "collapsed": false,
+            "id": "519ab7a908",
+            "info": "1943–2021.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger",
+            "name": "Elmer B. Mauger",
+            "parent": "a779eecd72"
+        },
+        {
+            "collapsed": false,
+            "id": "e2741b6999",
+            "info": "1967–2023. Son of Elmer B. Mauger and Barbara Stedman.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
+            "name": "Christopher J. Mauger",
+            "parent": "519ab7a908"
+        },
+        {
+            "collapsed": false,
+            "id": "b0ee520bb4",
+            "info": "Elmer B.'s daughter.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
+            "name": "Nancy Wright / Patrick Wright",
+            "parent": "519ab7a908"
+        },
+        {
+            "collapsed": false,
+            "id": "24e9d749dd",
+            "info": "Elmer B.'s daughter. Probably the Margaret Adlyn Mauger in the 2007 marriage entry with Brian Patrick Jakelski.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger\n[12] Indiana Legacy • marriages: https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=Jakelski&results=1",
+            "name": "Margaret Jakelski / George Friedrich",
+            "parent": "519ab7a908"
+        },
+        {
+            "collapsed": false,
+            "id": "2e8bd4eb55",
+            "info": "Named with Merrick as Elmer B.'s grandchild. Alora's parents, and the exact relationship to Merrick, are not specified.\n\nSources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
+            "name": "Alora Jakelski",
+            "parent": "519ab7a908"
+        },
+        {
+            "collapsed": false,
+            "id": "dc151bc131",
+            "info": "Sources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger",
+            "name": "Elmer B. Mauger's parents",
+            "parent": "519ab7a908"
+        },
+        {
+            "collapsed": false,
+            "id": "58aa37120d",
+            "info": "",
+            "name": "Elmer O. Mauger / Margaret McGuire",
+            "parent": "dc151bc131"
+        },
+        {
+            "collapsed": false,
+            "id": "7d7c30791e",
+            "info": "Sources\n[10] Elmer B. Mauger • 2021: https://www.otthaverstock.com/obituary/Elmer-Mauger",
+            "name": "Elmer B. Mauger's sisters",
+            "parent": "519ab7a908"
+        },
+        {
+            "collapsed": false,
+            "id": "c315400a08",
+            "info": "",
+            "name": "Jeri Brown / Gary Brown",
+            "parent": "7d7c30791e"
+        },
+        {
+            "collapsed": false,
+            "id": "27d9a0a206",
+            "info": "",
+            "name": "Peggy Yonker",
+            "parent": "7d7c30791e"
+        },
+        {
+            "collapsed": false,
+            "id": "3db91b2b17",
+            "info": "",
+            "name": "Mary Jo Mauger",
+            "parent": "7d7c30791e"
+        },
+        {
+            "collapsed": false,
+            "id": "0cd74c611c",
+            "info": "Sources\n[11] Christopher J. Mauger • 2023: https://www.otthaverstock.com/obituary/Christopher-Mauger",
+            "name": "Barbara Stedman (Christopher's mother)",
+            "parent": "519ab7a908"
+        }
+    ],
+    "root": "30d6e03c7c"
 }

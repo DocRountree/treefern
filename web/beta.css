@@ -1,10 +1,6 @@
 /* The beta's panel and forms, on top of style.css and view.css. */
 .beta .hint { margin: 0; }
-.file-btns { display: flex; gap: 4px; }
-.file-btns button { background: none; border: 0; border-radius: 6px; padding: 6px 10px; }
-.file-btns button:hover:not(:disabled) { background: var(--btn); }
-.file-btns button:disabled { opacity: .4; }
-[hidden].file-btns { display: none; }
+.beta .hint[hidden] { display: none; }
 .beta #info { margin-top: 12px; }
 #relations { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 8px 0; }
 #relations .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
@@ -16,20 +12,17 @@
 #relations div { display: flex; flex-wrap: wrap; gap: 2px 4px; }
 #relations button { background: none; border: 0; padding: 3px 6px; color: var(--link); text-align: left; border-radius: 6px; }
 #relations button:hover { background: var(--btn); }
-.beta .actions { grid-template-columns: repeat(3, 1fr); margin-bottom: 10px; }
-.who { max-height: 180px; overflow-y: auto; flex-direction: column; align-items: flex-start !important; flex-wrap: nowrap !important; }
-.who:empty { display: none; }
-.error { color: var(--danger); }
-.error:empty { display: none; }
-dialog select { font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
+#path { list-style: none; margin: 6px 0 0; padding: 0; }
+#path button { background: none; border: 0; padding: 3px 0; color: var(--link); text-align: left; }
+#path span { color: var(--dim); font-size: 13px; }
+#pathBox h3 { margin: 18px 0 0; }
 @media (max-width: 760px) {
   .beta #details { display: flex; flex-direction: column; }
   .beta #info { margin-top: 0; }
   .beta #relations { order: 1; margin-top: 16px; }
-  .beta .centre-btn { order: 2; align-self: flex-start; }
+  .beta #pathBox { order: 2; }
+  .beta .centre-btn { order: 3; margin-top: 14px; align-self: flex-start; }
   .beta .channel { display: none; }
   #relations button { padding: 8px 6px; }
   #relations dt { padding-top: 9px; }
-  .file-btns button { padding: 6px; font-size: 13px; }
-  .beta:has(#fileBtns:not([hidden])) .tree-name { display: none; }
 }

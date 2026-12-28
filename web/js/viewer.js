@@ -258,7 +258,7 @@ async function start() {
         if (r.status === 404) return showMessage(`There is no tree called “${name}” here.`, samples);
         if (!r.ok) throw new Error(`${r.status} ${r.statusText}`);
         const top = await r.json();
-        if (Array.isArray(top.edges)) return location.replace('beta.html' + location.search);  // a family file: the beta shows those
+        if (Array.isArray(top.families)) return location.replace('beta.html' + location.search);  // a family file: the beta shows those
         const root = fromJson(top);
         const title = typeof top.title === 'string' && top.title ? top.title : root.name;
         doc.load(root, name);

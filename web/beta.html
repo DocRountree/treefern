@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TreeFern beta</title>
-<meta name="description" content="An experimental TreeFern for family trees, where a person can have more than one parent.">
+<meta name="description" content="An experimental TreeFern for family trees: one page that opens up as you zoom in.">
 <meta name="theme-color" content="#0e111a">
 <link rel="icon" href="treefern.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -17,9 +17,6 @@
   <h1 id="treeName" class="tree-name"></h1>
   <span class="channel">beta</span>
   <div class="bar-actions">
-    <span id="fileBtns" class="file-btns" hidden>
-      <button id="newBtn">New</button><button id="openBtn">Open</button><button id="saveBtn">Download</button><button id="undoBtn">Undo</button>
-    </span>
     <button class="icon-btn" id="backBtn" title="Back to the starting person" aria-label="Back to the starting person">
       <svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></svg>
     </button>
@@ -34,7 +31,7 @@
 
 <main id="stage">
   <canvas id="tree" tabindex="0" aria-label="Family tree"></canvas>
-  <p class="hint">Each white joint is a family: orange branches lead to its parents, green to its children. Tap anyone to zoom in on theirs.</p>
+  <p class="hint">Parents above, children below, brothers and sisters to the side. A disc with a second rim has a family inside: tap it to zoom in.</p>
   <div id="message" class="message" hidden></div>
   <div class="zoom-btns">
     <button class="icon-btn" id="zoomIn" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -51,34 +48,14 @@
   <section id="details">
     <h2 id="title"></h2>
     <p id="kin" class="kin"></p>
-    <div id="editBtns" class="actions" hidden>
-      <button id="relBtn">Add relative…</button><button id="editBtn">Edit…</button><button id="removeBtn" class="danger">Remove</button>
-    </div>
-    <button id="centreBtn" class="centre-btn">Grow the tree from here</button>
+    <button id="centreBtn" class="centre-btn">Redraw from here</button>
     <div id="relations"></div>
     <div id="info" class="info"></div>
+    <div id="pathBox"><h3 id="pathTitle"></h3><ol id="path"></ol></div>
     <div id="pics" class="pics"></div>
   </section>
 </aside>
 
-<dialog id="relDlg"><form method="dialog" id="relForm">
-  <h2 id="relTitle"></h2>
-  <label>They are this person's <select id="relKind">
-    <option value="parent">parent</option><option value="child">child</option><option value="partner">partner</option></select></label>
-  <label>Name <input id="relName" autocomplete="off" required></label>
-  <fieldset class="choice who" id="relWho"></fieldset>
-  <fieldset class="choice who" id="relAlso"></fieldset>
-  <p id="relError" class="dlg-hint error" role="alert"></p>
-  <div class="dlg-buttons"><button type="button" id="relCancel">Cancel</button><button class="primary" id="relOk">Add</button></div>
-</form></dialog>
-
-<dialog id="editDlg"><form method="dialog" id="editForm">
-  <h2>Edit person</h2>
-  <label>Name <input id="editName" required autocomplete="off"></label>
-  <label>Notes <textarea id="editInfo" rows="8"></textarea></label>
-  <div class="dlg-buttons"><button type="button" id="editCancel">Cancel</button><button class="primary">OK</button></div>
-</form></dialog>
-<input type="file" id="fileInput" accept=".json,application/json" hidden>
 <script type="module" src="js/beta.js"></script>
 </body>
 </html>

@@ -140,24 +140,23 @@ Sample cladograms are in the [`samples`](samples) directory.
 
 To publish a tree for viewing only, put its JSON file in a `trees` directory at the top of the repository. It opens by name in the same way and is not listed in the editor's Samples menu. It is still public, like everything else in the repository.
 
-### Beta: people with more than one parent
+### Beta: zoomable family trees
 
-[`beta.html`](https://docrountree.github.io/treefern/beta.html) is an experimental web version for family trees. In the ordinary format each clade has one mother clade. In the beta, people are joined by edges that are followed from both ends, so a person can have several parents.
+[`beta.html`](https://docrountree.github.io/treefern/beta.html) is an experimental, view-only page for family trees, where a person can have two parents. The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the code and drawing are TreeFern's own.
 
-- The tree is made of the relationships. Each family is a joint where its parents (orange branches) and children (green branches) meet, so siblings sit side by side and no line crosses the tree.
-- Selecting a person marks their parents, siblings, children and partners. **Grow the tree from here** lays the tree out again from that person.
-- Siblings are worked out from shared parents, not stored.
-- `beta.html?file=name` views a file from `trees` without editing commands. `view.html?file=name` goes there by itself for beta files.
-- It opens ordinary TreeFern files, but its own files do not open in the desktop app or the main editor.
+- Parents are above, children below, and brothers and sisters to the side. Other partners are beside a person.
+- Each generation is smaller by about the same ratio, and the largest scale at which no discs touch is used, as in the fractal layout.
+- A disc with a second rim has a family inside. Tap it, or zoom in, to open it.
+- **Redraw from here** puts the selected person at the centre. The panel shows how they are related to the person at the centre.
+- `beta.html?file=name` opens `trees/name.json`. `view.html?file=name` goes there by itself for family files.
 
-A beta file has `"format": "treefern-graph-beta"`, a `focus` id, a list of `people` (`id`, `name`, `info`, optional `color` and `images`) and a list of `edges`, each stored once:
+A family file has a `focus` id, a list of `people` (`id`, `name`, `info`, optional `color` and `images`) and a list of `families`:
 
 ```json
-{ "type": "parent",  "from": "parent id", "to": "child id" }
-{ "type": "partner", "from": "a", "to": "b", "label": "Married" }
+{ "parents": ["a", "b"], "children": ["c", "d"], "kind": "Married" }
 ```
 
-A parent edge can have `"label": "Step"`, or `"assumed": true` when the parents are taken from a recorded sibling. A person with `"group": true` stands for one of several people the records do not tell apart. The format may still change.
+A family can have `"step": true`, and `"assumed"` lists children whose parents are taken from a recorded sibling. A person with `"group": true` stands for one of several people the records do not tell apart. The desktop app and the main editor do not open these files, and the format may still change.
 
 ## File format
 

@@ -11,7 +11,6 @@ const POLY_GAP = 0.94;         // fraction of its wedge a child fills (both styl
 const POLY_ONLY_CHILD = 0.78;  // radius of a single child
 const POLY_EXP = 0.68;         // wedge share = weight^POLY_EXP (both styles)
 // standard style
-export const STD_CURVE = 0.1;  // how far a branch bows, as a fraction of its length
 export const STD_WIDTH = 0.09;  // branch width, in units of the frame it leaves
 // Labels inside nodes: every node is a disc of this radius, in its own units
 // (1 = its outgoing branch), with its name fitted inside. Tune here; above
@@ -39,8 +38,6 @@ export class Layout {
         this.spread = DEFAULT_SPREAD;
         this.shrink = DEFAULT_SHRINK;
         this.curl = DEFAULT_CURL;
-        this.weightExp = STD_WEIGHT_EXP;
-        this.wedgeExp = POLY_EXP;
         this.loc = new Map();   // node -> Local (root: relative to the view)
         this.ext = new Map();   // subtree radius around the node's origin, own units
         this.size = new Map();  // node + all descendants (ignores collapse)
@@ -121,7 +118,7 @@ export class Layout {
 
     // Angle of each child's wedge: proportional to weight^POLY_EXP, summing to `total`.
     wedges(kids, total) {
-        const th = kids.map(k => Math.pow(this.weight(k), this.wedgeExp));
+        const th = kids.map(k => Math.pow(this.weight(k), POLY_EXP));
         const sum = th.reduce((a, b) => a + b, 0);
         return th.map(t => t * total / sum);
     }
@@ -229,7 +226,7 @@ export class Layout {
             let rest = 0;
             for (let i = 0; i < m; ++i) {
                 want[i] = i === m - 1 ? Math.sqrt(this.shrink)  // main stem
-                                      : this.shrink * Math.pow(this.weight(kids[i]) / wmax, this.weightExp);
+                                      : this.shrink * Math.pow(this.weight(kids[i]) / wmax, STD_WEIGHT_EXP);
                 if (i + 1 < m) rest += this.weight(kids[i]);
             }
             const imbalance = Math.max(0, (wmax - rest) / (wmax + rest));  // 0 = balanced fork
