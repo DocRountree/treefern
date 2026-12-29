@@ -1,7 +1,7 @@
 {
  "format": "treefern-family-beta",
  "title": "The Janowiak and Grams families",
- "about": "Family testimony confirms that Joe Makhlouf Sr. was the brother of Father George Shukri Makhlouf. The Jifna genealogy traces George’s paternal line through Shukri, Hanna and Odeh. It does not list Joe, so his link to Shukri is marked as likely.\n\nThe Janowiaks were Polish and settled in Milwaukee. The Klucks and Wantas came to Portage County, Wisconsin from Kashubia, in what is now northern Poland.\n\nThe Grams and Hoehn families came from Germany to farm in Blue Earth County, Minnesota. The Rountrees moved from the Carolinas to Kentucky and on to Kansas, where they married into the Kutinas, a Bohemian family who had settled near Ellis. The Leekeys lived in Cass Lake, Minnesota.\n\nSisters Tammy and Stephanie Grams married Joe Makhlouf and Mark Knoedler, respectively. The Makhlouf family originally came from Palestine.",
+ "about": "Family testimony confirms that Joe Makhlouf Sr. was the brother of Father George Shukri Makhlouf. The Jifna genealogy traces George’s paternal line through Shukri, Hanna and Odeh. It does not list Joe, so his link to Shukri is marked as likely.\n\nThe Janowiaks were Polish and settled in Milwaukee. The Klucks and Wantas came to Portage County, Wisconsin from Kashubia, in what is now northern Poland.\n\nThe Grams and Hoehn families came from Germany to farm in Blue Earth County, Minnesota. The Rountrees moved from the Carolinas to Kentucky and on to Kansas, where they married into the Kutinas, a Bohemian family who had settled near Ellis. The Leekeys lived in Cass Lake, Minnesota.\n\nSisters Tammy and Stephanie Grams married Joe Makhlouf and Mark Knoedler, respectively. The Makhlouf family originally came from Palestine.\n\nThe Jifna genealogy places Odeh and four brothers under an ancestor named Makhlouf. In Wisconsin, the 1950 census records a Donald W. Knoedler in Kenosha. His identification as Mark’s father is likely but remains unconfirmed.",
  "focus": "steven",
  "people": [
   {
@@ -4406,35 +4406,63 @@
   },
   {
    "id": "shellymak",
-   "name": "Shelly Makhlouf",
+   "name": "Shelley Makhlouf",
    "dates": "",
-   "info": "Shelly and her husband Joe Makhlouf are the parents of Joseph Makhlouf II.",
+   "info": "Also known as Shelly. Family recollection gives Olson as her probable birth surname. She and Joe Makhlouf Sr. are the parents of Joseph Makhlouf II.",
    "color": "#2fae8c"
   },
   {
    "id": "donknoedler",
-   "name": "Don Knoedler",
+   "name": "Donald W. Knoedler",
    "dates": "",
-   "info": "Father of Mark Knoedler.",
-   "color": "#2fae8c"
+   "info": "Known as Don. He and Jean are Mark’s parents. The 1950 Kenosha census lists a Wisconsin-born Donald W. Knoedler, 17, with Harold, Elna and Larry. His name, age and location fit Don, but the census does not establish that he later married Jean. In 2004, Don and Jean wrote about how other Wild Ones members helped them plan their native garden and how much they enjoyed the butterflies it attracted.",
+   "color": "#2fae8c",
+   "sources": [
+    {
+     "title": "Wild Ones Journal • January–February 2011, p. 20",
+     "url": "https://wildones.org/wp-content/images/2011Vol24No1-Journal.pdf#page=20"
+    },
+    {
+     "title": "1950 U.S. census • Kenosha, Wisconsin, district 30-9, lines 1–4",
+     "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Wisconsin%2F43290879-Wisconsin-125640%2F43290879-Wisconsin-125640-0016.jpg/full/2400,/0/default.jpg"
+    },
+    {
+     "title": "Don and Jean Knoedler • Wild Ones Journal, January–February 2004, p. 8",
+     "url": "https://wildones.org/wp-content/images/2004Vol17No1Journal.pdf#page=8"
+    }
+   ]
   },
   {
    "id": "jeanknoedler",
-   "name": "Jean Knoedler",
+   "name": "Jean E. Knoedler",
    "dates": "",
-   "info": "Mother of Mark Knoedler.",
-   "color": "#2fae8c"
+   "info": "Mother of Mark Knoedler. The Milwaukee-Southwest/Wehr chapter of Wild Ones listed Jean and Donald together in 2011. Her birth surname has not been established. In 2004, Don and Jean wrote about how other Wild Ones members helped them plan their native garden and how much they enjoyed the butterflies it attracted.",
+   "color": "#2fae8c",
+   "sources": [
+    {
+     "title": "Wild Ones Journal • January–February 2011, p. 20",
+     "url": "https://wildones.org/wp-content/images/2011Vol24No1-Journal.pdf#page=20"
+    },
+    {
+     "title": "Don and Jean Knoedler • Wild Ones Journal, January–February 2004, p. 8",
+     "url": "https://wildones.org/wp-content/images/2004Vol17No1Journal.pdf#page=8"
+    }
+   ]
   },
   {
    "id": "jf_odeh",
    "name": "Odeh Makhlouf",
    "dates": "",
-   "info": "عودة مخلوف. The Jifna genealogy traces two branches through his sons Hanna and Suleiman.",
+   "info": "عودة مخلوف. The Jifna genealogy names his father as Makhlouf and traces two branches through his sons Hanna and Suleiman.",
    "color": "#247f82",
    "sources": [
     {
-     "title": "Howiyya • Jifna family tree (Arabic)",
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
      "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Rabettah • Jifna family index (Arabic)",
+     "url": "https://rabettah.net/family/family.php?id=531"
     }
    ]
   },
@@ -4829,6 +4857,506 @@
    "sources": [
     {
      "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "khw",
+   "name": "Harold W. Knoedler",
+   "dates": "1892–1975",
+   "info": "Born in Wisconsin. In 1950 he was 57 and worked for a life insurance company in Kenosha. The identification of his son Donald with Mark’s father is probable.",
+   "color": "#537db0",
+   "sources": [
+    {
+     "title": "1950 U.S. census • Kenosha, Wisconsin, district 30-9, lines 1–4",
+     "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Wisconsin%2F43290879-Wisconsin-125640%2F43290879-Wisconsin-125640-0016.jpg/full/2400,/0/default.jpg"
+    },
+    {
+     "title": "Sunset Ridge Memorial Park • Kenosha burial list, Harold W. Knoedler",
+     "url": "https://peoplelegacy.com/myrtle_knutson-0J1b1S"
+    }
+   ]
+  },
+  {
+   "id": "kel",
+   "name": "Elna Knoedler",
+   "dates": "b. c. 1900",
+   "info": "Born in Michigan. The 1950 census lists Elna, age 50, as Harold’s wife and Donald and Larry as their sons. The link to Mark’s father is probable.",
+   "color": "#537db0",
+   "sources": [
+    {
+     "title": "1950 U.S. census • Kenosha, Wisconsin, district 30-9, lines 1–4",
+     "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Wisconsin%2F43290879-Wisconsin-125640%2F43290879-Wisconsin-125640-0016.jpg/full/2400,/0/default.jpg"
+    }
+   ]
+  },
+  {
+   "id": "klp",
+   "name": "Larry P. Knoedler",
+   "dates": "22 Aug 1933 – 11 Aug 2012",
+   "info": "Larry was 16 in the 1950 Kenosha census. He served in the U.S. Army and was buried at Sunset Ridge Memorial Park. He married Dorothy Nall in Kenosha on 6 April 1957. His brother Donald was likely Mark’s father.",
+   "color": "#537db0",
+   "sources": [
+    {
+     "title": "1950 U.S. census • Kenosha, Wisconsin, district 30-9, lines 1–4",
+     "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Wisconsin%2F43290879-Wisconsin-125640%2F43290879-Wisconsin-125640-0016.jpg/full/2400,/0/default.jpg"
+    },
+    {
+     "title": "Wisconsin veterans’ burial records • Larry P. Knoedler",
+     "url": "https://www.interment.net/united-states/wisconsin/veterans-burials/transcription/1012.php?page=283"
+    },
+    {
+     "title": "Dorothy A. Knoedler • Casey Family Options, 2020",
+     "url": "https://caseyfamilyoptions.com/dorothy-a-knoedler/"
+    }
+   ]
+  },
+  {
+   "id": "kdn",
+   "name": "Dorothy A. Knoedler",
+   "dates": "4 Dec 1937 – 13 May 2020",
+   "info": "Born Dorothy Nall in Milwaukee. She attended Bradford High School and later worked as an executive secretary at Tri-Clover. She married Larry Knoedler in Kenosha on 6 April 1957.",
+   "color": "#537db0",
+   "sources": [
+    {
+     "title": "Dorothy A. Knoedler • Casey Family Options, 2020",
+     "url": "https://caseyfamilyoptions.com/dorothy-a-knoedler/"
+    }
+   ]
+  },
+  {
+   "id": "kjn",
+   "name": "Jack Nall",
+   "dates": "",
+   "info": "Father of Dorothy Nall Knoedler.",
+   "color": "#537db0",
+   "sources": [
+    {
+     "title": "Dorothy A. Knoedler • Casey Family Options, 2020",
+     "url": "https://caseyfamilyoptions.com/dorothy-a-knoedler/"
+    }
+   ]
+  },
+  {
+   "id": "kmn",
+   "name": "Mabel Nall",
+   "dates": "",
+   "info": "Mother of Dorothy Nall Knoedler.",
+   "color": "#537db0",
+   "sources": [
+    {
+     "title": "Dorothy A. Knoedler • Casey Family Options, 2020",
+     "url": "https://caseyfamilyoptions.com/dorothy-a-knoedler/"
+    }
+   ]
+  },
+  {
+   "id": "jf_makhlouf",
+   "name": "Makhlouf",
+   "dates": "",
+   "info": "مخلوف. The earliest named ancestor in Howiyya’s Jifna tree. Rabettah also lists Odeh, Yacoub, Jeries, Hannoun and Habash with this patronymic. Neither source gives dates for this generation.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Rabettah • Jifna family index (Arabic)",
+     "url": "https://rabettah.net/family/family.php?id=531"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash",
+   "name": "Habash Makhlouf",
+   "dates": "",
+   "info": "حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Rabettah • Jifna family index (Arabic)",
+     "url": "https://rabettah.net/family/family.php?id=531"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_eid",
+   "name": "Eid Habash Makhlouf",
+   "dates": "",
+   "info": "عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_eid_ibrahim",
+   "name": "Ibrahim Eid Makhlouf",
+   "dates": "",
+   "info": "ابراهيم عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_eid_said",
+   "name": "Said Eid Makhlouf",
+   "dates": "",
+   "info": "سعيد عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_eid_jeries",
+   "name": "Jeries Eid Makhlouf",
+   "dates": "",
+   "info": "جريس عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_eid_hanna",
+   "name": "Hanna Eid Makhlouf",
+   "dates": "",
+   "info": "حنا عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_eid_makhlouf",
+   "name": "Makhlouf Eid Makhlouf",
+   "dates": "",
+   "info": "مخلوف عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_eid_habib",
+   "name": "Habib Eid Makhlouf",
+   "dates": "",
+   "info": "حبيب عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_qustandi",
+   "name": "Qustandi Habash Makhlouf",
+   "dates": "",
+   "info": "قصطندي حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_habash_habib",
+   "name": "Habib Habash Makhlouf",
+   "dates": "",
+   "info": "حبيب حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_hannoun",
+   "name": "Hannoun Makhlouf",
+   "dates": "",
+   "info": "حنون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Rabettah • Jifna family index (Arabic)",
+     "url": "https://rabettah.net/family/family.php?id=531"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_hannoun_ibrahim",
+   "name": "Ibrahim Hannoun Makhlouf",
+   "dates": "",
+   "info": "ابراهيم حنون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_hannoun_ibrahim_hanna",
+   "name": "Hanna Ibrahim Makhlouf",
+   "dates": "",
+   "info": "حنا ابراهيم حنون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_hannoun_ibrahim_boutros",
+   "name": "Boutros Ibrahim Makhlouf",
+   "dates": "",
+   "info": "بطرس ابراهيم حنون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_hannoun_boutros",
+   "name": "Boutros Hannoun Makhlouf",
+   "dates": "",
+   "info": "بطرس حنون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_hannoun_yousef",
+   "name": "Yousef Hannoun Makhlouf",
+   "dates": "",
+   "info": "يوسف حنون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_jeries",
+   "name": "Jeries Makhlouf",
+   "dates": "",
+   "info": "جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Rabettah • Jifna family index (Arabic)",
+     "url": "https://rabettah.net/family/family.php?id=531"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_jeries_issa",
+   "name": "Issa Jeries Makhlouf",
+   "dates": "",
+   "info": "عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_jeries_issa_salim",
+   "name": "Salim Issa Makhlouf",
+   "dates": "",
+   "info": "سليم عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_jeries_issa_jeries",
+   "name": "Jeries Issa Makhlouf",
+   "dates": "",
+   "info": "جريس عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_jeries_issa_bajis",
+   "name": "Bajis Issa Makhlouf",
+   "dates": "",
+   "info": "باجس عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_yacoub",
+   "name": "Yacoub Makhlouf",
+   "dates": "",
+   "info": "يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Rabettah • Jifna family index (Arabic)",
+     "url": "https://rabettah.net/family/family.php?id=531"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_yacoub_samara",
+   "name": "Samara Yacoub Makhlouf",
+   "dates": "",
+   "info": "سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_yacoub_samara_awad",
+   "name": "Awad Samara Makhlouf",
+   "dates": "",
+   "info": "عوض سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_yacoub_samara_yousef",
+   "name": "Yousef Samara Makhlouf",
+   "dates": "",
+   "info": "يوسف سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_yacoub_nakhleh",
+   "name": "Nakhleh Yacoub Makhlouf",
+   "dates": "",
+   "info": "نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_yacoub_nakhleh_jalil",
+   "name": "Jalil Nakhleh Makhlouf",
+   "dates": "",
+   "info": "جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_yacoub_nakhleh_yacoub",
+   "name": "Yacoub Nakhleh Makhlouf",
+   "dates": "",
+   "info": "يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_side_yacoub_nakhleh_hanna",
+   "name": "Hanna Nakhleh Makhlouf",
+   "dates": "",
+   "info": "حنا نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
      "url": "https://howiyya.com/Tree?Id=26262"
     }
    ]
@@ -5718,6 +6246,142 @@
    ],
    "children": [
     "jf_suleiman2"
+   ]
+  },
+  {
+   "parents": [
+    "khw",
+    "kel"
+   ],
+   "children": [
+    "donknoedler",
+    "klp"
+   ],
+   "kind": "Married",
+   "likely": {
+    "khw": [
+     "donknoedler"
+    ],
+    "kel": [
+     "donknoedler"
+    ]
+   }
+  },
+  {
+   "parents": [
+    "kjn",
+    "kmn"
+   ],
+   "children": [
+    "kdn"
+   ]
+  },
+  {
+   "parents": [
+    "klp",
+    "kdn"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "jf_makhlouf"
+   ],
+   "children": [
+    "jf_side_habash",
+    "jf_side_hannoun",
+    "jf_side_jeries",
+    "jf_side_yacoub",
+    "jf_odeh"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_habash"
+   ],
+   "children": [
+    "jf_side_habash_eid",
+    "jf_side_habash_qustandi",
+    "jf_side_habash_habib"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_habash_eid"
+   ],
+   "children": [
+    "jf_side_habash_eid_ibrahim",
+    "jf_side_habash_eid_said",
+    "jf_side_habash_eid_jeries",
+    "jf_side_habash_eid_hanna",
+    "jf_side_habash_eid_makhlouf",
+    "jf_side_habash_eid_habib"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_hannoun"
+   ],
+   "children": [
+    "jf_side_hannoun_ibrahim",
+    "jf_side_hannoun_boutros",
+    "jf_side_hannoun_yousef"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_hannoun_ibrahim"
+   ],
+   "children": [
+    "jf_side_hannoun_ibrahim_hanna",
+    "jf_side_hannoun_ibrahim_boutros"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_jeries"
+   ],
+   "children": [
+    "jf_side_jeries_issa"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_jeries_issa"
+   ],
+   "children": [
+    "jf_side_jeries_issa_salim",
+    "jf_side_jeries_issa_jeries",
+    "jf_side_jeries_issa_bajis"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_yacoub"
+   ],
+   "children": [
+    "jf_side_yacoub_samara",
+    "jf_side_yacoub_nakhleh"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_yacoub_samara"
+   ],
+   "children": [
+    "jf_side_yacoub_samara_awad",
+    "jf_side_yacoub_samara_yousef"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_yacoub_nakhleh"
+   ],
+   "children": [
+    "jf_side_yacoub_nakhleh_jalil",
+    "jf_side_yacoub_nakhleh_yacoub",
+    "jf_side_yacoub_nakhleh_hanna"
    ]
   }
  ]
