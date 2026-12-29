@@ -3159,7 +3159,9 @@ private:
             }
             line(depth);
             out += ']';
-        } else out += v.isObject() ? "{}" : v.isArray() ? "[]" : scalar(v);
+        } else if (v.isObject()) out += "{}";
+        else if (v.isArray()) out += "[]";
+        else out += scalar(v);
     }
 };
 
