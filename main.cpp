@@ -3627,13 +3627,13 @@ private:
     void paint(QPainter& p, const Block& b, double x, double y, double k, double alpha) {
         if (x + b.box.x1 * k < 0 || x + b.box.x0 * k > width() || y + b.box.y1 * k < 0 || y + b.box.y0 * k > height()
             || (b.box.x1 - b.box.x0) * k < 3) return;
-        const QRectF nextTo = QRectF(rect()).adjusted(-10, -10, 10, 10);
+        const QRectF near = QRectF(rect()).adjusted(-10, -10, 10, 10);
         p.setOpacity(alpha);
         p.setPen(QPen(T.fg, std::clamp(k * 0.022, 0.6, 5.0)));
         for (const auto& i : b.items)
             if (i.kind == Block::Line) {
                 QPointF a(x + i.a.x() * k, y + i.a.y() * k), c(x + i.b.x() * k, y + i.b.y() * k);
-                if (clipLine(nextTo, a, c)) p.drawLine(a, c);
+                if (clipLine(near, a, c)) p.drawLine(a, c);
             }
         for (const auto& i : b.items) {
             const QPointF c(x + i.x * k, y + i.y * k);
