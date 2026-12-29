@@ -50,5 +50,10 @@ fi
 version=$(git -C "$src" describe --always --dirty --abbrev=7 --exclude='*' 2>/dev/null || echo local)
 sed -i "s|<head>|<head>\\n<meta name=\"treefern-version\" content=\"$version\">|; s#\\(href\\|src\\)=\"\\([a-z/]*\\.\\(css\\|js\\)\\)\"#\\1=\"\\2?v=$version\"#g" "$out"/*.html
 sed -i "s#from '\\(\\./[a-z]*\\.js\\)'#from '\\1?v=$version'#" "$out"/js/*.js
-# Keep the family viewer and the dedicated page in sync.
-sed 's/<body /<body data-family="vinovskis-family" /;s|<title>TreeFern family tree|<title>Vinovskis and Ristvedt · TreeFern|' "$out/family.html" > "$out/vinovskis.html"
+# Families with an address of their own: copies of the family viewer that open one tree.
+# family.html?file=name goes on working for each of them.
+page() {  # <page> <tree> <title>
+  sed "s/<body /<body data-family=\"$2\" /;s|<title>TreeFern family tree|<title>$3 · TreeFern|" "$out/family.html" > "$out/$1.html"
+}
+page vinovskis vinovskis-family 'Vinovskis and Ristvedt'
+page janowiak janowiak-family 'Janowiak and Grams'
