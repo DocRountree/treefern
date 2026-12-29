@@ -220,7 +220,7 @@
   },
   {
    "id": "joemak",
-   "name": "Joe Makhlouf",
+   "name": "Joe Makhlouf Sr.",
    "dates": "",
    "info": "Father of Joseph Makhlouf II. According to family history, the Makhloufs originally came from Palestine.",
    "color": "#2fae8c"
@@ -4385,6 +4385,27 @@
      "url": "https://www.findagrave.com/memorial/71195827"
     }
    ]
+  },
+  {
+   "id": "shellymak",
+   "name": "Shelly Makhlouf",
+   "dates": "",
+   "info": "Shelly and her husband Joe Makhlouf are the parents of Joseph Makhlouf II.",
+   "color": "#2fae8c"
+  },
+  {
+   "id": "donknoedler",
+   "name": "Don Knoedler",
+   "dates": "",
+   "info": "Father of Mark Knoedler.",
+   "color": "#2fae8c"
+  },
+  {
+   "id": "jeanknoedler",
+   "name": "Jean Knoedler",
+   "dates": "",
+   "info": "Mother of Mark Knoedler.",
+   "color": "#2fae8c"
   }
  ],
  "families": [
@@ -5153,10 +5174,21 @@
   },
   {
    "parents": [
-    "joemak"
+    "joemak",
+    "shellymak"
    ],
    "children": [
     "joe"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "donknoedler",
+    "jeanknoedler"
+   ],
+   "children": [
+    "mark"
    ]
   }
  ]
