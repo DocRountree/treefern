@@ -3548,7 +3548,7 @@
    "id": "aaronf",
    "name": "Aaron Freeman",
    "dates": "1745–1825",
-   "info": "Born in Chowan County, North Carolina. Aaron married Mary Bentley in Rowan County on December 17, 1769, and later moved west to Buncombe County. The Daughters of the American Revolution recognize him for patriotic service in the Revolution.\n\nHis parents are not known for certain.",
+   "info": "Born in Chowan County, North Carolina. Aaron married Mary Bentley in Rowan County on December 17, 1769, and later moved west to Buncombe County. The Daughters of the American Revolution recognize him for patriotic service in the Revolution.\n\nHis parents are not known for certain.\n\nJohn, Martha and Matilda are shown among his children because other family trees or researchers list them, but none is proven. A Margaret and a Richard have also been suggested, with no evidence given.",
    "color": "#d9824a",
    "sources": [
     {
@@ -3562,6 +3562,10 @@
     {
      "title": "Appalachian Aristocracy • Mary Bentley",
      "url": "https://appalachianaristocracy.com/getperson.php?personID=I1020&tree=01"
+    },
+    {
+     "title": "Freeman Genealogy • Who was Aaron Freeman?",
+     "url": "https://freeman.l0st.it/2026/02/who-was-aaron-freeman-born-1745.html"
     }
    ]
   },
@@ -3677,6 +3681,61 @@
     {
      "title": "WikiTree • Aaron Freeman",
      "url": "https://www.wikitree.com/wiki/Freeman-111"
+    }
+   ]
+  },
+  {
+   "id": "johnfr",
+   "name": "John Freeman (unproven)",
+   "dates": "b. c. 1793",
+   "info": "Several family trees list John as a son of Aaron and Mary, born in Iredell County, North Carolina, but no record proving it has been found. One researcher thinks a different John Freeman was often attached to this family by mistake.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Jarrett family genealogy • Aaron Freeman and Mary Bentley",
+     "url": "https://jarretthousenorth.com/annex/Family/genealogy/WC01/WC01_496.HTM"
+    },
+    {
+     "title": "Saponitown forum • Aaron Freeman and Mary Bentley family",
+     "url": "https://saponitown.com/forums/topic/aaron-freeman-mary-bentley-family-north-carolina-q1a3a-y-line-dna-confirmed/"
+    },
+    {
+     "title": "Freeman Genealogy • Who was Aaron Freeman?",
+     "url": "https://freeman.l0st.it/2026/02/who-was-aaron-freeman-born-1745.html"
+    }
+   ]
+  },
+  {
+   "id": "marthafr",
+   "name": "Martha Freeman (unproven)",
+   "dates": "b. c. 1784",
+   "info": "Martha is named as a possible daughter of Aaron and Mary, but no record proving it has been found.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Native Heritage Project • The Chowan Indians (reader comments)",
+     "url": "https://nativeheritageproject.com/2012/06/14/the-chowan-indians/"
+    },
+    {
+     "title": "Freeman Genealogy • Who was Aaron Freeman?",
+     "url": "https://freeman.l0st.it/2026/02/who-was-aaron-freeman-born-1745.html"
+    }
+   ]
+  },
+  {
+   "id": "matildafr",
+   "name": "Matilda \"Tildy\" Freeman (unproven)",
+   "dates": "",
+   "info": "Matilda is named as a possible daughter of Aaron and Mary, but no record proving it has been found.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Geni • Mary Freeman (Bentley)",
+     "url": "https://www.geni.com/people/Mary-Freeman/6000000011061128774"
+    },
+    {
+     "title": "Freeman Genealogy • Who was Aaron Freeman?",
+     "url": "https://freeman.l0st.it/2026/02/who-was-aaron-freeman-born-1745.html"
     }
    ]
   },
@@ -4901,7 +4960,10 @@
     "thomasf",
     "isaacf",
     "aaronp",
-    "jamesf"
+    "marthafr",
+    "jamesf",
+    "johnfr",
+    "matildafr"
    ],
    "kind": "Married"
   },
