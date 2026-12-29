@@ -1,0 +1,134 @@
+{
+  "format": "treefern-family-beta",
+  "title": "The older Wagners",
+  "about": "The family notes trace three generations from Callbach and Dirmingen in Germany to Buffalo, New York, and then to Chicago. Albert Henry Wagner died in McHenry, Illinois, in 1960.\n\nThe writer calls Albert a great-grandfather and Harold a half-brother of the writer’s grandfather. Neither the writer nor that grandfather is named in the photographs. The connection to Edward Wagner remains open.\n\nDates and relationships here come from the two handwritten pages.",
+  "focus": "albert",
+  "people": [
+    {
+      "id": "christopher",
+      "name": "Johann Christoph Wagner",
+      "dates": "1824–1908",
+      "info": "Known as Christopher in Buffalo. The notes give his birthplace as Callbach, now in Rhineland-Palatinate, Germany, and his birth date as August 12, 1824. He died in Buffalo on January 5, 1908.",
+      "color": "#4889b7",
+      "sources": [
+        {
+          "title": "Buffalo death notices · volume 16, W",
+          "url": "https://www.buffalonydeaths.com/volume/detail/V16/W",
+          "note": "A death notice for Christopher Wagner appeared on January 7, 1908. The index entry agrees with the timing but gives no relatives."
+        }
+      ]
+    },
+    {
+      "id": "katharina",
+      "name": "Katharina Margaretha Brück",
+      "dates": "c. 1823–1897",
+      "info": "Also known as Catherine. She came from Dirmingen, now in Saarland, Germany, and died in Buffalo on November 30, 1897.",
+      "color": "#8b78b6",
+      "sources": []
+    },
+    {
+      "id": "frederick",
+      "name": "Frederick Wagner",
+      "dates": "1854–1908",
+      "info": "Born in Buffalo on April 2, 1854, Frederick was the son of Christopher Wagner and Katharina Brück. He died in Chicago on May 9, 1908, four months after his father.",
+      "color": "#4889b7",
+      "sources": []
+    },
+    {
+      "id": "margaret",
+      "name": "Eva Margaretha Reinhold",
+      "dates": "1852–1930",
+      "info": "Known as Margaret. She was born on June 4, 1852, in Sulzdorf near Hall, Württemberg, Germany. She died in Chicago on November 12, 1930.",
+      "color": "#ae754a",
+      "sources": []
+    },
+    {
+      "id": "albert",
+      "name": "Albert Henry Wagner",
+      "dates": "1875–1960",
+      "info": "Born in New York on September 13, 1875. Albert married Anna in 1898. After her death he married Emma Brooks. He died in McHenry, Illinois, on November 22, 1960.",
+      "color": "#4889b7",
+      "sources": []
+    },
+    {
+      "id": "anna",
+      "name": "Anna Poggensee",
+      "dates": "Born 1880",
+      "info": "Anna was Albert’s first wife. Their son was still a little boy when she died. Her surname appears to read Poggensee in the handwritten notes.",
+      "color": "#348e82",
+      "sources": []
+    },
+    {
+      "id": "son",
+      "name": "Anna’s son",
+      "dates": "Name unknown",
+      "info": "The writer’s grandfather was the son of Anna and Albert Wagner. Harold was his younger half-brother. His name is missing from the visible notes.",
+      "color": "#718092",
+      "sources": []
+    },
+    {
+      "id": "emma",
+      "name": "Emma Brooks",
+      "dates": "Died 1956",
+      "info": "Emma was Albert’s second wife. The handwritten birth year is difficult to reconcile with Harold’s birth in 1909.",
+      "color": "#b47a52",
+      "sources": []
+    },
+    {
+      "id": "harold",
+      "name": "Harold Wagner",
+      "dates": "Born 1909",
+      "info": "The writer remembers Harold as a half-brother of Anna’s son. His father was Albert Wagner. The notes do not explicitly name his mother.",
+      "color": "#4889b7",
+      "sources": []
+    }
+  ],
+  "families": [
+    {
+      "parents": [
+        "christopher",
+        "katharina"
+      ],
+      "children": [
+        "frederick"
+      ],
+      "kind": "Co-parent"
+    },
+    {
+      "parents": [
+        "frederick",
+        "margaret"
+      ],
+      "children": [
+        "albert"
+      ],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "albert",
+        "anna"
+      ],
+      "children": [
+        "son"
+      ],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "albert",
+        "emma"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "albert"
+      ],
+      "children": [
+        "harold"
+      ]
+    }
+  ]
+}

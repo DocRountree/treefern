@@ -1,0 +1,66 @@
+{
+  "format": "treefern-family-beta",
+  "title": "David and Crystal Wagner",
+  "about": "David and Crystal Wagner live in Valparaiso, Indiana. David’s parents, Edward Wagner and Valerie Kramer, lived in Chicago.\n\nThe family also remembers a grandmother named Bolda. Which side of the family she belonged to is still uncertain.\n\nThe older Wagner chart follows handwritten family notes from Germany to Buffalo and Chicago. The photographs do not establish how that family connects to Edward.",
+  "focus": "david",
+  "people": [
+    {
+      "id": "david",
+      "name": "David Wagner",
+      "dates": "",
+      "info": "Known as Dave. The family account names Edward Wagner and Valerie Kramer as his parents.",
+      "color": "#348e82",
+      "sources": []
+    },
+    {
+      "id": "crystal",
+      "name": "Crystal Wagner",
+      "dates": "",
+      "info": "Crystal and David made their home in Valparaiso. Her birth surname and parents remain unconfirmed.",
+      "color": "#348e82",
+      "sources": [
+        {
+          "title": "Indiana State Library · Indiana Marriages, 1958–2022",
+          "url": "https://digital.statelib.lib.in.us/legacy/search.aspx?index=2&search=David+Wagner+Crystal&results=1",
+          "note": "Possible match only. David E. Wagner and Crystal E. Culver married in Delaware County on August 11, 1984. The index gives neither parents nor a Valparaiso residence."
+        }
+      ]
+    },
+    {
+      "id": "edward",
+      "name": "Edward Wagner",
+      "dates": "Deceased",
+      "info": "Edward lived in Chicago and was the father of David Wagner. According to the family account, he and Valerie later divorced.",
+      "color": "#4889b7",
+      "sources": []
+    },
+    {
+      "id": "valerie",
+      "name": "Valerie Kramer",
+      "dates": "Deceased",
+      "info": "Valerie lived in Chicago. The family remembers her by both Wagner and Kramer. She and Edward Wagner were the parents of David.",
+      "color": "#ae754a",
+      "sources": []
+    }
+  ],
+  "families": [
+    {
+      "parents": [
+        "david",
+        "crystal"
+      ],
+      "children": [],
+      "kind": "Married"
+    },
+    {
+      "parents": [
+        "edward",
+        "valerie"
+      ],
+      "children": [
+        "david"
+      ],
+      "kind": "Former spouse"
+    }
+  ]
+}

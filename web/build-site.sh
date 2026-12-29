@@ -57,3 +57,8 @@ page() {  # <page> <tree> <title>
 }
 page vinovskis vinovskis-family 'Vinovskis and Ristvedt'
 page janowiak janowiak-family 'Janowiak and Grams'
+# Wagner charts stay separate until the missing generation is identified.
+page wagner wagner-family 'David and Crystal Wagner'
+sed -i '/<div class="search">/i\  <a href="wagner-notes.html" style="display:block;color:inherit;padding:10px 0;font-weight:600">Older Wagners →</a>' "$out/wagner.html"
+page wagner-notes wagner-notes-family 'The older Wagners'
+sed -i '/<div class="search">/i\  <a href="wagner.html" style="display:block;color:inherit;padding:10px 0;font-weight:600">← David and Crystal</a>' "$out/wagner-notes.html"
