@@ -1,7 +1,7 @@
 {
  "format": "treefern-family-beta",
  "title": "The Janowiak and Grams families",
- "about": "The Janowiaks were Polish and settled in Milwaukee. The Klucks and Wantas came to Portage County, Wisconsin from Kashubia, in what is now northern Poland.\n\nThe Grams and Hoehn families came from Germany to farm in Blue Earth County, Minnesota. The Rountrees moved from the Carolinas to Kentucky and on to Kansas, where they married into the Kutinas, a Bohemian family who had settled near Ellis. The Leekeys lived in Cass Lake, Minnesota.\n\nSisters Tammy and Stephanie Grams married Joe Makhlouf and Mark Knoedler, respectively. The Makhlouf family originally came from Palestine.",
+ "about": "Family testimony confirms that Joe Makhlouf Sr. was the brother of Father George Shukri Makhlouf. The Jifna genealogy traces George’s paternal line through Shukri, Hanna and Odeh. It does not list Joe, so his link to Shukri is marked as likely.\n\nThe Janowiaks were Polish and settled in Milwaukee. The Klucks and Wantas came to Portage County, Wisconsin from Kashubia, in what is now northern Poland.\n\nThe Grams and Hoehn families came from Germany to farm in Blue Earth County, Minnesota. The Rountrees moved from the Carolinas to Kentucky and on to Kansas, where they married into the Kutinas, a Bohemian family who had settled near Ellis. The Leekeys lived in Cass Lake, Minnesota.\n\nSisters Tammy and Stephanie Grams married Joe Makhlouf and Mark Knoedler, respectively. The Makhlouf family originally came from Palestine.",
  "focus": "steven",
  "people": [
   {
@@ -222,8 +222,26 @@
    "id": "joemak",
    "name": "Joe Makhlouf Sr.",
    "dates": "",
-   "info": "Father of Joseph Makhlouf II. According to family history, the Makhloufs originally came from Palestine.",
-   "color": "#2fae8c"
+   "info": "Father of Joseph Makhlouf II. Family testimony confirms that Joe Sr. was the brother Joseph named in Georgia’s memorial for Father George Shukri Makhlouf. The family traces its roots to Jifna (جفنا), near Ramallah, Palestine. Joe’s father is inferred from the sibling relationship and the name Joseph Shukri Makhlouf in a Jifna record.",
+   "color": "#2fae8c",
+   "sources": [
+    {
+     "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
+     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+    },
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
+     "url": "https://maqam.najah.edu/judgments/7512/"
+    },
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Ancestry • Grams Family Tree index, John and Anton",
+     "url": "https://www.ancestry.com/search/categories/42?name=_makhlouf"
+    }
+   ]
   },
   {
    "id": "joe",
@@ -4406,6 +4424,414 @@
    "dates": "",
    "info": "Mother of Mark Knoedler.",
    "color": "#2fae8c"
+  },
+  {
+   "id": "jf_odeh",
+   "name": "Odeh Makhlouf",
+   "dates": "",
+   "info": "عودة مخلوف. The Jifna genealogy traces two branches through his sons Hanna and Suleiman.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_hanna",
+   "name": "Hanna Odeh Makhlouf",
+   "dates": "",
+   "info": "حنا عودة مخلوف. Howiyya lists five children under Hanna, including Shukri.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
+     "url": "https://maqam.najah.edu/judgments/7512/"
+    }
+   ]
+  },
+  {
+   "id": "jf_shukri",
+   "name": "Shukri Hanna Makhlouf",
+   "dates": "",
+   "info": "شكري حنا مخلوف. The Jifna genealogy lists Louis, Anton, Manuel, George and John. A memorial for George names another brother, Joseph. The family identifies that brother as Joe Sr. His placement as Shukri’s son is inferred.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
+     "url": "https://maqam.najah.edu/judgments/7512/"
+    },
+    {
+     "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
+     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+    }
+   ]
+  },
+  {
+   "id": "jf_louis",
+   "name": "Louis Shukri Makhlouf",
+   "dates": "",
+   "info": "لويس شكري مخلوف. The Jifna genealogy places Louis among the sons of Shukri Hanna Makhlouf.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
+     "url": "https://maqam.najah.edu/judgments/7512/"
+    }
+   ]
+  },
+  {
+   "id": "jf_anton",
+   "name": "Anton Shukri Makhlouf",
+   "dates": "",
+   "info": "انطون شكري مخلوف. The Jifna genealogy places Anton among the sons of Shukri Hanna Makhlouf.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
+     "url": "https://maqam.najah.edu/judgments/7512/"
+    },
+    {
+     "title": "Ancestry • Grams Family Tree index, John and Anton",
+     "url": "https://www.ancestry.com/search/categories/42?name=_makhlouf"
+    }
+   ]
+  },
+  {
+   "id": "jf_manuel",
+   "name": "Manuel Shukri Makhlouf",
+   "dates": "",
+   "info": "مانويل شكري مخلوف. The Jifna genealogy places Manuel among the sons of Shukri Hanna Makhlouf.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
+     "url": "https://maqam.najah.edu/judgments/7512/"
+    }
+   ]
+  },
+  {
+   "id": "jf_john",
+   "name": "John Shukri Makhlouf",
+   "dates": "",
+   "info": "جون شكري مخلوف. The Jifna genealogy places John among the sons of Shukri Hanna Makhlouf.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
+     "url": "https://maqam.najah.edu/judgments/7512/"
+    },
+    {
+     "title": "Ancestry • Grams Family Tree index, John and Anton",
+     "url": "https://www.ancestry.com/search/categories/42?name=_makhlouf"
+    }
+   ]
+  },
+  {
+   "id": "jf_george",
+   "name": "George Shukri Makhlouf",
+   "dates": "d. 21 Dec 2024",
+   "info": "جورج شكري مخلوف. In 1948, George was displaced from West Jerusalem to Jifna. He studied theology in Paris and taught in Ramallah. He later served as a priest in the United States. Georgia’s House of Representatives commemorated his life and named his brother Joseph and sons Shukri and Majeed. Family testimony confirms that Joseph was Joe Makhlouf Sr. of the Wisconsin family.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
+     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+    },
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
+     "url": "https://maqam.najah.edu/judgments/7512/"
+    }
+   ]
+  },
+  {
+   "id": "jf_shukri2",
+   "name": "Shukri Makhlouf",
+   "dates": "",
+   "info": "شكري مخلوف. Son of Father George Makhlouf.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
+     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+    }
+   ]
+  },
+  {
+   "id": "jf_majeed",
+   "name": "Majeed Makhlouf",
+   "dates": "",
+   "info": "مجيد مخلوف. Son of Father George Makhlouf.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
+     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+    }
+   ]
+  },
+  {
+   "id": "jf_fernit",
+   "name": "Fernit Makhlouf",
+   "dates": "",
+   "info": "فرنيت مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_ray",
+   "name": "Raymond Makhlouf",
+   "dates": "",
+   "info": "ريمون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_michel",
+   "name": "Michel Makhlouf",
+   "dates": "",
+   "info": "ميشيل مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_bernal",
+   "name": "Bernal Makhlouf",
+   "dates": "",
+   "info": "برنال مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_andre",
+   "name": "André Makhlouf",
+   "dates": "",
+   "info": "اندريه مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_toma",
+   "name": "Toma Makhlouf",
+   "dates": "",
+   "info": "توما مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_ghassan",
+   "name": "Ghassan Makhlouf",
+   "dates": "",
+   "info": "غسان مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_hanna2",
+   "name": "Hanna Makhlouf",
+   "dates": "",
+   "info": "حنا مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_jamal",
+   "name": "Jamal Makhlouf",
+   "dates": "",
+   "info": "جمال مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_odeh2",
+   "name": "Odeh Makhlouf",
+   "dates": "",
+   "info": "عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_bishara",
+   "name": "Bishara Makhlouf",
+   "dates": "",
+   "info": "بشارة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_suhail",
+   "name": "Suhail Makhlouf",
+   "dates": "",
+   "info": "سهيل مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_suleiman",
+   "name": "Suleiman Makhlouf",
+   "dates": "",
+   "info": "سليمان مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_yousef",
+   "name": "Yousef Makhlouf",
+   "dates": "",
+   "info": "يوسف مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_iskandar",
+   "name": "Iskandar Makhlouf",
+   "dates": "",
+   "info": "اسكندر مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_jeries",
+   "name": "Jeries Makhlouf",
+   "dates": "",
+   "info": "جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_michel2",
+   "name": "Michel Makhlouf",
+   "dates": "",
+   "info": "ميشيل مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_suleiman2",
+   "name": "Suleiman Makhlouf",
+   "dates": "",
+   "info": "سليمان مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna family tree (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
   }
  ],
  "families": [
@@ -5189,6 +5615,109 @@
    ],
    "children": [
     "mark"
+   ]
+  },
+  {
+   "parents": [
+    "jf_odeh"
+   ],
+   "children": [
+    "jf_hanna",
+    "jf_suleiman"
+   ]
+  },
+  {
+   "parents": [
+    "jf_hanna"
+   ],
+   "children": [
+    "jf_fernit",
+    "jf_toma",
+    "jf_odeh2",
+    "jf_bishara",
+    "jf_shukri"
+   ]
+  },
+  {
+   "parents": [
+    "jf_shukri"
+   ],
+   "children": [
+    "jf_louis",
+    "jf_anton",
+    "jf_manuel",
+    "jf_george",
+    "jf_john",
+    "joemak"
+   ],
+   "likely": {
+    "jf_shukri": [
+     "joemak"
+    ]
+   }
+  },
+  {
+   "parents": [
+    "jf_george"
+   ],
+   "children": [
+    "jf_shukri2",
+    "jf_majeed"
+   ]
+  },
+  {
+   "parents": [
+    "jf_fernit"
+   ],
+   "children": [
+    "jf_ray",
+    "jf_michel",
+    "jf_bernal",
+    "jf_andre"
+   ]
+  },
+  {
+   "parents": [
+    "jf_toma"
+   ],
+   "children": [
+    "jf_ghassan",
+    "jf_hanna2",
+    "jf_jamal"
+   ]
+  },
+  {
+   "parents": [
+    "jf_bishara"
+   ],
+   "children": [
+    "jf_suhail"
+   ]
+  },
+  {
+   "parents": [
+    "jf_suleiman"
+   ],
+   "children": [
+    "jf_yousef",
+    "jf_iskandar",
+    "jf_jeries"
+   ]
+  },
+  {
+   "parents": [
+    "jf_iskandar"
+   ],
+   "children": [
+    "jf_michel2"
+   ]
+  },
+  {
+   "parents": [
+    "jf_jeries"
+   ],
+   "children": [
+    "jf_suleiman2"
    ]
   }
  ]
