@@ -40,7 +40,7 @@ You can also [use TreeFern in your browser](https://docrountree.github.io/treefe
   - **Disks**: nested circle packing, with each daughter clade drawn as a disk inside its mother clade.
   - **Rectangular cladogram**: the right-angled tree of journal figures, with the tips aligned in a column and labelled beside it, and clade names placed along their branches.
   - **Circular cladogram**: the same tree around a circle, with the root at the center and the tip labels radiating outward.
-- **Genealogy view**: family trees with two parents per person, on one page that opens up as you zoom in. See [Genealogy view](#genealogy-view).
+- **Family trees**: make and edit family trees with two parents per person, on one page that opens up as you zoom in. See [Genealogy view](#genealogy-view).
 - **Editing**: add daughter clades, rename clades and attach free-form notes to them, collapse or expand subtrees, delete subtrees, and move a subtree to a new mother clade with cut and paste.
 - **Pictures in the notes**: drag pictures onto a clade, the side panel or the Edit box. They are kept in the cladogram file, scaled to at most 1200 px.
 - **Autosave and live sync**: each change is written to disk atomically, and the file is reloaded automatically if another program modifies it.
@@ -143,9 +143,9 @@ To publish a tree for viewing only, put its JSON file in a `trees` directory at 
 
 ### Genealogy view
 
-Family trees, where a person can have two parents, have a view of their own. It is for reading: family files are written by hand or by a script, and TreeFern does not edit them.
+Family trees, where a person can have two parents, have a view of their own. The desktop app makes and edits them; the web version only shows them.
 
-- **On the desktop**, open a family file as you would a cladogram. It opens in its own window, and is reloaded when the file changes. [`samples/darwin-wedgwood.json`](samples/darwin-wedgwood.json) is one to try.
+- **On the desktop**, choose *File › New family tree…* (`Ctrl+Shift+N`) to start one, or open a family file as you would a cladogram. It opens in its own window, and is reloaded when another program changes the file. [`samples/darwin-wedgwood.json`](samples/darwin-wedgwood.json) is one to try.
 - **On the web**, [`family.html`](https://docrountree.github.io/treefern/family.html) shows a family file kept in `trees`: `family.html?file=name` opens `trees/name.json`. (The older address, `beta.html`, leads there too, and `view.html?file=name` goes there by itself for family files.)
 
 The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the code and drawing are TreeFern's own.
@@ -155,6 +155,21 @@ The arrangement is inspired by [ZoomPast](https://www.zoompast.com/about); the c
 - A faded circle has more family inside. Select it, or zoom in, to open it.
 - **Redraw from here** puts the selected person at the centre. The panel shows how they are related to the person at the centre.
 - On the desktop, **Ctrl+F** searches, **Home** fits the tree, **Alt+Left** goes back and **Ctrl+R** redraws from the selected person.
+
+To edit a family tree on the desktop, select someone and use the buttons beside the chart, the *Person* menu, a right click, or these keys:
+
+| Key | Action |
+| --- | --- |
+| `A` / `S` | Add a child / a sibling |
+| `P` / `W` | Add a partner / a parent |
+| `E` or double-click | Edit the name, dates, colour, notes, relationships, sources and pictures |
+| `Del` | Delete the person |
+| `Ctrl+Z` / `Ctrl+Y` | Undo / redo |
+
+- When you add a relative, *Who* can also be someone already in the tree, so that two branches can be joined.
+- *Person › Remove a link…* separates two people without deleting either.
+- *Person › Open the tree on them* sets whose tree it is; *Edit › Title and notes of the tree…* names it.
+- Every change is saved to the file at once. Anything in the file that TreeFern does not know about is kept.
 
 ## File format
 
@@ -186,7 +201,7 @@ Because the format is plain JSON, files can be generated or edited by scripts an
 
 ### Family files
 
-A family file has a `focus` id (whose tree it is), an optional `title`, a list of `people` (`id`, `name`, `info`, and optional `dates`, `color`, `images` and `sources`, each source with a `title` and `url`) and a list of `families`:
+A family file has a `focus` id (whose tree it is), an optional `title`, a list of `people` (`id`, `name`, `info`, and optional `dates`, `color`, `images` and `sources`, each source with a `title` and `url`, and optionally a `note` and the number of the `image` that shows it, counted from 0) and a list of `families`:
 
 ```json
 { "parents": ["a", "b"], "children": ["c", "d"], "kind": "Married" }
