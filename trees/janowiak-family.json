@@ -1,7 +1,7 @@
 {
  "format": "treefern-family-beta",
  "title": "The Janowiak and Grams families",
- "about": "The Janowiaks were Polish and settled in Milwaukee. The Klucks and Wantas came to Portage County, Wisconsin from Kashubia, in what is now northern Poland.\n\nThe Grams and Hoehn families came from Germany to farm in Blue Earth County, Minnesota. The Rountrees moved from the Carolinas to Kentucky and on to Kansas, where they married into the Kutinas, a Bohemian family who had settled near Ellis. The Leekeys lived in Cass Lake, Minnesota.",
+ "about": "The Janowiaks were Polish and settled in Milwaukee. The Klucks and Wantas came to Portage County, Wisconsin from Kashubia, in what is now northern Poland.\n\nThe Grams and Hoehn families came from Germany to farm in Blue Earth County, Minnesota. The Rountrees moved from the Carolinas to Kentucky and on to Kansas, where they married into the Kutinas, a Bohemian family who had settled near Ellis. The Leekeys lived in Cass Lake, Minnesota.\n\nSisters Tammy and Stephanie Grams married Joe Makhlouf and Mark Knoedler, respectively. The Makhlouf family originally came from Palestine.",
  "focus": "steven",
  "people": [
   {
@@ -203,27 +203,42 @@
   },
   {
    "id": "tammy",
-   "name": "Tammy Makhlouf",
+   "name": "Tamara Makhlouf",
    "dates": "",
-   "info": "Born Tammy Grams.",
+   "info": "Born Tamara Grams. Known as Tammy.",
    "color": "#2fae8c",
    "sources": [
     {
      "title": "Thomas Grams • 2025",
      "url": "https://www.hartsonfuneralhome.com/obituaries/thomas-grams"
+    },
+    {
+     "title": "Joseph Makhlouf II • Wauwatosa Patch, 2022",
+     "url": "https://patch.com/wisconsin/wauwatosa/candidate-profile-makhlouf-ii-tosa-alderman-district-3"
     }
    ]
   },
   {
-   "id": "joe",
+   "id": "joemak",
    "name": "Joe Makhlouf",
    "dates": "",
-   "info": "",
+   "info": "Father of Joseph Makhlouf II. According to family history, the Makhloufs originally came from Palestine.",
+   "color": "#2fae8c"
+  },
+  {
+   "id": "joe",
+   "name": "Joseph Makhlouf II",
+   "dates": "",
+   "info": "Known as Joe. He grew up in Wauwatosa, Wisconsin, where he and Tammy raised Benjamin, Brett and Amira. His family traces its roots to Palestine.",
    "color": "#2fae8c",
    "sources": [
     {
      "title": "Thomas Grams • 2025",
      "url": "https://www.hartsonfuneralhome.com/obituaries/thomas-grams"
+    },
+    {
+     "title": "Joseph Makhlouf II • Wauwatosa Patch, 2022",
+     "url": "https://patch.com/wisconsin/wauwatosa/candidate-profile-makhlouf-ii-tosa-alderman-district-3"
     }
    ]
   },
@@ -231,7 +246,7 @@
    "id": "stephanie",
    "name": "Stephanie Knoedler",
    "dates": "",
-   "info": "Born Stephanie Grams.",
+   "info": "Born Stephanie Grams. She and Mark Knoedler have two children, Aine and Amelia.",
    "color": "#2fae8c",
    "sources": [
     {
@@ -244,7 +259,7 @@
    "id": "mark",
    "name": "Mark Knoedler",
    "dates": "",
-   "info": "",
+   "info": "Mark and Stephanie Grams are the parents of Aine and Amelia Knoedler.",
    "color": "#2fae8c",
    "sources": [
     {
@@ -255,14 +270,18 @@
   },
   {
    "id": "benm",
-   "name": "Ben Makhlouf",
+   "name": "Benjamin Makhlouf",
    "dates": "",
-   "info": "",
+   "info": "Known as Ben.",
    "color": "#2fae8c",
    "sources": [
     {
      "title": "Thomas Grams • 2025",
      "url": "https://www.hartsonfuneralhome.com/obituaries/thomas-grams"
+    },
+    {
+     "title": "Joseph Makhlouf II • Wauwatosa Patch, 2022",
+     "url": "https://patch.com/wisconsin/wauwatosa/candidate-profile-makhlouf-ii-tosa-alderman-district-3"
     }
    ]
   },
@@ -276,6 +295,10 @@
     {
      "title": "Thomas Grams • 2025",
      "url": "https://www.hartsonfuneralhome.com/obituaries/thomas-grams"
+    },
+    {
+     "title": "Joseph Makhlouf II • Wauwatosa Patch, 2022",
+     "url": "https://patch.com/wisconsin/wauwatosa/candidate-profile-makhlouf-ii-tosa-alderman-district-3"
     }
    ]
   },
@@ -289,6 +312,10 @@
     {
      "title": "Thomas Grams • 2025",
      "url": "https://www.hartsonfuneralhome.com/obituaries/thomas-grams"
+    },
+    {
+     "title": "Joseph Makhlouf II • Wauwatosa Patch, 2022",
+     "url": "https://patch.com/wisconsin/wauwatosa/candidate-profile-makhlouf-ii-tosa-alderman-district-3"
     }
    ]
   },
@@ -5119,6 +5146,14 @@
     "bigjoe"
    ],
    "kind": "Married"
+  },
+  {
+   "parents": [
+    "joemak"
+   ],
+   "children": [
+    "joe"
+   ]
   }
  ]
 }
