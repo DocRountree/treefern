@@ -3524,12 +3524,20 @@
    "id": "johnrees",
    "name": "John Jackson Rees",
    "dates": "1791–1882",
-   "info": "Born in Spartanburg County, South Carolina on August 12, 1791. He died in Cherokee County, North Carolina.",
+   "info": "Born in Spartanburg County, South Carolina on August 12, 1791. He married Tabitha Freeman in Buncombe County, North Carolina and died in Cherokee County, North Carolina.\n\nA family history lists him as a son of Thomas Rees and Polly Smith and a brother of the Rev. William Rees, who married Tabitha’s sister Mary Jane. No record from the time has been found that names his parents, so the link is marked as likely.",
    "color": "#d9824a",
    "sources": [
     {
      "title": "Find a Grave • John Jackson Rees",
      "url": "https://www.findagrave.com/memorial/50814426"
+    },
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    },
+    {
+     "title": "WikiTree • John Jackson Rees",
+     "url": "https://www.wikitree.com/wiki/Rees-37"
     }
    ]
   },
@@ -3595,6 +3603,241 @@
     {
      "title": "Find a Grave • John Jackson Rees",
      "url": "https://www.findagrave.com/memorial/50814426"
+    }
+   ]
+  },
+  {
+   "id": "thomasrees",
+   "name": "Thomas Rees",
+   "dates": "c. 1760–1836",
+   "info": "Thomas farmed near Spartanburg, South Carolina. In 1803 he helped organize Philadelphia Baptist Church, southeast of the town. In the spring of 1809 he and Polly moved their family over the mountains to the part of Buncombe County, North Carolina that is now Madison County.\n\nA 1978 family newsletter names Thomas and Polly as the parents of the Rev. William Rees. A later family history also lists John Jackson Rees as their son. No record from the time has been found that names John’s parents, so that link is marked as likely.\n\nThomas is thought to be the son named in Travis Rees’s will of 1817. This is also marked as likely: a Thomas Rees witnessed Travis’s land purchases in Greenville County, South Carolina in 1815 and 1816, after this Thomas had moved to North Carolina.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Rees Genealogy newsletter, 1978 • Preacher Billy Rees",
+     "url": "https://sharonsscrapbook.wordpress.com/2021/01/22/rees-genealogy-newsletters-william-rees-aka-preacher-billy-rees/"
+    },
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    },
+    {
+     "title": "Sharon’s Scrapbook • Travis Rees, with his will and deeds",
+     "url": "https://sharonsscrapbook.wordpress.com/2020/09/14/travis-rees/"
+    }
+   ]
+  },
+  {
+   "id": "pollysmith",
+   "name": "Mary \"Polly\" Smith",
+   "dates": "",
+   "info": "Polly was the daughter of John and Mary Smith. The family newsletter says she was near 40 when the family moved to North Carolina in 1809, which suggests she was born around 1770. A later family history gives 1750, which does not fit.\n\nA Mary Rees of North Carolina, widow of a Thomas Rees, applied for a Revolutionary War pension by 1853. The claim was rejected for lack of evidence of his service. She may be Polly, but the file does not say enough to be sure.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Rees Genealogy newsletter, 1978 • Preacher Billy Rees",
+     "url": "https://sharonsscrapbook.wordpress.com/2021/01/22/rees-genealogy-newsletters-william-rees-aka-preacher-billy-rees/"
+    },
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    },
+    {
+     "title": "Pension file R22016 • Mary, widow of Thomas Rees",
+     "url": "https://revwarapps.org/r22016.pdf"
+    }
+   ]
+  },
+  {
+   "id": "johnsmithsp",
+   "name": "John Smith",
+   "dates": "d. 1808",
+   "info": "John and Mary Smith lived near their daughter Polly’s family in Spartanburg County, South Carolina.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Rees Genealogy newsletter, 1978 • Preacher Billy Rees",
+     "url": "https://sharonsscrapbook.wordpress.com/2021/01/22/rees-genealogy-newsletters-william-rees-aka-preacher-billy-rees/"
+    },
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    }
+   ]
+  },
+  {
+   "id": "marysmithsp",
+   "name": "Mary Smith",
+   "dates": "",
+   "info": "A later family history gives her maiden name as Johns.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Rees Genealogy newsletter, 1978 • Preacher Billy Rees",
+     "url": "https://sharonsscrapbook.wordpress.com/2021/01/22/rees-genealogy-newsletters-william-rees-aka-preacher-billy-rees/"
+    },
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    }
+   ]
+  },
+  {
+   "id": "williamrees",
+   "name": "Rev. William Elder Rees",
+   "dates": "c. 1800–1863",
+   "info": "William, known as “Preacher Billy,” was born in Spartanburg County, South Carolina and moved to North Carolina with his parents at about nine. He was a charter member of Bull Creek Baptist Church, where his future father-in-law, the Rev. Moses Freeman, was pastor. He married Mary Jane in about 1823.\n\nMoses Freeman, Stephen Morgan and Isaac Miles ordained him on June 13, 1829. He was pastor at Bull Creek from 1841 to 1845 and from 1850 to 1862. He and Mary Jane raised 13 children.\n\nHe died on May 29, 1863 and was buried in an unmarked grave at the old Bull Creek church. An obituary appeared in the Biblical Recorder that August.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Rees Genealogy newsletter, 1978 • Preacher Billy Rees",
+     "url": "https://sharonsscrapbook.wordpress.com/2021/01/22/rees-genealogy-newsletters-william-rees-aka-preacher-billy-rees/"
+    },
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    }
+   ]
+  },
+  {
+   "id": "jordanrees",
+   "name": "Jordan Rees",
+   "dates": "1784–1786",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    }
+   ]
+  },
+  {
+   "id": "levirees",
+   "name": "Levi Rees",
+   "dates": "1798–1863",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    }
+   ]
+  },
+  {
+   "id": "nancyrees",
+   "name": "Nancy Rees",
+   "dates": "1801–1870",
+   "info": "Nancy married Stephen Ray.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
+    }
+   ]
+  },
+  {
+   "id": "travisrees",
+   "name": "Travis Rees",
+   "dates": "c. 1742–1817",
+   "info": "Travis’s name is also written Travace, Traves and Travers. He was taxed on 250 acres in Wilkes County, North Carolina in 1782, and in 1784 the state allowed him a Revolutionary War claim of a little over £13. By 1790 he was in Spartanburg County, South Carolina, and he later lived in Greenville County.\n\nHis will, signed on March 26, 1817 and proved that December, names his children Thomas, Henry, John, Jesse, Sarah Snow and Mary Rogers.\n\nTravis held people in slavery. The will left a woman named Zilpah and her child James to Thomas. It ordered Sam, George, Esther and her child Elijah sold and the money divided among the other children. It also directed that an older woman named Betty be freed, with David Vaughn as her guardian.\n\nHis parents are not known.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • Travis Rees, with his will and deeds",
+     "url": "https://sharonsscrapbook.wordpress.com/2020/09/14/travis-rees/"
+    },
+    {
+     "title": "Family history • Traves Rees (2010)",
+     "url": "https://titdilapa.blogspot.com/2010/05/traves-rees.html"
+    }
+   ]
+  },
+  {
+   "id": "annrees",
+   "name": "Ann",
+   "dates": "",
+   "info": "Ann’s maiden name is not known.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • Travis Rees, with his will and deeds",
+     "url": "https://sharonsscrapbook.wordpress.com/2020/09/14/travis-rees/"
+    }
+   ]
+  },
+  {
+   "id": "henryrees",
+   "name": "Henry Rees",
+   "dates": "",
+   "info": "",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • Travis Rees, with his will and deeds",
+     "url": "https://sharonsscrapbook.wordpress.com/2020/09/14/travis-rees/"
+    }
+   ]
+  },
+  {
+   "id": "johnreestr",
+   "name": "John Rees",
+   "dates": "",
+   "info": "Travis’s will appointed David Vaughn as John’s guardian, saying John could not manage his own property.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • Travis Rees, with his will and deeds",
+     "url": "https://sharonsscrapbook.wordpress.com/2020/09/14/travis-rees/"
+    }
+   ]
+  },
+  {
+   "id": "jesserees",
+   "name": "Jesse Rees",
+   "dates": "",
+   "info": "In 1819 Jesse deeded Travis’s land on Peters Creek to his sister Sarah.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • Travis Rees, with his will and deeds",
+     "url": "https://sharonsscrapbook.wordpress.com/2020/09/14/travis-rees/"
+    }
+   ]
+  },
+  {
+   "id": "sarahsnow",
+   "name": "Sarah Snow",
+   "dates": "",
+   "info": "Sarah married Isom Snow.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • Travis Rees, with his will and deeds",
+     "url": "https://sharonsscrapbook.wordpress.com/2020/09/14/travis-rees/"
+    },
+    {
+     "title": "Family history • Traves Rees (2010)",
+     "url": "https://titdilapa.blogspot.com/2010/05/traves-rees.html"
+    }
+   ]
+  },
+  {
+   "id": "maryrogers",
+   "name": "Mary Rogers",
+   "dates": "",
+   "info": "Mary married a Rogers and moved to Gainesboro, Tennessee.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Sharon’s Scrapbook • Travis Rees, with his will and deeds",
+     "url": "https://sharonsscrapbook.wordpress.com/2020/09/14/travis-rees/"
+    },
+    {
+     "title": "Family history • Traves Rees (2010)",
+     "url": "https://titdilapa.blogspot.com/2010/05/traves-rees.html"
     }
    ]
   },
@@ -3758,9 +4001,9 @@
   },
   {
    "id": "maryjanef",
-   "name": "Mary Jane Reese",
+   "name": "Mary Jane Freeman",
    "dates": "1801–1884",
-   "info": "",
+   "info": "Her father’s 1859 estate papers name her as the wife of William Rees.",
    "color": "#d9824a",
    "sources": [
     {
@@ -3770,6 +4013,18 @@
     {
      "title": "Ball family history • Moses Freeman",
      "url": "https://ballfamilygeneaology.wordpress.com/2013/08/14/descendants-of-daniel-ball-1766/"
+    },
+    {
+     "title": "FamilySearch • Moses Freeman estate file, 1859",
+     "url": "https://www.familysearch.org/ark:/61903/1:1:QKBP-TSR4"
+    },
+    {
+     "title": "Rees Genealogy newsletter, 1978 • Preacher Billy Rees",
+     "url": "https://sharonsscrapbook.wordpress.com/2021/01/22/rees-genealogy-newsletters-william-rees-aka-preacher-billy-rees/"
+    },
+    {
+     "title": "Sharon’s Scrapbook • William Rees and Mary Jane Freeman (2026)",
+     "url": "https://sharonsscrapbook.wordpress.com/2026/08/04/william-billy-rees-and-mary-jane-freeman/"
     }
    ]
   },
@@ -8069,6 +8324,69 @@
     "mosesr"
    ],
    "kind": "Married"
+  },
+  {
+   "parents": [
+    "thomasrees",
+    "pollysmith"
+   ],
+   "children": [
+    "jordanrees",
+    "johnrees",
+    "levirees",
+    "williamrees",
+    "nancyrees"
+   ],
+   "kind": "Married",
+   "likely": {
+    "thomasrees": [
+     "johnrees"
+    ],
+    "pollysmith": [
+     "johnrees"
+    ]
+   }
+  },
+  {
+   "parents": [
+    "williamrees",
+    "maryjanef"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "johnsmithsp",
+    "marysmithsp"
+   ],
+   "children": [
+    "pollysmith"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "travisrees",
+    "annrees"
+   ],
+   "children": [
+    "thomasrees",
+    "henryrees",
+    "johnreestr",
+    "jesserees",
+    "sarahsnow",
+    "maryrogers"
+   ],
+   "kind": "Married",
+   "likely": {
+    "travisrees": [
+     "thomasrees"
+    ],
+    "annrees": [
+     "thomasrees"
+    ]
+   }
   },
   {
    "parents": [
