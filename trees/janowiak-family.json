@@ -1,7 +1,7 @@
 {
  "format": "treefern-family-beta",
  "title": "The Janowiak and Grams families",
- "about": "Family testimony confirms that Joe Makhlouf Sr. was the brother of Father George Shukri Makhlouf. The Jifna genealogy traces George’s paternal line through Shukri, Hanna and Odeh. It does not list Joe, so his link to Shukri is marked as likely.\n\nThe Janowiaks were Polish and settled in Milwaukee. The Klucks and Wantas came to Portage County, Wisconsin from Kashubia, in what is now northern Poland.\n\nThe Grams and Hoehn families came from Germany to farm in Blue Earth County, Minnesota. The Rountrees moved from the Carolinas to Kentucky and on to Kansas, where they married into the Kutinas, a Bohemian family who had settled near Ellis. The Leekeys lived in Cass Lake, Minnesota.\n\nSisters Tammy and Stephanie Grams married Joe Makhlouf and Mark Knoedler, respectively. The Makhlouf family originally came from Palestine.\n\nThe Jifna genealogy places Odeh and four brothers under an ancestor named Makhlouf. In Wisconsin, the 1950 census records a Donald W. Knoedler in Kenosha. His identification as Mark’s father is likely but remains unconfirmed.",
+ "about": "Family testimony confirms that Joe Makhlouf Sr. was the brother of Father George Shukri Makhlouf. The Jifna genealogy traces George’s paternal line through Shukri, Hanna and Odeh. It does not list Joe, so his link to Shukri is marked as likely.\n\nThe Janowiaks were Polish and settled in Milwaukee. The Klucks and Wantas came to Portage County, Wisconsin from Kashubia, in what is now northern Poland.\n\nThe Grams and Hoehn families came from Germany to farm in Blue Earth County, Minnesota. The Rountrees moved from the Carolinas to Kentucky and on to Kansas, where they married into the Kutinas, a Bohemian family who had settled near Ellis. The Leekeys lived in Cass Lake, Minnesota.\n\nSisters Tammy and Stephanie Grams married Joe Makhlouf and Mark Knoedler, respectively. The Makhlouf family originally came from Palestine.\n\nThe Jifna genealogy places Odeh and four brothers under an ancestor named Makhlouf. In Wisconsin, the 1950 census records a Donald W. Knoedler in Kenosha. His identification as Mark’s father is likely but remains unconfirmed.\n\nThe Jifna branch includes the 123 people in Howiyya’s Arabic genealogy. Arabic names in the notes include ancestors added from the recorded family lines to distinguish relatives with the same name. A Palestinian judgment identifies ten children of Louis, Anton and Manuel. Nawali’s placement is inferred from her name and the list of her heirs. George’s own account describes his wife’s career in Ramallah.",
  "focus": "steven",
  "people": [
   {
@@ -227,7 +227,7 @@
    "sources": [
     {
      "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
-     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+     "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239394"
     },
     {
      "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
@@ -4463,6 +4463,10 @@
     {
      "title": "Rabettah • Jifna family index (Arabic)",
      "url": "https://rabettah.net/family/family.php?id=531"
+    },
+    {
+     "title": "Howiyya • individual record 399232",
+     "url": "https://howiyya.com/VwPersonView?Id=399232&familyId=26262"
     }
    ]
   },
@@ -4480,6 +4484,10 @@
     {
      "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
      "url": "https://maqam.najah.edu/judgments/7512/"
+    },
+    {
+     "title": "Howiyya • individual record 399610",
+     "url": "https://howiyya.com/VwPersonView?Id=399610&familyId=26262"
     }
    ]
   },
@@ -4487,7 +4495,7 @@
    "id": "jf_shukri",
    "name": "Shukri Hanna Makhlouf",
    "dates": "",
-   "info": "شكري حنا مخلوف. The Jifna genealogy lists Louis, Anton, Manuel, George and John. A memorial for George names another brother, Joseph. The family identifies that brother as Joe Sr. His placement as Shukri’s son is inferred.",
+   "info": "شكري حنا مخلوف. The Jifna genealogy lists Louis, Anton, Manuel, George and John. A memorial for George names another brother, Joseph. The family identifies that brother as Joe Sr. His placement as Shukri’s son is inferred. Nawali is listed here as a probable daughter based on her full name and the related families in the Jerusalem inheritance record.",
    "color": "#247f82",
    "sources": [
     {
@@ -4500,7 +4508,11 @@
     },
     {
      "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
-     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+     "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239394"
+    },
+    {
+     "title": "Howiyya • individual record 399615",
+     "url": "https://howiyya.com/VwPersonView?Id=399615&familyId=26262"
     }
    ]
   },
@@ -4508,7 +4520,7 @@
    "id": "jf_louis",
    "name": "Louis Shukri Makhlouf",
    "dates": "",
-   "info": "لويس شكري مخلوف. The Jifna genealogy places Louis among the sons of Shukri Hanna Makhlouf.",
+   "info": "لويس شكري مخلوف. The Jifna genealogy places Louis among the sons of Shukri Hanna Makhlouf. The names of the children shown here come from the list of heirs in the Palestinian court record.",
    "color": "#247f82",
    "sources": [
     {
@@ -4525,7 +4537,7 @@
    "id": "jf_anton",
    "name": "Anton Shukri Makhlouf",
    "dates": "",
-   "info": "انطون شكري مخلوف. The Jifna genealogy places Anton among the sons of Shukri Hanna Makhlouf.",
+   "info": "انطون شكري مخلوف. The Jifna genealogy places Anton among the sons of Shukri Hanna Makhlouf. The names of the children shown here come from the list of heirs in the Palestinian court record.",
    "color": "#247f82",
    "sources": [
     {
@@ -4546,7 +4558,7 @@
    "id": "jf_manuel",
    "name": "Manuel Shukri Makhlouf",
    "dates": "",
-   "info": "مانويل شكري مخلوف. The Jifna genealogy places Manuel among the sons of Shukri Hanna Makhlouf.",
+   "info": "مانويل شكري مخلوف. The Jifna genealogy places Manuel among the sons of Shukri Hanna Makhlouf. The names of the children shown here come from the list of heirs in the Palestinian court record.",
    "color": "#247f82",
    "sources": [
     {
@@ -4583,13 +4595,13 @@
   {
    "id": "jf_george",
    "name": "George Shukri Makhlouf",
-   "dates": "d. 21 Dec 2024",
-   "info": "جورج شكري مخلوف. In 1948, George was displaced from West Jerusalem to Jifna. He studied theology in Paris and taught in Ramallah. He later served as a priest in the United States. Georgia’s House of Representatives commemorated his life and named his brother Joseph and sons Shukri and Majeed. Family testimony confirms that Joseph was Joe Makhlouf Sr. of the Wisconsin family.",
+   "dates": "1943 – 21 Dec 2024",
+   "info": "جورج شكري مخلوف. Born in West Jerusalem, George was displaced to Jifna in 1948 and grew up in East Jerusalem. He studied in Jerusalem, Bethlehem and Paris. He taught in Ramallah and was ordained at Jerusalem’s Church of the Holy Sepulchre in 1985. He served in Ramallah before moving to Virgin Mary Church in Yonkers in 1994 and St. John Orthodox Church on Long Island in 2001. He later served in Atlanta. His family confirms that the brother Joseph named in Georgia’s memorial was Joe Sr. of the Wisconsin family. Georgia’s memorial names seven granddaughters without specifying which son was each child’s father.",
    "color": "#247f82",
    "sources": [
     {
      "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
-     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+     "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239394"
     },
     {
      "title": "Howiyya • Jifna family tree (Arabic)",
@@ -4598,32 +4610,71 @@
     {
      "title": "Palestinian Court of Cassation • 769/2015, list of heirs (Arabic)",
      "url": "https://maqam.najah.edu/judgments/7512/"
+    },
+    {
+     "title": "George Makhlouf • No Room in my Luggage, pp. 247–249",
+     "url": "https://doi.org/10.1515/9780748634033-068",
+     "note": "In this 2016 essay in Being Palestinian, George describes his wife’s municipal career and the family’s move from Ramallah to the United States."
+    },
+    {
+     "title": "Newsday • 31 December 2006, LI Life, pp. G8–G9",
+     "url": "https://static1.squarespace.com/static/584ca9e0893fc01633da1575/t/58668d7ce58c6211681d7619/1483115915328/Prayers%2Bfor%2Bthe%2BMiddle%2BEast%2BNewsday.pdf#page=4"
+    },
+    {
+     "title": "Holy Land Christian Ecumenical Foundation • contributors",
+     "url": "https://hcef.org/publications/what-jerusalem-means-to-us/content/"
+    },
+    {
+     "title": "John Arthur Brown • Atlanta Community Press Collective, 22 December 2024",
+     "url": "https://atlpresscollective.com/2024/12/22/remembering-father-george-makhlouf-nakba-survivor-and-antiochian-priest-who-lived-in-duluth/"
     }
    ]
   },
   {
    "id": "jf_shukri2",
-   "name": "Shukri Makhlouf",
+   "name": "Shukri George Makhlouf",
    "dates": "",
-   "info": "شكري مخلوف. Son of Father George Makhlouf.",
+   "info": "شكري جورج مخلوف. Shukri became an internal medicine physician. In his memoir George described the older of his two sons studying biochemistry at Birzeit University and later joining him in the United States with his mother. The identification follows from Majeed’s documented attendance at Hiram College.",
    "color": "#247f82",
    "sources": [
     {
      "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
-     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+     "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239394"
+    },
+    {
+     "title": "George Makhlouf • No Room in my Luggage, pp. 247–249",
+     "url": "https://doi.org/10.1515/9780748634033-068",
+     "note": "In this 2016 essay in Being Palestinian, George describes his wife’s municipal career and the family’s move from Ramallah to the United States."
+    },
+    {
+     "title": "Shukri George Makhlouf • Sugarloaf Medical",
+     "url": "https://www.sugarloafmedical.com/index.php/team-main-page/2-dr-shukri-george-makhlouf"
+    },
+    {
+     "title": "Majeed’s education • Berns, Ockner & Greenberger",
+     "url": "https://www.bernsockner.com/majeed-g-makhlouf"
     }
    ]
   },
   {
    "id": "jf_majeed",
-   "name": "Majeed Makhlouf",
+   "name": "Majeed George Makhlouf",
    "dates": "",
-   "info": "مجيد مخلوف. Son of Father George Makhlouf.",
+   "info": "مجيد جورج مخلوف. Majeed attended Hiram College in Ohio and became an attorney. George’s memoir identifies the son who earned a Hiram scholarship as the younger brother and the first of the family to move to the United States.",
    "color": "#247f82",
    "sources": [
     {
      "title": "Georgia House Resolution 985 • Father George Shukri Makhlouf",
-     "url": "https://legiscan.com/GA/text/HR985/id/3204390"
+     "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239394"
+    },
+    {
+     "title": "George Makhlouf • No Room in my Luggage, pp. 247–249",
+     "url": "https://doi.org/10.1515/9780748634033-068",
+     "note": "In this 2016 essay in Being Palestinian, George describes his wife’s municipal career and the family’s move from Ramallah to the United States."
+    },
+    {
+     "title": "Majeed G. Makhlouf • Berns, Ockner & Greenberger",
+     "url": "https://www.bernsockner.com/majeed-g-makhlouf"
     }
    ]
   },
@@ -4989,7 +5040,7 @@
    "id": "jf_makhlouf",
    "name": "Makhlouf",
    "dates": "",
-   "info": "مخلوف. The earliest named ancestor in Howiyya’s Jifna tree. Rabettah also lists Odeh, Yacoub, Jeries, Hannoun and Habash with this patronymic. Neither source gives dates for this generation.",
+   "info": "مخلوف. The earliest named ancestor in Howiyya’s Jifna tree. Rabettah also lists Odeh, Yacoub, Jeries, Hannoun and Habash with this patronymic. Neither source gives dates for this generation. His individual entry leaves the father’s name blank. No earlier generation has been verified.",
    "color": "#247f82",
    "sources": [
     {
@@ -4999,6 +5050,10 @@
     {
      "title": "Rabettah • Jifna family index (Arabic)",
      "url": "https://rabettah.net/family/family.php?id=531"
+    },
+    {
+     "title": "Howiyya • individual record 399227",
+     "url": "https://howiyya.com/VwPersonView?Id=399227&familyId=26262"
     }
    ]
   },
@@ -5392,6 +5447,1327 @@
     {
      "title": "Howiyya • Jifna genealogy, Ramallah district (Arabic)",
      "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399246",
+   "name": "Eid Ibrahim Makhlouf",
+   "dates": "",
+   "info": "عيد ابراهيم عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399246",
+     "url": "https://howiyya.com/VwPersonView?Id=399246&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399247",
+   "name": "Imad Ibrahim Makhlouf",
+   "dates": "",
+   "info": "عماد ابراهيم عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399247",
+     "url": "https://howiyya.com/VwPersonView?Id=399247&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399248",
+   "name": "Issam Ibrahim Makhlouf",
+   "dates": "",
+   "info": "عصام ابراهيم عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399248",
+     "url": "https://howiyya.com/VwPersonView?Id=399248&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399244",
+   "name": "Sami Jeries Makhlouf",
+   "dates": "",
+   "info": "سامي جريس عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399244",
+     "url": "https://howiyya.com/VwPersonView?Id=399244&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399245",
+   "name": "Anton Jeries Makhlouf",
+   "dates": "",
+   "info": "انطون جريس عيد حبش مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399245",
+     "url": "https://howiyya.com/VwPersonView?Id=399245&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399254",
+   "name": "Ibrahim Hanna Makhlouf",
+   "dates": "",
+   "info": "ابراهيم حنا ابراهيم حنون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399254",
+     "url": "https://howiyya.com/VwPersonView?Id=399254&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399255",
+   "name": "Osama Boutros Makhlouf",
+   "dates": "",
+   "info": "اسامة بطرس ابراهيم حنون مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399255",
+     "url": "https://howiyya.com/VwPersonView?Id=399255&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399256",
+   "name": "Émile Boutros Makhlouf",
+   "dates": "",
+   "info": "اميل بطرس ابراهيم حنون مخلوف. Howiyya names Boutros as his father. Two men named Émile appear in this genealogy. The Latin Patriarchate’s biography of a priest of that name does not identify his father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399256",
+     "url": "https://howiyya.com/VwPersonView?Id=399256&familyId=26262"
+    },
+    {
+     "title": "Latin Patriarchate of Jerusalem • Émile Makhlouf, 1930–1971",
+     "url": "https://www.lpj.org/en/archive/clergy-of-the-diocese/priests-1/emile-makhlouf-1930-1971",
+     "note": "For comparison only. The priest was born in Jerusalem to a family from Jifna. His identity within the tree remains unresolved."
+    }
+   ]
+  },
+  {
+   "id": "jf_h399263",
+   "name": "Victor Salim Makhlouf",
+   "dates": "",
+   "info": "فكتر سليم عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399263",
+     "url": "https://howiyya.com/VwPersonView?Id=399263&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399266",
+   "name": "Salim Victor Makhlouf",
+   "dates": "",
+   "info": "سليم فكتر سليم عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399266",
+     "url": "https://howiyya.com/VwPersonView?Id=399266&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399264",
+   "name": "Issa Salim Makhlouf",
+   "dates": "",
+   "info": "عيسى سليم عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399264",
+     "url": "https://howiyya.com/VwPersonView?Id=399264&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399267",
+   "name": "Gabi Salim Makhlouf",
+   "dates": "",
+   "info": "جابي سليم عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399267",
+     "url": "https://howiyya.com/VwPersonView?Id=399267&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399268",
+   "name": "Elias Salim Makhlouf",
+   "dates": "",
+   "info": "الياس سليم عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399268",
+     "url": "https://howiyya.com/VwPersonView?Id=399268&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399269",
+   "name": "Issa Jeries Makhlouf",
+   "dates": "",
+   "info": "عيسى جريس عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399269",
+     "url": "https://howiyya.com/VwPersonView?Id=399269&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399270",
+   "name": "Hanna Bajis Makhlouf",
+   "dates": "",
+   "info": "حنا باجس عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399270",
+     "url": "https://howiyya.com/VwPersonView?Id=399270&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399272",
+   "name": "Yousef Bajis Makhlouf",
+   "dates": "",
+   "info": "يوسف باجس عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399272",
+     "url": "https://howiyya.com/VwPersonView?Id=399272&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399273",
+   "name": "Dominic Bajis Makhlouf",
+   "dates": "",
+   "info": "دمونيك باجس عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399273",
+     "url": "https://howiyya.com/VwPersonView?Id=399273&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399274",
+   "name": "Anton Bajis Makhlouf",
+   "dates": "",
+   "info": "اانطون باجس عيسى جريس مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399274",
+     "url": "https://howiyya.com/VwPersonView?Id=399274&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399277",
+   "name": "George Awad Makhlouf",
+   "dates": "",
+   "info": "جورج عوض سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399277",
+     "url": "https://howiyya.com/VwPersonView?Id=399277&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399278",
+   "name": "Zakaria Awad Makhlouf",
+   "dates": "",
+   "info": "زكريا عوض سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399278",
+     "url": "https://howiyya.com/VwPersonView?Id=399278&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399279",
+   "name": "Henry Awad Makhlouf",
+   "dates": "",
+   "info": "هنري عوض سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399279",
+     "url": "https://howiyya.com/VwPersonView?Id=399279&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399280",
+   "name": "Ghazi Yousef Makhlouf",
+   "dates": "",
+   "info": "غازي يوسف سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399280",
+     "url": "https://howiyya.com/VwPersonView?Id=399280&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399282",
+   "name": "Yousef Ghazi Makhlouf",
+   "dates": "",
+   "info": "يوسف غازي يوسف سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399282",
+     "url": "https://howiyya.com/VwPersonView?Id=399282&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399281",
+   "name": "Ghassan Yousef Makhlouf",
+   "dates": "",
+   "info": "غسان يوسف سمارة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399281",
+     "url": "https://howiyya.com/VwPersonView?Id=399281&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399286",
+   "name": "Nakhleh Jalil Makhlouf",
+   "dates": "",
+   "info": "نخلة جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399286",
+     "url": "https://howiyya.com/VwPersonView?Id=399286&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399290",
+   "name": "Mamoun Nakhleh Makhlouf",
+   "dates": "",
+   "info": "مامون نخلة جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399290",
+     "url": "https://howiyya.com/VwPersonView?Id=399290&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399291",
+   "name": "Ayman Nakhleh Makhlouf",
+   "dates": "",
+   "info": "ايمن نخلة جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399291",
+     "url": "https://howiyya.com/VwPersonView?Id=399291&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399292",
+   "name": "Jalil Nakhleh Makhlouf",
+   "dates": "",
+   "info": "جليل نخلة جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399292",
+     "url": "https://howiyya.com/VwPersonView?Id=399292&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399287",
+   "name": "Salameh Jalil Makhlouf",
+   "dates": "",
+   "info": "سلامة جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399287",
+     "url": "https://howiyya.com/VwPersonView?Id=399287&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399293",
+   "name": "Ihab Salameh Makhlouf",
+   "dates": "",
+   "info": "ايهاب سلامة جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399293",
+     "url": "https://howiyya.com/VwPersonView?Id=399293&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399294",
+   "name": "Iyad Salameh Makhlouf",
+   "dates": "",
+   "info": "اياد سلامة جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399294",
+     "url": "https://howiyya.com/VwPersonView?Id=399294&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399288",
+   "name": "Sami Jalil Makhlouf",
+   "dates": "",
+   "info": "سامي جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399288",
+     "url": "https://howiyya.com/VwPersonView?Id=399288&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399295",
+   "name": "Issa Sami Makhlouf",
+   "dates": "",
+   "info": "عيسى سامي جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399295",
+     "url": "https://howiyya.com/VwPersonView?Id=399295&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399296",
+   "name": "Bassam Sami Makhlouf",
+   "dates": "",
+   "info": "بسام سامي جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399296",
+     "url": "https://howiyya.com/VwPersonView?Id=399296&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399297",
+   "name": "Issam Sami Makhlouf",
+   "dates": "",
+   "info": "عصام سامي جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399297",
+     "url": "https://howiyya.com/VwPersonView?Id=399297&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399289",
+   "name": "Nadim Jalil Makhlouf",
+   "dates": "",
+   "info": "نديم جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399289",
+     "url": "https://howiyya.com/VwPersonView?Id=399289&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399298",
+   "name": "Shadi Nadim Makhlouf",
+   "dates": "",
+   "info": "شادي نديم جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399298",
+     "url": "https://howiyya.com/VwPersonView?Id=399298&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399299",
+   "name": "Jeries Nadim Makhlouf",
+   "dates": "",
+   "info": "جريس نديم جليل نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399299",
+     "url": "https://howiyya.com/VwPersonView?Id=399299&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399300",
+   "name": "Anis Yacoub Makhlouf",
+   "dates": "",
+   "info": "انيس يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399300",
+     "url": "https://howiyya.com/VwPersonView?Id=399300&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399303",
+   "name": "Majeed Anis Makhlouf",
+   "dates": "",
+   "info": "مجيد انيس يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399303",
+     "url": "https://howiyya.com/VwPersonView?Id=399303&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399304",
+   "name": "Yacoub Anis Makhlouf",
+   "dates": "",
+   "info": "يعقوب انيس يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399304",
+     "url": "https://howiyya.com/VwPersonView?Id=399304&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399301",
+   "name": "Michel Yacoub Makhlouf",
+   "dates": "",
+   "info": "ميشيل يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399301",
+     "url": "https://howiyya.com/VwPersonView?Id=399301&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399305",
+   "name": "Jack Michel Makhlouf",
+   "dates": "",
+   "info": "جاك ميشيل يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399305",
+     "url": "https://howiyya.com/VwPersonView?Id=399305&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399306",
+   "name": "Jad Michel Makhlouf",
+   "dates": "",
+   "info": "جاد ميشيل يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399306",
+     "url": "https://howiyya.com/VwPersonView?Id=399306&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399302",
+   "name": "Samir Yacoub Makhlouf",
+   "dates": "",
+   "info": "سمير يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399302",
+     "url": "https://howiyya.com/VwPersonView?Id=399302&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399307",
+   "name": "Samer Samir Makhlouf",
+   "dates": "",
+   "info": "سامر سمير يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399307",
+     "url": "https://howiyya.com/VwPersonView?Id=399307&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399308",
+   "name": "Issa Samir Makhlouf",
+   "dates": "",
+   "info": "عيسى سمير يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399308",
+     "url": "https://howiyya.com/VwPersonView?Id=399308&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399309",
+   "name": "Sami Samir Makhlouf",
+   "dates": "",
+   "info": "سامي سمير يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399309",
+     "url": "https://howiyya.com/VwPersonView?Id=399309&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399310",
+   "name": "Anton Yacoub Makhlouf",
+   "dates": "",
+   "info": "انطون يعقوب نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399310",
+     "url": "https://howiyya.com/VwPersonView?Id=399310&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399311",
+   "name": "Elias Hanna Makhlouf",
+   "dates": "",
+   "info": "الياس حنا نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399311",
+     "url": "https://howiyya.com/VwPersonView?Id=399311&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399312",
+   "name": "Hanna Elias Makhlouf",
+   "dates": "",
+   "info": "حنا الياس حنا نخلة يعقوب مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399312",
+     "url": "https://howiyya.com/VwPersonView?Id=399312&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399634",
+   "name": "Iskandar Michel Makhlouf",
+   "dates": "",
+   "info": "اسكندر ميشيل اسكندر سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399634",
+     "url": "https://howiyya.com/VwPersonView?Id=399634&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399635",
+   "name": "Samir Michel Makhlouf",
+   "dates": "",
+   "info": "سمير ميشيل اسكندر سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399635",
+     "url": "https://howiyya.com/VwPersonView?Id=399635&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399638",
+   "name": "Alaa Samir Makhlouf",
+   "dates": "",
+   "info": "علاء سمير ميشيل اسكندر سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399638",
+     "url": "https://howiyya.com/VwPersonView?Id=399638&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399639",
+   "name": "Suhail Samir Makhlouf",
+   "dates": "",
+   "info": "سهيل سمير ميشيل اسكندر سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399639",
+     "url": "https://howiyya.com/VwPersonView?Id=399639&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399636",
+   "name": "Sami Michel Makhlouf",
+   "dates": "",
+   "info": "سامي ميشيل اسكندر سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399636",
+     "url": "https://howiyya.com/VwPersonView?Id=399636&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399640",
+   "name": "Michel Sami Makhlouf",
+   "dates": "",
+   "info": "ميشيل سامي ميشيل اسكندر سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399640",
+     "url": "https://howiyya.com/VwPersonView?Id=399640&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399637",
+   "name": "Elias Michel Makhlouf",
+   "dates": "",
+   "info": "الياس ميشيل اسكندر سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399637",
+     "url": "https://howiyya.com/VwPersonView?Id=399637&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399642",
+   "name": "Fayez Suleiman Makhlouf",
+   "dates": "",
+   "info": "فايز سليمان جريس سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399642",
+     "url": "https://howiyya.com/VwPersonView?Id=399642&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399649",
+   "name": "Samer Fayez Makhlouf",
+   "dates": "",
+   "info": "سامر فايز سليمان جريس سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399649",
+     "url": "https://howiyya.com/VwPersonView?Id=399649&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399650",
+   "name": "Simon Fayez Makhlouf",
+   "dates": "",
+   "info": "سيمون فايز سليمان جريس سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399650",
+     "url": "https://howiyya.com/VwPersonView?Id=399650&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399643",
+   "name": "Jeries Suleiman Makhlouf",
+   "dates": "",
+   "info": "جريس سليمان جريس سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399643",
+     "url": "https://howiyya.com/VwPersonView?Id=399643&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399644",
+   "name": "Odeh Suleiman Makhlouf",
+   "dates": "",
+   "info": "عودة سليمان جريس سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399644",
+     "url": "https://howiyya.com/VwPersonView?Id=399644&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399645",
+   "name": "Émile Suleiman Makhlouf",
+   "dates": "",
+   "info": "اميل سليمان جريس سليمان عودة مخلوف. Howiyya names Suleiman as his father. Two men named Émile appear in this genealogy. The Latin Patriarchate’s biography of a priest of that name does not identify his father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399645",
+     "url": "https://howiyya.com/VwPersonView?Id=399645&familyId=26262"
+    },
+    {
+     "title": "Latin Patriarchate of Jerusalem • Émile Makhlouf, 1930–1971",
+     "url": "https://www.lpj.org/en/archive/clergy-of-the-diocese/priests-1/emile-makhlouf-1930-1971",
+     "note": "For comparison only. The priest was born in Jerusalem to a family from Jifna. His identity within the tree remains unresolved."
+    }
+   ]
+  },
+  {
+   "id": "jf_h399646",
+   "name": "Lawrence Suleiman Makhlouf",
+   "dates": "",
+   "info": "لورنس سليمان جريس سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399646",
+     "url": "https://howiyya.com/VwPersonView?Id=399646&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399647",
+   "name": "Naim Suleiman Makhlouf",
+   "dates": "",
+   "info": "نعيم سليمان جريس سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399647",
+     "url": "https://howiyya.com/VwPersonView?Id=399647&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_h399648",
+   "name": "John Suleiman Makhlouf",
+   "dates": "",
+   "info": "جون سليمان جريس سليمان عودة مخلوف.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    },
+    {
+     "title": "Howiyya • individual record 399648",
+     "url": "https://howiyya.com/VwPersonView?Id=399648&familyId=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_louis_issam",
+   "name": "Issam Louis Makhlouf",
+   "dates": "",
+   "info": "عصام لويس شكري مخلوف. The Jifna record names Louis Shukri Makhlouf as the father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_louis_walid",
+   "name": "Walid Louis Makhlouf",
+   "dates": "",
+   "info": "وليد لويس شكري مخلوف. The Jifna record names Louis Shukri Makhlouf as the father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_louis_majida",
+   "name": "Majida Louis Makhlouf",
+   "dates": "",
+   "info": "ماجدة لويس شكري مخلوف. The Jifna record names Louis Shukri Makhlouf as the father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_louis_lamis",
+   "name": "Lamis Louis Makhlouf",
+   "dates": "",
+   "info": "لميس لويس شكري مخلوف. The Jifna record names Louis Shukri Makhlouf as the father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_louis_louiza",
+   "name": "Louiza Louis Makhlouf",
+   "dates": "",
+   "info": "لويزا لويس شكري مخلوف. The Jifna record names Louis Shukri Makhlouf as the father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_anton_richard",
+   "name": "Richard Anton Makhlouf",
+   "dates": "",
+   "info": "ريتشارد انطون شكري مخلوف. The Jifna record names Anton Shukri Makhlouf as the father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_anton_peter",
+   "name": "Peter Anton Makhlouf",
+   "dates": "",
+   "info": "بيتر انطون شكري مخلوف. The Jifna record names Anton Shukri Makhlouf as the father.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_manuel_daad",
+   "name": "Daad Manuel Makhlouf",
+   "dates": "",
+   "info": "دعد مانويل شكري مخلوف. The Jifna record names Manuel Shukri Makhlouf as the father. The record spells Manuel’s name مناويل. Howiyya uses مانويل.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_manuel_ramez",
+   "name": "Ramez Manuel Makhlouf",
+   "dates": "",
+   "info": "رامز مانويل شكري مخلوف. The Jifna record names Manuel Shukri Makhlouf as the father. The record spells Manuel’s name مناويل. Howiyya uses مانويل.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_manuel_ghada",
+   "name": "Ghada Manuel Makhlouf",
+   "dates": "",
+   "info": "غادة مانويل شكري مخلوف. The Jifna record names Manuel Shukri Makhlouf as the father. The record spells Manuel’s name مناويل. Howiyya uses مانويل.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    }
+   ]
+  },
+  {
+   "id": "jf_nawali",
+   "name": "Nawali Shukri Hanna Makhlouf",
+   "dates": "d. by 1 Oct 2010",
+   "info": "نوالي شكري حنا عودة مخلوف. A 2019 judgment cites a Jerusalem church record of her heirs dated 1 October 2010. Her full name and the named heirs point to Shukri Hanna as her father. The judgment does not explicitly describe her as George’s sister.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "Palestinian Court of Cassation • 769/2015, 11 December 2019",
+     "url": "https://maqam.najah.edu/judgments/7512/",
+     "note": "The opening list names each parent in Arabic and cites Jerusalem ecclesiastical inheritance certificate 59/2010, dated 1 October 2010."
+    },
+    {
+     "title": "Howiyya • Jifna, Ramallah district (Arabic)",
+     "url": "https://howiyya.com/Tree?Id=26262"
+    }
+   ]
+  },
+  {
+   "id": "jf_george_wife",
+   "name": "Wife of George Makhlouf",
+   "dates": "d. by 2016",
+   "info": "George wrote that his wife worked for the municipality of Ramallah for thirty years, starting after high school. She moved to the United States with their older son about six months after George. He did not give her name in his essay.",
+   "color": "#247f82",
+   "sources": [
+    {
+     "title": "George Makhlouf • No Room in my Luggage, pp. 247–249",
+     "url": "https://doi.org/10.1515/9780748634033-068",
+     "note": "In this 2016 essay in Being Palestinian, George describes his wife’s municipal career and the family’s move from Ramallah to the United States."
     }
    ]
   }
@@ -6210,22 +7586,26 @@
     "jf_manuel",
     "jf_george",
     "jf_john",
-    "joemak"
+    "joemak",
+    "jf_nawali"
    ],
    "likely": {
     "jf_shukri": [
-     "joemak"
+     "joemak",
+     "jf_nawali"
     ]
    }
   },
   {
    "parents": [
-    "jf_george"
+    "jf_george",
+    "jf_george_wife"
    ],
    "children": [
     "jf_shukri2",
     "jf_majeed"
-   ]
+   ],
+   "kind": "Married"
   },
   {
    "parents": [
@@ -6416,6 +7796,293 @@
     "jf_side_yacoub_nakhleh_jalil",
     "jf_side_yacoub_nakhleh_yacoub",
     "jf_side_yacoub_nakhleh_hanna"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_habash_eid_ibrahim"
+   ],
+   "children": [
+    "jf_h399246",
+    "jf_h399247",
+    "jf_h399248"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_habash_eid_jeries"
+   ],
+   "children": [
+    "jf_h399244",
+    "jf_h399245"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_hannoun_ibrahim_hanna"
+   ],
+   "children": [
+    "jf_h399254"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_hannoun_ibrahim_boutros"
+   ],
+   "children": [
+    "jf_h399255",
+    "jf_h399256"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_jeries_issa_salim"
+   ],
+   "children": [
+    "jf_h399263",
+    "jf_h399264",
+    "jf_h399267",
+    "jf_h399268"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399263"
+   ],
+   "children": [
+    "jf_h399266"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_jeries_issa_jeries"
+   ],
+   "children": [
+    "jf_h399269"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_jeries_issa_bajis"
+   ],
+   "children": [
+    "jf_h399270",
+    "jf_h399272",
+    "jf_h399273",
+    "jf_h399274"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_yacoub_samara_awad"
+   ],
+   "children": [
+    "jf_h399277",
+    "jf_h399278",
+    "jf_h399279"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_yacoub_samara_yousef"
+   ],
+   "children": [
+    "jf_h399280",
+    "jf_h399281"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399280"
+   ],
+   "children": [
+    "jf_h399282"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_yacoub_nakhleh_jalil"
+   ],
+   "children": [
+    "jf_h399286",
+    "jf_h399287",
+    "jf_h399288",
+    "jf_h399289"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399286"
+   ],
+   "children": [
+    "jf_h399290",
+    "jf_h399291",
+    "jf_h399292"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399287"
+   ],
+   "children": [
+    "jf_h399293",
+    "jf_h399294"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399288"
+   ],
+   "children": [
+    "jf_h399295",
+    "jf_h399296",
+    "jf_h399297"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399289"
+   ],
+   "children": [
+    "jf_h399298",
+    "jf_h399299"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_yacoub_nakhleh_yacoub"
+   ],
+   "children": [
+    "jf_h399300",
+    "jf_h399301",
+    "jf_h399302",
+    "jf_h399310"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399300"
+   ],
+   "children": [
+    "jf_h399303",
+    "jf_h399304"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399301"
+   ],
+   "children": [
+    "jf_h399305",
+    "jf_h399306"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399302"
+   ],
+   "children": [
+    "jf_h399307",
+    "jf_h399308",
+    "jf_h399309"
+   ]
+  },
+  {
+   "parents": [
+    "jf_side_yacoub_nakhleh_hanna"
+   ],
+   "children": [
+    "jf_h399311"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399311"
+   ],
+   "children": [
+    "jf_h399312"
+   ]
+  },
+  {
+   "parents": [
+    "jf_michel2"
+   ],
+   "children": [
+    "jf_h399634",
+    "jf_h399635",
+    "jf_h399636",
+    "jf_h399637"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399635"
+   ],
+   "children": [
+    "jf_h399638",
+    "jf_h399639"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399636"
+   ],
+   "children": [
+    "jf_h399640"
+   ]
+  },
+  {
+   "parents": [
+    "jf_suleiman2"
+   ],
+   "children": [
+    "jf_h399642",
+    "jf_h399643",
+    "jf_h399644",
+    "jf_h399645",
+    "jf_h399646",
+    "jf_h399647",
+    "jf_h399648"
+   ]
+  },
+  {
+   "parents": [
+    "jf_h399642"
+   ],
+   "children": [
+    "jf_h399649",
+    "jf_h399650"
+   ]
+  },
+  {
+   "parents": [
+    "jf_louis"
+   ],
+   "children": [
+    "jf_louis_issam",
+    "jf_louis_walid",
+    "jf_louis_majida",
+    "jf_louis_lamis",
+    "jf_louis_louiza"
+   ]
+  },
+  {
+   "parents": [
+    "jf_anton"
+   ],
+   "children": [
+    "jf_anton_richard",
+    "jf_anton_peter"
+   ]
+  },
+  {
+   "parents": [
+    "jf_manuel"
+   ],
+   "children": [
+    "jf_manuel_daad",
+    "jf_manuel_ramez",
+    "jf_manuel_ghada"
    ]
   }
  ]
