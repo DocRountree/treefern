@@ -247,7 +247,7 @@
    "id": "joe",
    "name": "Joseph Makhlouf II",
    "dates": "",
-   "info": "Known as Joe. He grew up in Wauwatosa, Wisconsin, where he and Tammy raised Benjamin, Brett and Amira. His family traces its roots to Palestine. Joe represented District 3 on the Wauwatosa Common Council.",
+   "info": "Known as Joe. He grew up in Wauwatosa, Wisconsin, where he and Tammy raised Benjamin, Brett and Amira. His family traces its roots to Palestine. Joe represented District 3 on the Wauwatosa Common Council. Family research identifies Christina Makhlouf Carrel as his probable sister.",
    "color": "#2fae8c",
    "sources": [
     {
@@ -261,6 +261,20 @@
     {
      "title": "City of Wauwatosa • 2024 Financial Snapshot, p. 4",
      "url": "https://www.wauwatosa.net/home/showpublisheddocument/6262/638898922961400000#page=4"
+    }
+   ]
+  },
+  {
+   "id": "christinamak",
+   "name": "Christina Makhlouf Carrel (probable sister of Joe Jr.)",
+   "dates": "",
+   "info": "Family research suggests Christina is Joseph Makhlouf II’s sister. Her placement with Joe Sr. and Shelley is provisional. No record located so far confirms whether she and Joe Jr. share one or both parents.",
+   "color": "#2fae8c",
+   "sources": [
+    {
+     "title": "Christina Makhlouf Carrel • Stahl Cowen",
+     "url": "https://www.stahlcowen.com/attydetail_id-48",
+     "note": "This professional biography documents her name and University of Wisconsin education. It does not identify her parents or siblings."
     }
    ]
   },
@@ -7542,9 +7556,18 @@
     "shellymak"
    ],
    "children": [
-    "joe"
+    "joe",
+    "christinamak"
    ],
-   "kind": "Married"
+   "kind": "Married",
+   "likely": {
+    "joemak": [
+     "christinamak"
+    ],
+    "shellymak": [
+     "christinamak"
+    ]
+   }
   },
   {
    "parents": [
