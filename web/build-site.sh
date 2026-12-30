@@ -62,3 +62,38 @@ page wagner wagner-family 'David and Crystal Wagner'
 sed -i '/<div class="search">/i\  <a href="wagner-notes.html" style="display:block;color:inherit;padding:10px 0;font-weight:600">Older Wagners →</a>' "$out/wagner.html"
 page wagner-notes wagner-notes-family 'The older Wagners'
 sed -i '/<div class="search">/i\  <a href="wagner.html" style="display:block;color:inherit;padding:10px 0;font-weight:600">← David and Crystal</a>' "$out/wagner-notes.html"
+
+# Keep the Makhlouf viewer in sync with the shared family records.
+python3 - "$out/trees" <<'PY'
+import json, sys
+from pathlib import Path
+
+trees = Path(sys.argv[1])
+tree = json.loads((trees / 'janowiak-family.json').read_text(encoding='utf-8'))
+# Follow the connected branch from Joe, stopping at Tamara's parents.
+families = [f for f in tree['families'] if 'tammy' not in f['children']]
+members = {'joemak'}
+while True:
+    before = len(members)
+    for family in families:
+        ids = family['parents'] + family['children']
+        if members.intersection(ids):
+            members.update(ids)
+    if len(members) == before:
+        break
+if not {'jf_shukri', 'joe', 'tammy'} <= members or 'thomas' in members:
+    raise ValueError('Check the Makhlouf branch boundary in the Janowiak tree')
+tree.update(
+    title='The Makhlouf family of Jifna, Palestine',
+    focus='jf_shukri',
+    about="""The Makhlouf family traces its roots to Jifna, Palestine. Howiyya’s Arabic genealogy places Odeh and four brothers under an ancestor named Makhlouf. Odeh’s line continues through Hanna and Shukri.
+
+Family testimony identifies Joe Makhlouf Sr. as a brother of Father George Shukri Makhlouf. The Jifna genealogy lists George but omits Joe, so the tree marks Joe’s connection to Shukri as likely.
+
+The notes include Arabic names to distinguish relatives who share a name. A Palestinian court judgment identifies ten children of Louis, Anton and Manuel. Nawali’s placement comes from her name and a list of her heirs.""",
+    people=[p for p in tree['people'] if p['id'] in members],
+    families=[f for f in families if members.intersection(f['parents'])],
+)
+(trees / 'makhlouf-family.json').write_text(json.dumps(tree, ensure_ascii=False, indent=1), encoding='utf-8')
+PY
+page makhlouf makhlouf-family 'The Makhlouf family of Jifna, Palestine'
