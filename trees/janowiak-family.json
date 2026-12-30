@@ -1559,12 +1559,17 @@
    "id": "joseph",
    "name": "Joseph Kluck",
    "dates": "1881–1965",
-   "info": "Born in Sharon, Portage County, Wisconsin. Joseph worked on the railroad and ran a tavern in Callon, Wisconsin. He and Anastasia had seventeen children; fourteen are known by name here.",
+   "info": "Born in Sharon, Portage County, Wisconsin. Joseph worked on the railroad and ran a tavern in Callon, Wisconsin.\n\nJoseph and Stella had 18 children. The two-page family chart “Joe & Stella Kluck Family” lists 15 on the first sheet and three on the second. Burton’s obituary accounts for 17 siblings.",
    "color": "#8a6fe0",
    "sources": [
     {
      "title": "Find a Grave • Joseph Kluck",
      "url": "https://www.findagrave.com/memorial/5772580"
+    },
+    {
+     "title": "Burton W. Kluck • UW–Stevens Point obituary archive, 2001",
+     "url": "https://mypoint.uwsp.edu/Library/gen_index/OpenFullText.aspx?id=63970",
+     "note": "Names parents Joseph and Anastasia, sisters Patricia Arnold and Barbara Gaily, and reports six surviving and eleven deceased siblings. The family chart spells Barbara’s surname Gailey."
     }
    ]
   },
@@ -1572,7 +1577,7 @@
    "id": "anastasia",
    "name": "Anastasia \"Stella\" Wanta",
    "dates": "1887–1981",
-   "info": "Born in Portage County, Wisconsin on February 27, 1887. She married Joseph at Saint Adalbert's Church in Alban on November 12, 1905.",
+   "info": "Born in Portage County, Wisconsin on February 27, 1887. She married Joseph at Saint Adalbert's Church in Alban on November 12, 1905.\n\nJoseph and Stella had 18 children. The two-page family chart “Joe & Stella Kluck Family” lists 15 on the first sheet and three on the second. Burton’s obituary accounts for 17 siblings.",
    "color": "#8a6fe0",
    "sources": [
     {
@@ -1582,6 +1587,11 @@
     {
      "title": "Find a Grave • Anastasia Wanta Kluck",
      "url": "https://www.findagrave.com/memorial/5772722"
+    },
+    {
+     "title": "Burton W. Kluck • UW–Stevens Point obituary archive, 2001",
+     "url": "https://mypoint.uwsp.edu/Library/gen_index/OpenFullText.aspx?id=63970",
+     "note": "Names parents Joseph and Anastasia, sisters Patricia Arnold and Barbara Gaily, and reports six surviving and eleven deceased siblings. The family chart spells Barbara’s surname Gailey."
     }
    ]
   },
@@ -2835,7 +2845,7 @@
    "id": "evelynr",
    "name": "Evelyn Rita Leekey",
    "dates": "1914–2013",
-   "info": "Born in Duluth, Minnesota on May 6, 1914. An only child, she grew up in Cass Lake, Minnesota and graduated from high school there in 1932.\n\nEvelyn worked as a salesperson at JC Penney and belonged to St. Thomas Catholic Church in International Falls and, for 50 years, the Catholic Daughters. She enjoyed sewing, knitting, crocheting and reading, and was amazed at how much family she had gathered. She died in International Falls on November 10, 2013, at 99.\n\nHer 2013 obituary lists 12 grandchildren, 22 great-grandchildren and three great-great-grandchildren. It names her daughters Jeanine Alich, Cheryl Niles and Pat Grams. Later Alich obituaries identify four of Evelyn’s grandchildren and report nine grandchildren of Jeanine and John without naming them individually.",
+   "info": "Born in Duluth, Minnesota on May 6, 1914. An only child, she grew up in Cass Lake, Minnesota and graduated from high school there in 1932.\n\nEvelyn worked as a salesperson at JC Penney and belonged to St. Thomas Catholic Church in International Falls and, for 50 years, the Catholic Daughters. She enjoyed sewing, knitting, crocheting and reading, and was amazed at how much family she had gathered. She died in International Falls on November 10, 2013, at 99.\n\nHer 2013 obituary lists 12 grandchildren, 22 great-grandchildren and three great-great-grandchildren. It names her daughters Jeanine Alich, Cheryl Niles and Pat Grams. Later Alich obituaries identify four of Evelyn’s grandchildren and report nine grandchildren of Jeanine and John without naming them individually.\n\nThe 12 surviving grandchildren in 2013 can be accounted for by four children of Jeanine, four surviving sons of Cheryl and four children of Pat. A thirteenth grandchild, Catherine Janelle Persons, died in 1972. The 22 great-grandchildren were not individually named. Later obituaries give totals from different years and, in Pete’s case, include both sides of a blended family.",
    "color": "#d9824a",
    "sources": [
     {
@@ -2856,6 +2866,16 @@
      "title": "Jeanine Louise Alich, 2024 • Green-Larsen Mortuary",
      "url": "https://www.greenlarsen.com/obituaries/Jeanine-Louise-Alich?obId=31202096",
      "note": "Names her parents, sisters and four children. Lists nine grandchildren and five great-grandchildren."
+    },
+    {
+     "title": "Flath family history • Merlin Richard Persons, G6-2, p. 109",
+     "url": "https://flathfamily.com/book/book.htm#:~:text=Merlin%20Richard%20Persons",
+     "note": "Lists the marriage, five children and Catherine’s death. A family photo identifies the four brothers with their parents."
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
     }
    ]
   },
@@ -2912,9 +2932,9 @@
   },
   {
    "id": "cheryl",
-   "name": "Cheryl Niles",
+   "name": "Cheryl Kathryn “Cheri” Niles",
    "dates": "",
-   "info": "Born Cheryl Rountree.",
+   "info": "Born Cheryl Kathryn Rountree in Grand Rapids, Minnesota. A nurse, she married Merlin Richard Persons in Minneapolis on February 19, 1966. They had five children. Catherine died in infancy in 1972. Cheri and her four sons joined Pete Niles and his six children when the couple married in 1989.",
    "color": "#d9824a",
    "sources": [
     {
@@ -2930,19 +2950,39 @@
      "title": "Jeanine Louise Alich, 2024 • Green-Larsen Mortuary",
      "url": "https://www.greenlarsen.com/obituaries/Jeanine-Louise-Alich?obId=31202096",
      "note": "Names her parents, sisters and four children. Lists nine grandchildren and five great-grandchildren."
+    },
+    {
+     "title": "Flath family history • Merlin Richard Persons, G6-2, p. 109",
+     "url": "https://flathfamily.com/book/book.htm#:~:text=Merlin%20Richard%20Persons",
+     "note": "Lists the marriage, five children and Catherine’s death. A family photo identifies the four brothers with their parents."
+    },
+    {
+     "title": "Flath family genealogy • Cheryl Kathryn Rountree",
+     "url": "https://flathfamily.com/people/p000005j.htm#I2292",
+     "note": "Names her parents, Merlin and all five Persons children. Companion index to the family history."
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
     }
    ]
   },
   {
    "id": "pete",
-   "name": "Pete Niles",
-   "dates": "",
-   "info": "",
+   "name": "Harlan “Pete” Niles",
+   "dates": "1931–2022",
+   "info": "Pete married Carol McAneany in 1957. They raised six children. After Carol died in 1985, he married Cheri Persons in 1989 and became stepfather to her four sons. His obituary’s count of 24 grandchildren spans both families.",
    "color": "#d9824a",
    "sources": [
     {
      "title": "Find a Grave • Evelyn Leekey Rountree",
      "url": "https://www.findagrave.com/memorial/120326465"
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
     }
    ]
   },
@@ -6988,6 +7028,407 @@
      "note": "Names Tom, James, Peter and Betty Opdahl and reports nine grandchildren."
     }
    ]
+  },
+  {
+   "id": "alfredkl",
+   "name": "Alfred Kluck",
+   "dates": "",
+   "info": "Source • Joe & Stella Kluck Family, sheet 1, Child column. Listed between Theresa and Rudy and marked deceased. Burton’s obituary counts nine deceased brothers without naming them.",
+   "color": "#8a6fe0",
+   "sources": [
+    {
+     "title": "Burton W. Kluck • UW–Stevens Point obituary archive, 2001",
+     "url": "https://mypoint.uwsp.edu/Library/gen_index/OpenFullText.aspx?id=63970",
+     "note": "Names parents Joseph and Anastasia, sisters Patricia Arnold and Barbara Gaily, and reports six surviving and eleven deceased siblings. The family chart spells Barbara’s surname Gailey."
+    }
+   ]
+  },
+  {
+   "id": "patarnold",
+   "name": "Patricia Arnold",
+   "dates": "",
+   "info": "Source • Joe & Stella Kluck Family, sheet 2, Child column. Listed as Pat Arnold. Burton’s obituary confirms her full first name. Born Kluck.",
+   "color": "#8a6fe0",
+   "sources": [
+    {
+     "title": "Burton W. Kluck • UW–Stevens Point obituary archive, 2001",
+     "url": "https://mypoint.uwsp.edu/Library/gen_index/OpenFullText.aspx?id=63970",
+     "note": "Names parents Joseph and Anastasia, sisters Patricia Arnold and Barbara Gaily, and reports six surviving and eleven deceased siblings. The family chart spells Barbara’s surname Gailey."
+    }
+   ]
+  },
+  {
+   "id": "barbgailey",
+   "name": "Barbara “Lala” Gailey",
+   "dates": "",
+   "info": "Source • Joe & Stella Kluck Family, sheet 2, Child column. The chart names Tom Gailey as her husband. Burton’s obituary spells the surname Gaily. Born Kluck.",
+   "color": "#8a6fe0",
+   "sources": [
+    {
+     "title": "Burton W. Kluck • UW–Stevens Point obituary archive, 2001",
+     "url": "https://mypoint.uwsp.edu/Library/gen_index/OpenFullText.aspx?id=63970",
+     "note": "Names parents Joseph and Anastasia, sisters Patricia Arnold and Barbara Gaily, and reports six surviving and eleven deceased siblings. The family chart spells Barbara’s surname Gailey."
+    }
+   ]
+  },
+  {
+   "id": "johnkl",
+   "name": "John Kluck",
+   "dates": "",
+   "info": "Source • Joe & Stella Kluck Family, sheet 2, Child column. Marked deceased. This is Joe and Stella’s son, distinct from the John listed in the grandchild column. Burton’s obituary counts nine deceased brothers without naming them.",
+   "color": "#8a6fe0",
+   "sources": [
+    {
+     "title": "Burton W. Kluck • UW–Stevens Point obituary archive, 2001",
+     "url": "https://mypoint.uwsp.edu/Library/gen_index/OpenFullText.aspx?id=63970",
+     "note": "Names parents Joseph and Anastasia, sisters Patricia Arnold and Barbara Gaily, and reports six surviving and eleven deceased siblings. The family chart spells Barbara’s surname Gailey."
+    }
+   ]
+  },
+  {
+   "id": "tomgailey",
+   "name": "Tom Gailey",
+   "dates": "",
+   "info": "Named with Barbara on sheet 2 of Joe & Stella Kluck Family.",
+   "color": "#8a6fe0",
+   "sources": [
+    {
+     "title": "Burton W. Kluck • UW–Stevens Point obituary archive, 2001",
+     "url": "https://mypoint.uwsp.edu/Library/gen_index/OpenFullText.aspx?id=63970",
+     "note": "Names parents Joseph and Anastasia, sisters Patricia Arnold and Barbara Gaily, and reports six surviving and eleven deceased siblings. The family chart spells Barbara’s surname Gailey."
+    }
+   ]
+  },
+  {
+   "id": "merlinpersons",
+   "name": "Merlin Richard Persons",
+   "dates": "",
+   "info": "Married Cheryl Kathryn Rountree in Minneapolis in 1966. Their five children were born in Rochester, Minnesota.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Flath family history • Merlin Richard Persons, G6-2, p. 109",
+     "url": "https://flathfamily.com/book/book.htm#:~:text=Merlin%20Richard%20Persons",
+     "note": "Lists the marriage, five children and Catherine’s death. A family photo identifies the four brothers with their parents."
+    },
+    {
+     "title": "Flath family genealogy • Cheryl Kathryn Rountree",
+     "url": "https://flathfamily.com/people/p000005j.htm#I2292",
+     "note": "Names her parents, Merlin and all five Persons children. Companion index to the family history."
+    }
+   ]
+  },
+  {
+   "id": "brianpersons",
+   "name": "Brian Lee Persons",
+   "dates": "",
+   "info": "Son of Cheryl Rountree and Merlin Persons. His stepfather’s obituary names Lyn alongside him.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Flath family history • Merlin Richard Persons, G6-2, p. 109",
+     "url": "https://flathfamily.com/book/book.htm#:~:text=Merlin%20Richard%20Persons",
+     "note": "Lists the marriage, five children and Catherine’s death. A family photo identifies the four brothers with their parents."
+    },
+    {
+     "title": "Flath family genealogy • Cheryl Kathryn Rountree",
+     "url": "https://flathfamily.com/people/p000005j.htm#I2292",
+     "note": "Names her parents, Merlin and all five Persons children. Companion index to the family history."
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "lynpartner",
+   "name": "Lyn",
+   "dates": "",
+   "info": "Named with Brian Persons in Harlan Niles’s obituary.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "seanpersons",
+   "name": "Sean Charles Persons",
+   "dates": "",
+   "info": "Son of Cheryl Rountree and Merlin Persons. His stepfather’s obituary names Lois alongside him.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Flath family history • Merlin Richard Persons, G6-2, p. 109",
+     "url": "https://flathfamily.com/book/book.htm#:~:text=Merlin%20Richard%20Persons",
+     "note": "Lists the marriage, five children and Catherine’s death. A family photo identifies the four brothers with their parents."
+    },
+    {
+     "title": "Flath family genealogy • Cheryl Kathryn Rountree",
+     "url": "https://flathfamily.com/people/p000005j.htm#I2292",
+     "note": "Names her parents, Merlin and all five Persons children. Companion index to the family history."
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "loispartner",
+   "name": "Lois",
+   "dates": "",
+   "info": "Named with Sean Persons in Harlan Niles’s obituary.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "kevinpersons",
+   "name": "Kevin Richard Persons",
+   "dates": "",
+   "info": "Son of Cheryl Rountree and Merlin Persons. His stepfather’s obituary names Erin alongside him.\n\nA 2010 memorial message suggests Chance and Wade may be their children.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Flath family history • Merlin Richard Persons, G6-2, p. 109",
+     "url": "https://flathfamily.com/book/book.htm#:~:text=Merlin%20Richard%20Persons",
+     "note": "Lists the marriage, five children and Catherine’s death. A family photo identifies the four brothers with their parents."
+    },
+    {
+     "title": "Flath family genealogy • Cheryl Kathryn Rountree",
+     "url": "https://flathfamily.com/people/p000005j.htm#I2292",
+     "note": "Names her parents, Merlin and all five Persons children. Companion index to the family history."
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    },
+    {
+     "title": "Robert Prince memorial guestbook • Murphy family message, October 2010",
+     "url": "https://www.legacy.com/us/obituaries/southofboston-enterprise/name/robert-prince-obituary?id=22864786",
+     "note": "Erin and Kevin Persons signed with Chance and Wade in parentheses. This suggests a family relationship without explicitly stating parentage."
+    }
+   ]
+  },
+  {
+   "id": "erinpartner",
+   "name": "Erin",
+   "dates": "",
+   "info": "Named with Kevin Persons in Harlan Niles’s obituary.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "chancepersons",
+   "name": "Chance Persons",
+   "dates": "",
+   "info": "Probable child of Kevin and Erin Persons. A 2010 guestbook signature groups the four names. The relationship and surname remain provisional.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Robert Prince memorial guestbook • Murphy family message, October 2010",
+     "url": "https://www.legacy.com/us/obituaries/southofboston-enterprise/name/robert-prince-obituary?id=22864786",
+     "note": "Erin and Kevin Persons signed with Chance and Wade in parentheses. This suggests a family relationship without explicitly stating parentage."
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "wadepersons",
+   "name": "Wade Persons",
+   "dates": "",
+   "info": "Probable child of Kevin and Erin Persons. A 2010 guestbook signature groups the four names. The relationship and surname remain provisional.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Robert Prince memorial guestbook • Murphy family message, October 2010",
+     "url": "https://www.legacy.com/us/obituaries/southofboston-enterprise/name/robert-prince-obituary?id=22864786",
+     "note": "Erin and Kevin Persons signed with Chance and Wade in parentheses. This suggests a family relationship without explicitly stating parentage."
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "danpersons",
+   "name": "Daniel Lawrence Persons",
+   "dates": "",
+   "info": "Son of Cheryl Rountree and Merlin Persons. His stepfather’s obituary names Shannon alongside him.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Flath family history • Merlin Richard Persons, G6-2, p. 109",
+     "url": "https://flathfamily.com/book/book.htm#:~:text=Merlin%20Richard%20Persons",
+     "note": "Lists the marriage, five children and Catherine’s death. A family photo identifies the four brothers with their parents."
+    },
+    {
+     "title": "Flath family genealogy • Cheryl Kathryn Rountree",
+     "url": "https://flathfamily.com/people/p000005j.htm#I2292",
+     "note": "Names her parents, Merlin and all five Persons children. Companion index to the family history."
+    },
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "shannonpartner",
+   "name": "Shannon",
+   "dates": "",
+   "info": "Named with Daniel Persons in Harlan Niles’s obituary.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "catherinepersons",
+   "name": "Catherine Janelle Persons",
+   "dates": "1972–1972",
+   "info": "Born February 8, 1972 in Rochester, Minnesota. She died July 24, 1972 in Minneapolis, before her grandmother Evelyn.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Flath family history • Merlin Richard Persons, G6-2, p. 109",
+     "url": "https://flathfamily.com/book/book.htm#:~:text=Merlin%20Richard%20Persons",
+     "note": "Lists the marriage, five children and Catherine’s death. A family photo identifies the four brothers with their parents."
+    },
+    {
+     "title": "Flath family genealogy • Cheryl Kathryn Rountree",
+     "url": "https://flathfamily.com/people/p000005j.htm#I2292",
+     "note": "Names her parents, Merlin and all five Persons children. Companion index to the family history."
+    }
+   ]
+  },
+  {
+   "id": "carolmc",
+   "name": "Carol McAneany",
+   "dates": "d. 1985",
+   "info": "Married Pete Niles in 1957 and died in 1985.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "niles0",
+   "name": "Jeff Niles",
+   "dates": "",
+   "info": "Listed in Pete Niles’s obituary among the six children of his first family.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "niles1",
+   "name": "Mary Leitch",
+   "dates": "",
+   "info": "Listed in Pete Niles’s obituary among the six children of his first family.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "niles2",
+   "name": "Pete Niles",
+   "dates": "",
+   "info": "Listed in Pete Niles’s obituary among the six children of his first family.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "niles3",
+   "name": "Beth Werven",
+   "dates": "",
+   "info": "Listed in Pete Niles’s obituary among the six children of his first family.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "niles4",
+   "name": "Katy Eliason",
+   "dates": "",
+   "info": "Listed in Pete Niles’s obituary among the six children of his first family.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
+  },
+  {
+   "id": "niles5",
+   "name": "Patty Bowman",
+   "dates": "",
+   "info": "Listed in Pete Niles’s obituary among the six children of his first family.",
+   "color": "#d9824a",
+   "sources": [
+    {
+     "title": "Harlan “Pete” Niles • Rowe Funeral Home, 2022",
+     "url": "https://www.rowefuneralhomeandcrematory.com/obituaries/harlan-niles",
+     "note": "Distinguishes Pete’s six children from Cheri’s four sons. The 24 grandchildren reported here cover the blended family."
+    }
+   ]
   }
  ],
  "families": [
@@ -7296,6 +7737,7 @@
     "grace",
     "dennis",
     "theresak",
+    "alfredkl",
     "rudy",
     "gladys",
     "tommy",
@@ -7305,7 +7747,10 @@
     "reginald",
     "williamk",
     "chink",
-    "burton"
+    "burton",
+    "patarnold",
+    "barbgailey",
+    "johnkl"
    ],
    "kind": "Married"
   },
@@ -8316,6 +8761,110 @@
     "jf_manuel_ramez",
     "jf_manuel_ghada"
    ]
+  },
+  {
+   "parents": [
+    "barbgailey",
+    "tomgailey"
+   ],
+   "children": [],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "brianpersons",
+    "lynpartner"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "seanpersons",
+    "loispartner"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "kevinpersons",
+    "erinpartner"
+   ],
+   "children": [
+    "chancepersons",
+    "wadepersons"
+   ],
+   "likely": {
+    "kevinpersons": [
+     "chancepersons",
+     "wadepersons"
+    ],
+    "erinpartner": [
+     "chancepersons",
+     "wadepersons"
+    ]
+   }
+  },
+  {
+   "parents": [
+    "danpersons",
+    "shannonpartner"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "cheryl",
+    "merlinpersons"
+   ],
+   "children": [
+    "brianpersons",
+    "seanpersons",
+    "kevinpersons",
+    "catherinepersons",
+    "danpersons"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "pete"
+   ],
+   "children": [
+    "brianpersons",
+    "seanpersons",
+    "kevinpersons",
+    "danpersons"
+   ],
+   "step": true
+  },
+  {
+   "parents": [
+    "pete",
+    "carolmc"
+   ],
+   "children": [
+    "niles0",
+    "niles1",
+    "niles2",
+    "niles3",
+    "niles4",
+    "niles5"
+   ],
+   "kind": "Married"
+  },
+  {
+   "parents": [
+    "cheryl"
+   ],
+   "children": [
+    "niles0",
+    "niles1",
+    "niles2",
+    "niles3",
+    "niles4",
+    "niles5"
+   ],
+   "step": true
   }
  ]
 }
