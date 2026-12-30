@@ -48,8 +48,23 @@ function enclose(items) {
 
 export function buildChart(fam, focus) {
     const done = new Set();  // families already drawn, so a loop cannot recur
-    const take = f => !done.has(f) && !!done.add(f);
-    const more = p => [...p.own, ...p.birth].some(f => !done.has(f));
+    const held = new Set();  // families kept for the partner, who is drawn next
+    const free = f => !done.has(f) && !held.has(f);
+    const take = f => free(f) && !!done.add(f);
+    const more = p => [...p.own, ...p.birth].some(free);
+    const lineage = (id, out = new Set()) => {
+        for (const f of fam.get(id).birth) if (!out.has(f)) { out.add(f); f.parents.forEach(x => lineage(x, out)); }
+        return out;
+    };
+    // Draw one partner, then the other. The second one's ancestors are kept for them, or
+    // they would be drawn in the disc of a brother- or sister-in-law who shares them.
+    const pair = (a, drawA, b, drawB) => {
+        const mine = lineage(a), kept = [...lineage(b)].filter(f => free(f) && !mine.has(f));
+        kept.forEach(f => held.add(f));
+        const l = drawA();
+        kept.forEach(f => held.delete(f));
+        return [l, drawB()];
+    };
 
     const disc = (p, title, sub, of) => {
         const c = enclose(sub.items), k = R * 0.93 / c.r, b = new Block();
@@ -128,7 +143,7 @@ export function buildChart(fam, focus) {
         if (!f) return b;
         const sibs = f.children.filter(c => c !== id), bar = -(R + BAR);
         const part = (x, s) => level + 1 < LEVELS ? person(x, s, level + 1) : cell(x);
-        const [l, r] = f.parents.length > 1 ? [part(f.parents[0], -1), part(f.parents[1], 1)] : [part(f.parents[0], side), null];
+        const [l, r] = f.parents.length > 1 ? pair(f.parents[0], () => part(f.parents[0], -1), f.parents[1], () => part(f.parents[1], 1)) : [part(f.parents[0], side), null];
         const over = r ? couple(l, r, f.kind === 'Married') : l;
         let x = 0;
         if (sibs.length) {
@@ -147,12 +162,13 @@ export function buildChart(fam, focus) {
     };
     // A person with their partner beside them and their children below.
     const household = id => {
-        const p = fam.get(id), open = p.own.filter(g => !done.has(g));
-        if (p.group && open.length && p.birth.every(f => done.has(f))) { open.forEach(take); return packed(open.flatMap(f => f.children)); }
+        const p = fam.get(id), open = p.own.filter(free);
+        if (p.group && open.length && !p.birth.some(free)) { open.forEach(take); return packed(open.flatMap(f => f.children)); }
         const f = open.sort((x, y) => (y.children.length > 0) - (x.children.length > 0) || y.parents.length - x.parents.length || y.children.length - x.children.length)[0];
         if (!f) return person(id, -1, 0);
         take(f);
-        const mate = f.parents.find(x => x !== id), l = person(id, -1, 0), b = mate ? couple(l, person(mate, 1, 0), f.kind === 'Married') : l;
+        const mate = f.parents.find(x => x !== id), [l, m] = mate ? pair(id, () => person(id, -1, 0), mate, () => person(mate, 1, 0)) : [person(id, -1, 0)];
+        const b = mate ? couple(l, m, f.kind === 'Married') : l;
         if (f.children.length) below(b, f.children, mate ? (f.kind === 'Married' ? MARK : 0) : R);
         return b;
     };
